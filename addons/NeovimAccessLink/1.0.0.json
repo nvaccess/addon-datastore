@@ -1,0 +1,39 @@
+{
+	"addonId": "NeovimAccessLink",
+	"displayName": "Neovim Access Link",
+	"URL": "https://github.com/helmsaccess/neovim-access-link/releases/download/v1.0.0-beta.1/NeovimAccessLink-1.0.0-beta.1.nvda-addon",
+	"description": "Accessible Neovim integration for NVDA with structured speech, sound, and Braille feedback for editing, navigation, and spelling suggestions. Supports separate local Windows and remote SSH sessions across Windows Terminal windows, tabs, and panes.",
+	"sha256": "82c275077453621f18e1dffabea1c98b30def7f96739b7654eb6acf2275c8213",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 1
+	},
+	"channel": "beta",
+	"publisher": "Emanuel Helms",
+	"sourceURL": "https://github.com/helmsaccess/neovim-access-link",
+	"license": "GPL v2",
+	"homepage": "https://github.com/helmsaccess/neovim-access-link",
+	"changelog": "1.0.0-beta.1\n\n### Changed\n\n- F12 automatically remembers the verified terminal association for the\n  running NVDA and Windows Terminal session. The former confirmation and\n  preference were removed. The existing forget command ends the association\n  early. A provider ID change for the same pane preserves the association.\n- Updates the NVDA integration for current Braille APIs and retains the\n  compatibility path for NVDA 2026.1. The manifest now lists 2026.3.1 as\n  last tested and includes the localized changes since GitHub release 0.98.0.\n- The NVDA and Neovim runtimes now give connection, input, presentation and\n  deferred work explicit owners. The public Neovim event and operation\n  contracts are preserved.\n\n### Fixed\n\n- A remote Neovim exit can no longer trigger repeated reconnect notices through\n  a still-running SSH bridge. Native NVDA feedback resumes outside the active\n  session. Reconnects discard stale UI, prompt and diagnostic events.\n- RPC connection setup, reads and protocol input are bounded. Invalid\n  messages fail open, and obsolete SSH processes and pending work are reaped.\n- Navigation in Lazy no longer spells an extra character when a redraw restores\n  the cursor column. The guided Python cases wait for the intended Ruff and\n  Pyright results, and the guided Quickfix task focuses the first result.\n\n### Build and verification\n\n- The guided Windows suite accepts a Hyper-V lab with a PowerShell Direct\n  test ledger and in-guest PCM capture from VB-CABLE.\n- Windows development uses a clean local checkout. Windows and Linux builds\n  share an isolated SCons pipeline, validated NVDA manifest templates and\n  checksum-verified Pandoc for installed documentation.\n- Automated checks cover package metadata, real Neovim input and transport,\n  Windows Terminal pairing and focus, and all 18 guided cases in an isolated\n  Windows guest. Speech, tones and Braille are checked at their digital output.\n- After an annotated release tag is pushed, GitHub Actions builds both\n  artifacts and verifies their SHA-256 in an unpublished draft. Publishing\n  the draft requires a separate approval.\n- Shares the Neovim-resource staging and reproducible ZIP writer across the\n  add-on and user-component builders. The standalone command produces the\n  same Linux archive that the add-on embeds.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796143365000,
+	"translations": [
+		{
+			"language": "de",
+			"displayName": "Neovim Access Link",
+			"description": "Barrierefreie Neovim-Integration für NVDA mit strukturiertem Sprach-, Klang- und Braillefeedback für Bearbeitung, Navigation und Rechtschreibvorschläge. Unterstützt getrennte lokale Windows- und entfernte SSH-Sitzungen in Windows-Terminal-Fenstern, -Tabs und -Panes.",
+			"changelog": "1.0.0-beta.1\n\n### Geändert\n\n- F12 merkt sich die geprüfte Terminalzuordnung automatisch für die laufende\n  NVDA- und Windows-Terminal-Sitzung. Die frühere Rückfrage und die Einstellung\n  dazu entfallen. Der bestehende Befehl zum Vergessen löst die Zuordnung vorzeitig.\n  Ein Wechsel der Anbieter-ID desselben Panes erhält die Zuordnung.\n- Die NVDA-Integration verwendet die aktuellen Braille-APIs und behält den\n  Kompatibilitätspfad für NVDA 2026.1. Das Manifest führt 2026.3.1 als zuletzt\n  getestet auf und enthält die lokalisierten Änderungen seit dem GitHub-Release 0.98.0.\n- Die Laufzeiten von NVDA und Neovim trennen Verbindung, Eingabe, Ausgabe und\n  verzögerte Arbeit klar. Die öffentlichen Neovim-Ereignisse und -Operationen\n  bleiben kompatibel.\n\n### Behoben\n\n- Das Ende einer entfernten Neovim-Sitzung löst über eine noch laufende SSH-Bridge\n  keine wiederholten Verbindungsmeldungen mehr aus. Außerhalb der aktiven Sitzung\n  übernimmt NVDA wieder die native Terminalausgabe. Neuverbindungen verwerfen\n  veraltete Oberflächen-, Dialog- und Diagnoseereignisse.\n- RPC-Verbindungsaufbau, Lesevorgänge und Protokolldaten sind begrenzt.\n  Ungültige Nachrichten geben die Bedienung an NVDA und das Terminal zurück.\n  Nicht mehr benötigte SSH-Prozesse und ausstehende Arbeit werden beendet.\n- Lazy buchstabiert bei der Navigation kein zusätzliches Zeichen mehr, wenn\n  eine Neuzeichnung die Cursorspalte wiederherstellt. Die geführten Python-Tests\n  warten auf die vorgesehenen Ruff- und Pyright-Ergebnisse. Der geführte\n  Quickfix-Test fokussiert den ersten Treffer.\n\n### Build und Prüfung\n\n- Die geführte Windows-Suite unterstützt Hyper-V mit einem Gastprotokoll\n  über PowerShell Direct und PCM-Aufnahmen über VB-CABLE im Gast.\n- Die Windows-Entwicklung verwendet einen sauberen lokalen Checkout.\n  Windows- und Linux-Builds teilen einen isolierten SCons-Build,\n  geprüfte NVDA-Manifestvorlagen und prüfsummengesichertes Pandoc für die\n  installierte Dokumentation.\n- Automatisierte Prüfungen decken Paketmetadaten, echte Neovim-Eingaben und\n  Transporte, Windows-Terminal-Zuordnung und Fokus sowie alle 18 geführten\n  Fälle in einem isolierten Windows-Gast ab. Sprache, Töne und Braille werden\n  an ihrer digitalen Ausgabe geprüft.\n- Nach dem Push eines annotierten Release-Tags baut GitHub Actions beide\n  Dateien und prüft ihren SHA-256 im unveröffentlichten Entwurf. Die\n  Veröffentlichung des Entwurfs erfordert eine eigene Freigabe.\n- Add-on und Benutzerkomponenten teilen den Kopierpfad für die Neovim-Ressourcen\n  und den reproduzierbaren ZIP-Bau. Der Einzelbefehl erzeugt dasselbe\n  Linux-Archiv, das im Add-on steckt."
+		}
+	]
+}
