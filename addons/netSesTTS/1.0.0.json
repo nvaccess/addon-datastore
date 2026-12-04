@@ -35,5 +35,47 @@
 			"description": "Klasik Sestek Türkçe seslerini (Gül, Gül HD Premium, Levent, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
 			"changelog": "İlk kararlı sürüm (1.0.0):\n- NVDA 2024.1 - 2026.3+ için yerel 32-bit (x86) ve 64-bit (x64) NetOkur sentez motoru desteği.\n- Klasik Sestek Türkçe ses desteği: Gül (16 kHz), Gül HD Premium (3.0), Levent (16 kHz), Sinan ve Ersin (16 kHz).\n- Erişilebilir Ses Yöneticisi: çevrimiçi indirme, SHA-256 bütünlük doğrulaması, iptal ve silme.\n- Yaygın yabancı/teknoloji kelimeleri (YouTube, WhatsApp, Google, Windows vb.) için yerleşik Türkçe telaffuz sözlüğü.\n- Tam NVDA konuşma ayarları (Ses, Hız, %400'e kadar Hız Artışı, Perde, Ses Seviyesi) ve Tümü Oku (Say All) indeks desteği."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/af70bfa6ef2159208795a9750a1f4c18d8db36c9975264dc87e5339a94f2c058",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "af70bfa6ef2159208795a9750a1f4c18d8db36c9975264dc87e5339a94f2c058",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000000302",
+					"raw_md5": "aae0ed89054a1507db23b62ce7c853b3"
+				},
+				"first_submission_date": 1796394621,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796394623,
+				"last_submission_date": 1796394621,
+				"md5": "a7f2c7de1f89607ebb34b3b5637c522c",
+				"names": [],
+				"reputation": 0,
+				"sha1": "190cf69195bed8f05dc16098ead9ba75c84ea296",
+				"sha256": "af70bfa6ef2159208795a9750a1f4c18d8db36c9975264dc87e5339a94f2c058",
+				"size": 1211097,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
