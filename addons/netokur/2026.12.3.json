@@ -1,0 +1,39 @@
+{
+	"addonId": "netokur",
+	"displayName": "NetOkur",
+	"URL": "https://github.com/ersalih51/netokur-nvda-addon/releases/download/v2026.12.3/netokur-2026.12.3.nvda-addon",
+	"description": "NetOkur Turkish speech synthesizer for NVDA. It speaks with the NetOkur voices (Gül, Gül HD Premium, Sinan, Levent and Ersin) and the classic GVZ and GVZ Plus voices. Install the voices from the voice manager in the NetOkur menu. It also includes Dosya Okur, which reads documents into MP3 files, Dinle, which reads them aloud sentence by sentence, and a pronunciation dictionary. Its interface and help are in Turkish.",
+	"sha256": "698558ae03a0599c13481a1b9bbedefec6e21d3a14c7d9fdef3dc11eb786bbdd",
+	"addonVersionName": "2026.12.3",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 12,
+		"patch": 3
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Salih Eroğul",
+	"sourceURL": "https://github.com/ersalih51/netokur-nvda-addon/tree/v2026.12.3/addon",
+	"license": "GPL v2",
+	"homepage": "https://github.com/ersalih51/netokur-nvda-addon",
+	"changelog": "2026.12.3\n* The add-on is now named NetOkur.\n* The NetOkur engine and the voices no longer come inside the add-on. The voice manager downloads the voices you choose; the NetOkur engine comes with the first voice. The voices speak without restarting NVDA; you are asked whether NVDA should speak with the voice you installed.\n* Updates of this add-on come from NVDA's Add-on Store; the \"Check for updates\" menu item was removed. The voice manager looks for new versions of the NetOkur engine and the voices.\n* The add-on's code is open under the GPL; the license and Sestek's permission are in COPYING.txt and LISANS.md.\n\n2026.12.2\n* Check for updates downloads and installs new versions directly, without opening the voice manager; the question gives the size of each.\n* The voice manager shows only the voices; the driver add-on no longer appears in the list as a voice.\n\n2026.12.1\n* Fixed: in the voice manager, pressing the download button did not start the download.\n* Fixed: in the voice manager, NVDA did not say \"checked\" when a voice was checked with the space bar.\n* The download progress is now announced once; NVDA reads the progress bar itself.\n\n2026.12\n* Voice manager (NetOkur menu): lists the voices with their sizes; downloads, verifies and installs or removes the ones you choose.\n* Check for updates: reports new versions of this add-on and the voices and installs them with the voice manager; it also checks by itself once a day at startup.\n* With no voice installed, the NetOkur menu holds only the voice manager, Check for updates, Help and About, and Input Gestures have no NetOkur section; installing voices is offered once.\n* GVZ and GVZ Plus voices: the eight voices of the old GVZ, each as an add-on of its own, speak with our own GVZ engine. The engine is inside this add-on.\n* Settings, Voices tab: use the NetOkur engine dictionaries with GVZ voices, and the improved rate setting for recorded voices.\n* Dictionary: the GVZ voices' own dictionary in four categories; a full backup includes the changes to the GVZ dictionary.\n* NetOkur voices appear in the list as NetOkur Gül, NetOkur Sinan and so on, apart from the GVZ voices.\n* Fixed: preset names with Turkish letters were shown broken.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796420895000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "NetOkur",
+			"description": "NetOkur Türkçe ses sentezleyicisi. NetOkur seslerini (Gül, Gül HD Premium, Sinan, Levent ve Ersin) ve eski GVZ ile GVZ Plus seslerini NVDA'da konuşturur. Sesleri NetOkur menüsündeki Ses yöneticisinden indirip kurabilirsiniz. Belgeleri MP3 dosyasına okuyan Dosya Okur, cümle cümle dinleten Dinle ve bir telaffuz sözlüğü de içerir.",
+			"changelog": "2026.12.3\n* Eklentinin adı artık NetOkur.\n* NetOkur motoru ve sesler eklentinin içinde gelmez. Ses yöneticisi seçtiğiniz sesleri indirir; NetOkur motoru ilk sesle birlikte kendiliğinden iner. Sesler NVDA yeniden başlatılmadan konuşur; NVDA'nın kurduğunuz sesle konuşması sorulur.\n* Bu eklentinin güncellemeleri NVDA'nın eklenti mağazasından gelir; Güncellemeleri denetle menüsü kaldırıldı. NetOkur motorunun ve seslerin yeni sürümlerine ses yöneticisi bakar.\n* Eklentinin kodu GPL ile açıktır; lisans ve Sestek izni COPYING.txt ve LISANS.md dosyalarındadır.\n\n2026.12.2\n* Güncellemeleri denetle, yeni sürümleri ses yöneticisini açmadan doğrudan indirip kurar; soruda her birinin boyutu da yazar.\n* Ses yöneticisi yalnızca sesleri gösterir; sürücü eklentisi artık listede bir ses gibi görünmez.\n\n2026.12.1\n* Düzeltildi: Ses yöneticisinde indir düğmesine basınca indirme başlamıyordu.\n* Düzeltildi: Ses yöneticisinde bir sesi boşluk tuşuyla işaretleyince NVDA \"işaretli\" demiyordu.\n* İndirme ilerlemesi artık bir kez söyleniyor; NVDA ilerleme çubuğunu kendisi okuyor.\n\n2026.12\n* Ses yöneticisi (NetOkur menüsü): sesleri boyutlarıyla listeler; seçtiklerinizi indirir, doğrular ve kurar ya da kaldırır.\n* Güncellemeleri denetle: bu eklentinin ve seslerin yeni sürümünü haber verir ve ses yöneticisiyle kurar; açılışta günde bir kez kendisi de bakar.\n* Hiç ses kurulu değilken NetOkur menüsünde yalnızca Ses yöneticisi, Güncellemeleri denetle, Yardım ve Hakkında bulunur, Girdi Hareketleri'nde NetOkur bölümü olmaz; sesleri kurmak bir kez sorulur.\n* GVZ ve GVZ Plus sesleri: eski GVZ'nin sekiz sesi, her biri ayrı bir eklenti olarak, kendi GVZ motorumuzla konuşur. Motor bu eklentinin içindedir.\n* Ayarlar, Sesler sekmesi: GVZ seslerinde NetOkur motor sözlüklerini kullanma, kayıtlı seslerde geliştirilmiş hız ayarı.\n* Sözlük: GVZ seslerinin kendi sözlüğü dört kategoride; tam yedek GVZ sözlüğündeki değişiklikleri de içerir.\n* NetOkur sesleri listede NetOkur Gül, NetOkur Sinan gibi görünür, GVZ seslerinden ayrılır.\n* Düzeltildi: Türkçe harf içeren hazır ayar adları bozuk görünüyordu."
+		}
+	]
+}
