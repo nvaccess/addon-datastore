@@ -1,0 +1,51 @@
+{
+	"addonId": "voiceCommands",
+	"displayName": "Voice Commands",
+	"URL": "https://github.com/Surveyor123/voiceCommands/releases/download/v1.1.2/voiceCommands-1.1.2.nvda-addon",
+	"description": "Runs NVDA commands and common Windows actions by voice, using an offline speech recognition engine (Vosk or sherpa-onnx); your voice never leaves your computer. You can say any command from the Input Gestures dialog, built-in Windows commands such as \"show desktop\", \"show taskbar\" or \"paste\", and your own commands that open a program, file, folder or web address, or press a key combination. A speech model for your NVDA language is downloaded on first use. Assign keys in the Input Gestures dialog, under the Voice Commands category.",
+	"sha256": "f1d1591df8715b675acf70af42b649e93d6c5928016542e2fcc959d6a7bda03d",
+	"addonVersionName": "1.1.2",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 1,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Çağrı Doğan <cagrid@hotmail.com>",
+	"sourceURL": "https://github.com/Surveyor123/voiceCommands",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Surveyor123/voiceCommands",
+	"changelog": "\n- Add ready-made phrase sets for English, French and Spanish\n\n**Ready-made sets.** The add-on comes with sets of short phrases (two to four words) in its `locale` folder: `tr-phrases.json` (Turkish), `en-phrases.json` (English), `fr-phrases.json` (French) and `es-phrases.json` (Spanish). Import the one for your language like any other file. A set names commands by their text (see above), so it only works when NVDA uses the same language. The Turkish set covers NVDA's own commands and many popular add-ons; the English, French and Spanish sets cover NVDA's own commands, the built-in Windows commands and the Voice Commands commands. For a command you have no settings for, a set usually also switches off the long original description, so that command answers only to the short phrase; turn **Also use the original description** back on in the editor if you want both. The sets also have phrases for the extra presses of commands, written with a press count at the end, such as \"say date x2\" for the command that reports the time (see Your own phrases).\n\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796417747000,
+	"translations": [
+		{
+			"language": "es",
+			"displayName": "Comandos de Voz",
+			"description": "Ejecuta comandos NVDA y acciones comunes de Windows mediante la voz, utilizando el motor de reconocimiento de voz sin conexión(Vosk o sherpa-onnx); tu voz nunca sale de tu ordenador. Puedes decir cualquier comando desde el cuadro de diálogo Gestos de Entrada, comandos integrados de Windows como \"mostrar el escritorio\", \"mostrar la barra de tareas \" o \"pegar\", y tus propios comandos para abrir un programa, archivo, carpeta o dirección web, o pulsar una combinación de teclas. Se descarga un modelo de voz para tu idioma NVDA la primera vez que lo uses. Asigna teclas en el cuadro de diálogo Gestos de Entrada, en la categoría Comandos de Voz.",
+			"changelog": "\n- Add ready-made phrase sets for English, French and Spanish\n\n**Ready-made sets.** The add-on comes with sets of short phrases (two to four words) in its `locale` folder: `tr-phrases.json` (Turkish), `en-phrases.json` (English), `fr-phrases.json` (French) and `es-phrases.json` (Spanish). Import the one for your language like any other file. A set names commands by their text (see above), so it only works when NVDA uses the same language. The Turkish set covers NVDA's own commands and many popular add-ons; the English, French and Spanish sets cover NVDA's own commands, the built-in Windows commands and the Voice Commands commands. For a command you have no settings for, a set usually also switches off the long original description, so that command answers only to the short phrase; turn **Also use the original description** back on in the editor if you want both. The sets also have phrases for the extra presses of commands, written with a press count at the end, such as \"say date x2\" for the command that reports the time (see Your own phrases).\n\n"
+		},
+		{
+			"language": "fr",
+			"displayName": "Commandes Vocales",
+			"description": "Exécute les commandes NVDA et les actions Windows courantes par la voix, grâce au moteur de reconnaissance vocale hors ligne (Vosk ou sherpa-onnx); votre voix reste toujours sur votre ordinateur. Vous pouvez prononcer n'importe quelle commande depuis la boîte de dialogue Gestes de commandes, les commandes Windows intégrées telles que  \"afficher le bureau\", \"afficher la barre des tâches\" ou \"coller\", ainsi que vos propres commandes pour ouvrir un programme, un fichier, un dossier ou une adresse web, ou pour appuyer sur une combinaison de touches. Un modèle vocal pour votre langue de NVDA est téléchargé lors de la première utilisation. Assignez des touches dans la boîte de dialogue Gestes de commandes, sous la catégorie Commandes Vocales.",
+			"changelog": "\n- Add ready-made phrase sets for English, French and Spanish\n\n**Ready-made sets.** The add-on comes with sets of short phrases (two to four words) in its `locale` folder: `tr-phrases.json` (Turkish), `en-phrases.json` (English), `fr-phrases.json` (French) and `es-phrases.json` (Spanish). Import the one for your language like any other file. A set names commands by their text (see above), so it only works when NVDA uses the same language. The Turkish set covers NVDA's own commands and many popular add-ons; the English, French and Spanish sets cover NVDA's own commands, the built-in Windows commands and the Voice Commands commands. For a command you have no settings for, a set usually also switches off the long original description, so that command answers only to the short phrase; turn **Also use the original description** back on in the editor if you want both. The sets also have phrases for the extra presses of commands, written with a press count at the end, such as \"say date x2\" for the command that reports the time (see Your own phrases).\n\n"
+		},
+		{
+			"language": "tr",
+			"displayName": "Sesli Komut",
+			"description": "NVDA komutlarını ve sık kullanılan Windows eylemlerini, çevrimdışı çalışan bir ses tanıma motoruyla (Vosk ya da sherpa-onnx) sesle çalıştırır; sesin bilgisayarından dışarı çıkmaz. Girdi Hareketleri iletişim kutusundaki herhangi bir komutu, \"masaüstünü göster\", \"görev çubuğunu göster\" ya da \"yapıştır\" gibi yerleşik Windows komutlarını ve bir program, dosya, klasör ya da web adresi açan veya bir tuş kombinasyonuna basan kendi komutlarını söyleyebilirsin. NVDA dilin için bir ses tanıma modeli ilk kullanımda indirilir. Tuşları Girdi Hareketleri iletişim kutusunda Sesli Komut kategorisinden ata.",
+			"changelog": "\n- Add ready-made phrase sets for English, French and Spanish\n\n**Ready-made sets.** The add-on comes with sets of short phrases (two to four words) in its `locale` folder: `tr-phrases.json` (Turkish), `en-phrases.json` (English), `fr-phrases.json` (French) and `es-phrases.json` (Spanish). Import the one for your language like any other file. A set names commands by their text (see above), so it only works when NVDA uses the same language. The Turkish set covers NVDA's own commands and many popular add-ons; the English, French and Spanish sets cover NVDA's own commands, the built-in Windows commands and the Voice Commands commands. For a command you have no settings for, a set usually also switches off the long original description, so that command answers only to the short phrase; turn **Also use the original description** back on in the editor if you want both. The sets also have phrases for the extra presses of commands, written with a press count at the end, such as \"say date x2\" for the command that reports the time (see Your own phrases).\n\n"
+		}
+	]
+}
