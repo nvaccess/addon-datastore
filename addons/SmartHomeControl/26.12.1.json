@@ -1,0 +1,39 @@
+{
+	"addonId": "SmartHomeControl",
+	"displayName": "Smart Home Control",
+	"URL": "https://github.com/BlindByte06/SmartHomeControl/releases/download/v26.12.1/SmartHomeControl-26.12.1.nvda-addon",
+	"description": "Control smart home devices (Meross, Netatmo, VeSync, Cozytouch/Atlantic, Petlibro - Cozytouch and Petlibro experimental) directly from NVDA",
+	"sha256": "93798558662415d93798c35cc34bd93e1353b4aba8d188326b9f74b87986c1fd",
+	"addonVersionName": "26.12.1",
+	"addonVersionNumber": {
+		"major": 26,
+		"minor": 12,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Philipp Hasel",
+	"sourceURL": "https://github.com/BlindByte06/SmartHomeControl",
+	"license": "GPL v2",
+	"homepage": "https://github.com/BlindByte06/SmartHomeControl",
+	"changelog": "- New: NVDA's Tools menu has a \"Smart Home Control\" submenu that opens the device menu and the settings and shows the gesture assigned to each.\n- A Netatmo authorisation granted in the settings is kept when the settings are saved, and it takes effect without an NVDA restart.\n- A Netatmo authorisation waiting for the browser can be cancelled with the same button.\n- Meross devices that were offline when NVDA started are shown as online once they are back.\n- A Meross device switched before it was registered appears in the history under its name.\n- The filter and the sort order of the device menu keep the focus, so the options can be read one after the other.\n- The status line and the filter warning of the device menu can be read character by character and copied.\n- Every accelerator key reaches one control only, in English and in German.\n- The events of the history have four columns; the platform is in the details.\n- Dialogs of the add-on close when the add-on is reloaded.\n- Offline Meross devices are no longer shown as \"Off\".\n- When one outlet of a Meross power strip is switched elsewhere, the other outlets are no longer announced.\n- Reloading the add-on or signing in to Meross again no longer leaves the old Meross connection open.\n- Reloading the add-on or quitting NVDA no longer waits until every platform has been polled.\n- An account without devices counts as signed in.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796401651000,
+	"translations": [
+		{
+			"language": "de",
+			"displayName": "Smart Home Control",
+			"description": "Smart-Home-Geräte (Meross, Netatmo, VeSync, Cozytouch/Atlantic, Petlibro - Cozytouch und Petlibro experimentell) direkt aus NVDA steuern",
+			"changelog": "- Neu: Im NVDA-Menü Werkzeuge gibt es das Untermenü \"Smart Home Control\", das Geräte-Menü und Einstellungen öffnet und zu jedem Eintrag den zugewiesenen Tastenbefehl zeigt.\n- Eine in den Einstellungen erteilte Netatmo-Autorisierung bleibt beim Speichern erhalten und wirkt ohne NVDA-Neustart.\n- Eine Netatmo-Autorisierung, die auf den Browser wartet, lässt sich mit derselben Schaltfläche abbrechen.\n- Meross-Geräte, die beim NVDA-Start offline waren, werden als online angezeigt, sobald sie wieder erreichbar sind.\n- Ein Meross-Gerät, das vor seiner Registrierung geschaltet wurde, steht mit seinem Namen im Verlauf.\n- Filter und Sortierung im Geräte-Menü behalten den Fokus, die Auswahlmöglichkeiten lassen sich der Reihe nach lesen.\n- Statuszeile und Filterwarnung im Geräte-Menü lassen sich zeichenweise lesen und kopieren.\n- Jede Kurztaste erreicht nur noch ein Bedienelement, auf Englisch und auf Deutsch.\n- Die Ereignisse im Verlauf haben vier Spalten; die Plattform steht in den Details.\n- Dialoge des Add-ons schließen sich, wenn das Add-on neu geladen wird.\n- Meross-Geräte, die offline sind, werden nicht mehr als \"Aus\" angezeigt.\n- Wird eine Steckdose einer Meross-Steckerleiste anderswo geschaltet, werden die übrigen Steckdosen nicht mehr angesagt.\n- Nach dem Neuladen des Add-ons oder einer erneuten Meross-Anmeldung bleibt die alte Meross-Verbindung nicht mehr offen.\n- Das Neuladen des Add-ons und das Beenden von NVDA warten nicht mehr, bis alle Plattformen abgefragt sind.\n- Ein Konto ohne Geräte gilt als angemeldet."
+		}
+	]
+}
