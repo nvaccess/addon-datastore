@@ -35,5 +35,47 @@
 			"description": "Smart-Home-Geräte (Meross, Netatmo, VeSync, Cozytouch/Atlantic, Petlibro - Cozytouch und Petlibro experimentell) direkt aus NVDA steuern",
 			"changelog": "- Neu: Im NVDA-Menü Werkzeuge gibt es das Untermenü \"Smart Home Control\", das Geräte-Menü und Einstellungen öffnet und zu jedem Eintrag den zugewiesenen Tastenbefehl zeigt.\n- Eine in den Einstellungen erteilte Netatmo-Autorisierung bleibt beim Speichern erhalten und wirkt ohne NVDA-Neustart.\n- Eine Netatmo-Autorisierung, die auf den Browser wartet, lässt sich mit derselben Schaltfläche abbrechen.\n- Meross-Geräte, die beim NVDA-Start offline waren, werden als online angezeigt, sobald sie wieder erreichbar sind.\n- Ein Meross-Gerät, das vor seiner Registrierung geschaltet wurde, steht mit seinem Namen im Verlauf.\n- Filter und Sortierung im Geräte-Menü behalten den Fokus, die Auswahlmöglichkeiten lassen sich der Reihe nach lesen.\n- Statuszeile und Filterwarnung im Geräte-Menü lassen sich zeichenweise lesen und kopieren.\n- Jede Kurztaste erreicht nur noch ein Bedienelement, auf Englisch und auf Deutsch.\n- Die Ereignisse im Verlauf haben vier Spalten; die Plattform steht in den Details.\n- Dialoge des Add-ons schließen sich, wenn das Add-on neu geladen wird.\n- Meross-Geräte, die offline sind, werden nicht mehr als \"Aus\" angezeigt.\n- Wird eine Steckdose einer Meross-Steckerleiste anderswo geschaltet, werden die übrigen Steckdosen nicht mehr angesagt.\n- Nach dem Neuladen des Add-ons oder einer erneuten Meross-Anmeldung bleibt die alte Meross-Verbindung nicht mehr offen.\n- Das Neuladen des Add-ons und das Beenden von NVDA warten nicht mehr, bis alle Plattformen abgefragt sind.\n- Ein Konto ohne Geräte gilt als angemeldet."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/93798558662415d93798c35cc34bd93e1353b4aba8d188326b9f74b87986c1fd",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "93798558662415d93798c35cc34bd93e1353b4aba8d188326b9f74b87986c1fd",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "000000000e0f0c00",
+					"raw_md5": "2204ec352ac42c2116d997d042aac3fb"
+				},
+				"first_submission_date": 1796401657,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796401720,
+				"last_submission_date": 1796401657,
+				"md5": "7144101ee28544b87488a710a53485ce",
+				"names": [],
+				"reputation": 0,
+				"sha1": "5c00fccbbd87deaf05e1e798fc57552cfcc3abf0",
+				"sha256": "93798558662415d93798c35cc34bd93e1353b4aba8d188326b9f74b87986c1fd",
+				"size": 6067401,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
