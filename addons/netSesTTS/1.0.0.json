@@ -1,0 +1,39 @@
+{
+	"addonId": "netSesTTS",
+	"displayName": "Net Ses TTS",
+	"URL": "https://github.com/omer95goktas/netSesTTS/releases/download/v1.0.0/netSesTTS-1.0.0.nvda-addon",
+	"description": "Turkish speech synthesizer add-on for NVDA powered by the native x86/x64 NetOkur synthesis engine for classic Sestek Turkish voices (Gül, Gül HD Premium, Levent, Sinan, and Ersin).\nVoices are not bundled inside the add-on package; download and manage them on demand via NVDA Menu -> Tools -> Net Ses TTS Voice Manager.\nDistributed free of charge for non-commercial accessibility use with Sestek voice permission (see SESTEK_LICENSE_NOTICE.md).",
+	"sha256": "af70bfa6ef2159208795a9750a1f4c18d8db36c9975264dc87e5339a94f2c058",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/netSesTTS",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/netSesTTS",
+	"changelog": "Initial stable release (1.0.0):\n- Native 32-bit (x86) and 64-bit (x64) NetOkur synthesis engine support for NVDA 2024.1 - 2026.3+.\n- Supports classic Sestek Turkish voices: Gül (16 kHz), Gül HD Premium (3.0), Levent (16 kHz), Sinan, and Ersin (16 kHz).\n- Built-in accessible Voice Manager with on-demand download, SHA-256 verification, cancellation, and deletion.\n- Built-in Turkish pronunciation lexicon for common foreign, app, and technology words (YouTube, WhatsApp, Google, Windows, etc.).\n- Full NVDA speech settings (Voice, Rate, Rate Boost up to 400%, Pitch, Volume) and Say All index callbacks.",
+	"licenseURL": "https://github.com/omer95goktas/netSesTTS/blob/main/SESTEK_LICENSE_NOTICE.md",
+	"submissionTime": 1796394616000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Net Ses TTS",
+			"description": "Klasik Sestek Türkçe seslerini (Gül, Gül HD Premium, Levent, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
+			"changelog": "İlk kararlı sürüm (1.0.0):\n- NVDA 2024.1 - 2026.3+ için yerel 32-bit (x86) ve 64-bit (x64) NetOkur sentez motoru desteği.\n- Klasik Sestek Türkçe ses desteği: Gül (16 kHz), Gül HD Premium (3.0), Levent (16 kHz), Sinan ve Ersin (16 kHz).\n- Erişilebilir Ses Yöneticisi: çevrimiçi indirme, SHA-256 bütünlük doğrulaması, iptal ve silme.\n- Yaygın yabancı/teknoloji kelimeleri (YouTube, WhatsApp, Google, Windows vb.) için yerleşik Türkçe telaffuz sözlüğü.\n- Tam NVDA konuşma ayarları (Ses, Hız, %400'e kadar Hız Artışı, Perde, Ses Seviyesi) ve Tümü Oku (Say All) indeks desteği."
+		}
+	]
+}
