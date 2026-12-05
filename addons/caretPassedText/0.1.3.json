@@ -1,0 +1,39 @@
+{
+	"addonId": "caretPassedText",
+	"displayName": "Caret Passed Text (aka Careta)",
+	"URL": "https://github.com/zaorion/caretPassedText/releases/download/v0.1.3/caretPassedText-0.1.3.nvda-addon",
+	"description": "Complemento para o NVDA que fala o texto atravessado pelo cursor, como o TalkBack e o VoiceOver fazem no celular. Funciona em campos de edição com as setas esquerda e direita (caracteres) e com Ctrl+setas (palavras). Com Ctrl+setas, o cursor para no fim da palavra ao avançar e no início ao voltar, o que facilita apagar e corrigir texto. NVDA+Shift+F12 ativa (bipe agudo) e desativa (bipe grave).\n\nNVDA add-on that speaks the text the caret passed over, as TalkBack and VoiceOver do on phones. It works in edit fields with the left and right arrows (characters) and control+arrows (words). With control+arrows, the caret stops at the end of the word when moving forward and at its start when moving back, which makes deleting and fixing text easier. NVDA+Shift+F12 turns it on (high beep) and off (low beep).",
+	"sha256": "280eccce02ab0450977003fbe90de36b80828742589bf2779a368dbbaa98be2f",
+	"addonVersionName": "0.1.3",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 1,
+		"patch": 3
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "beta",
+	"publisher": "Zaori",
+	"sourceURL": "https://github.com/zaorion/caretPassedText",
+	"license": "GPL v2",
+	"homepage": "https://github.com/zaorion/caretPassedText",
+	"changelog": "Control+arrows now stop at the end of the word (forward) or at its start (back), like TalkBack, instead of the start of the next word. One beep when turning the add-on on (high) and off (low). New display name: Caret Passed Text (aka Careta).",
+	"licenseURL": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+	"submissionTime": 1796506106000,
+	"translations": [
+		{
+			"language": "pt_BR",
+			"displayName": "Caret Passed Text (aka Careta)",
+			"description": "Complemento para o NVDA que fala o texto atravessado pelo cursor, como o TalkBack e o VoiceOver fazem no celular. Funciona em campos de edição com as setas esquerda e direita (caracteres) e com Ctrl+setas (palavras). Com Ctrl+setas, o cursor para no fim da palavra ao avançar e no início ao voltar, o que facilita apagar e corrigir texto. NVDA+Shift+F12 ativa (bipe agudo) e desativa (bipe grave).\n\nNVDA add-on that speaks the text the caret passed over, as TalkBack and VoiceOver do on phones. It works in edit fields with the left and right arrows (characters) and control+arrows (words). With control+arrows, the caret stops at the end of the word when moving forward and at its start when moving back, which makes deleting and fixing text easier. NVDA+Shift+F12 turns it on (high beep) and off (low beep).",
+			"changelog": "Ctrl+setas agora param no fim da palavra (avançando) ou no início (voltando), como no TalkBack, e não mais no início da próxima palavra. Um bipe ao ativar (agudo) e ao desativar (grave). Novo nome: Caret Passed Text (aka Careta)."
+		}
+	]
+}
