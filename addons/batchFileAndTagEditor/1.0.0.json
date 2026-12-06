@@ -1,0 +1,73 @@
+{
+	"addonId": "batchFileAndTagEditor",
+	"displayName": "Batch File and Tag Editor",
+	"URL": "https://github.com/amirniazi-master/batchFileAndTagEditor/releases/download/v1.0.0/batchFileAndTagEditor-1.0.0.nvda-addon",
+	"description": "Three tools with no default shortcuts (assign them in NVDA Input Gestures dialog, category \"Batch File and Tag Editor\"):\n1. Batch file renamer: find/replace and optional numbering in file names (audio and .txt files) and find/replace in .txt contents, with live preview. Add a whole folder or single and selected files.\n2. Audio tag editor for single files or a whole batch (mp3, wav, flac, ogg, m4a, aac, wma, opus).\n3. Batch audio converter (mp3, wav, flac, ogg, m4a, opus) with Add Files and Add Folder.\nNote: the folder pickers are the standard Windows Explorer folder dialog. Windows hides the files inside folders there and sends focus to the top of the list when you go up a level; this comes from Windows, not from the add-on.\nAll processing runs in a small built-in native helper (BatchTagHelper.exe). No FFmpeg and no download needed.",
+	"sha256": "470c9ecbc90447ef41ca1ae921219d0be16e39763dcf2b94fba8fa5c7c33ee21",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2023,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "amir.niazi1377@gmail.com",
+	"sourceURL": "https://github.com/amirniazi-master/batchFileAndTagEditor",
+	"license": "GPL v2",
+	"homepage": "https://github.com/amirniazi-master/batchFileAndTagEditor",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796546118000,
+	"translations": [],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/470c9ecbc90447ef41ca1ae921219d0be16e39763dcf2b94fba8fa5c7c33ee21",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "470c9ecbc90447ef41ca1ae921219d0be16e39763dcf2b94fba8fa5c7c33ee21",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000000300",
+					"raw_md5": "aae0ed89054a1507db23b62ce7c853b3"
+				},
+				"first_submission_date": 1796546123,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796546125,
+				"last_submission_date": 1796546123,
+				"md5": "01e608466d771a385349418f850f7367",
+				"names": [],
+				"reputation": 0,
+				"sha1": "d7e66e8780608cf50327b614631f81638a98fc2a",
+				"sha256": "470c9ecbc90447ef41ca1ae921219d0be16e39763dcf2b94fba8fa5c7c33ee21",
+				"size": 3539146,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
