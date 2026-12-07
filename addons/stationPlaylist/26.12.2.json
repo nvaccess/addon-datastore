@@ -1,0 +1,32 @@
+{
+	"addonId": "stationPlaylist",
+	"displayName": "StationPlaylist",
+	"URL": "https://github.com/ChrisDuffley/stationPlaylist/releases/download/26.12.2/stationPlaylist-26.12.2.nvda-addon",
+	"description": "Enhances support for StationPlaylist apps. In addition, adds global commands for the Studio application from everywhere.",
+	"sha256": "03d65f080d5fc99ef267c5a2dcf0b02fb39d5c956b41e1fd70de189d4991b079",
+	"addonVersionName": "26.12.2",
+	"addonVersionNumber": {
+		"major": 26,
+		"minor": 12,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "josephsl",
+	"sourceURL": "https://github.com/ChrisDuffley/stationPlaylist",
+	"license": "GPL v2",
+	"homepage": "https://github.com/ChrisDuffley/stationPlaylist",
+	"changelog": "* Add-on configuration files such as settings data are now located in 'stationPlaylist' subfolder of the user configuration folder. Due to this, installing 26.12 is mandatory.\n* In local and Remote Studio, resolved a long-standing limitation in SPL Assistant where it was impossible to press layer commands more than once to perform different actions (for example, press F8 twice quickly to view playlist snapshots in a browse mode window).\n* NVDA will once again read add-on settings, encoder labels, and track comments after these files were relocated to 'stationPlaylist' subfolder of the user configuration folder (regression from 26.12).\n* VT (voice track) Recorder (local Studio):\n\t* Added commands to announce outgoing and incoming tracks. Control+NVDA+1 announces both outgoing and incoming tracks, Control+NVDA+2 announces outgoing track title, and Control+NVDA+3 reports incoming track name (contributed by MooSteinebach).\n\t* Most of the unlabeled controls now report accessible labels (contributed by MooSteinebach).\n\t* NVDA will announce names of radio button groupings such as VT overlap.\n\t* NVDA will display track time abbreviations when reporting outgoing and/or incoming track in braille with messages staying on the display until dismissed or moving to a different control (contributed vy MooSteinebach).",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796656526000,
+	"translations": []
+}
