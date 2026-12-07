@@ -1,0 +1,39 @@
+{
+	"addonId": "karaoke",
+	"displayName": "Karaoke",
+	"URL": "https://github.com/fcnjd/nvda-karaoke/releases/download/v1.3.1/karaoke-1.3.1.nvda-addon",
+	"description": "Search song lyrics online, read them in a window with a menu bar and sing\nalong with the karaoke mode, which scrolls the text along by the LRC timestamps\nof the song. Lyrics can be cached for offline use and saved as a plain text\ndocument.",
+	"sha256": "2cffca662eff6dd6311aa78a9a615d3c4dfacf53b94db675ce9df44430ae78ff",
+	"addonVersionName": "1.3.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 3,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Julian Dreykorn",
+	"sourceURL": "https://github.com/fcnjd/nvda-karaoke",
+	"license": "GPL v2",
+	"homepage": "https://github.com/fcnjd/nvda-karaoke",
+	"changelog": "1.3.1: Voice output during playback is now controlled only in Karaoke settings.\n1.3.0: Smart Skip can be switched on or off in Karaoke settings. The cursor\nand visible view always follow the current line during playback. Updated NVDA\nAPIs and tested with NVDA 2026.3.2.\n1.2.2: the cursor now follows each lyric line during karaoke playback.\nStarting and stopping are announced.\n1.2.1: cursor movement during karaoke playback now synchronizes the clock to\nthe selected lyric line. This can be turned off in Karaoke settings.\n1.2.0: karaoke timing now defaults to a one-second lead in settings. Smart Skip\nshows the next line after a real line end, with a marker during longer gaps.\nCtrl+F9 synchronizes playback to the lyric line at the cursor.\n1.1.0: the search field is now an editable combo box. Type your query and\nthe suggestions appear in the same control, browse them with the up and down\narrow keys, and press Enter to load the selected song or the text you typed. A\npersistent status line reports the number of suggestions. This also fixes\nsearches that silently returned nothing when the query was typed while an\nearlier request was still running.\n1.0.1: the add-on no longer occupies a key combination - the command\n\"Opens the Karaoke window for searching and displaying song lyrics\" can be\nassigned individually under Input gestures, category Karaoke.\n1.0.0: first release: online lyric search and display, karaoke playback with\noptional voice output, local offline cache and export as a text document.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796681125000,
+	"translations": [
+		{
+			"language": "de",
+			"displayName": "Karaoke",
+			"description": "Songtexte im Internet suchen, in einem Fenster mit Menüleiste\nanzeigen und im Karaoke-Modus anhand der LRC-Zeitstempel des Liedes mitsingen.\nLiedtexte lassen sich für die Offline-Nutzung zwischenspeichern und als reine\nTextdatei speichern.",
+			"changelog": "1.3.1: Die Sprachausgabe beim Mitlauf wird jetzt nur noch in den Karaoke-Einstellungen gesteuert.\n1.3.0: Smart Skip lässt sich in den Karaoke-Einstellungen ein- und ausschalten.\nCursor und sichtbarer Bereich folgen beim Mitlauf immer der aktuellen Zeile.\nNVDA-APIs aktualisiert und mit NVDA 2026.3.2 getestet.\n1.2.2: Der Cursor folgt beim Mitlauf jeder Liedzeile.\nStart und Stopp werden gemeldet.\n1.2.1: Cursorbewegungen während des Mitlaufs synchronisieren die Karaoke-Uhr\nmit der gewählten Liedzeile. Dies lässt sich in den Karaoke-Einstellungen abschalten.\n1.2.0: Die Karaoke-Zeitsteuerung hat in den Einstellungen jetzt standardmäßig\neine Sekunde Vorlauf. Smart Skip zeigt die nächste Zeile nach einem echten\nZeilenende an; bei längeren Pausen erscheint ein Marker. Mit Strg+F9 wird der\nMitlauf auf die Zeile am Cursor synchronisiert.\n1.1.0: Das Suchfeld ist jetzt ein editierbares Kombinationsfeld. Sie tippen\nIhre Suche, und die Vorschläge erscheinen im selben Feld; mit Pfeil auf und ab\ndurchlaufen Sie sie, und mit Enter laden Sie den gewählten Titel oder den\neingetippten Text. Eine dauerhafte Statuszeile nennt die Zahl der Vorschläge.\nAußerdem behebt diese Version Suchen, die still leer blieben, wenn während\neiner laufenden Anfrage weitergetippt wurde.\n1.0.1: Das Add-on belegt keine eigene Tastenkombination mehr - der Befehl\n„Öffnet das Karaoke-Fenster zum Suchen und Anzeigen von Liedtexten“ lässt sich\nunter Tastenbefehle in der Kategorie Karaoke individuell zuweisen.\n1.0.0: Erste Version: Online-Suche und Anzeige von Liedtexten,\nKaraoke-Wiedergabe mit optionaler Sprachausgabe, lokaler\nOffline-Zwischenspeicher und Export als Textdokument."
+		}
+	]
+}
