@@ -1,0 +1,43 @@
+{
+	"addonId": "subtitleOCR",
+	"displayName": "视频硬字幕识别 (Subtitle OCR)",
+	"URL": "https://github.com/Kai-0624/Subtitle-OCR/releases/download/v0.9.8/subtitleOCR-0.9.8.nvda-addon",
+	"description": "识别视频画面中的硬字幕并朗读出来，完全离线运行。",
+	"sha256": "c8674c15ff855143c1b89dff12ea619cdaf94b72f053887b53356634127b50e9",
+	"addonVersionName": "0.9.8",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 9,
+		"patch": 8
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "kai-k@foxmail.com",
+	"sourceURL": "https://github.com/Kai-0624/Subtitle-OCR",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Kai-0624/Subtitle-OCR",
+	"changelog": "0.9.8\n- Default commands moved to combinations that NVDA 2026.3 does not use, so the\n  add-on no longer shadows built-in commands. The new defaults are\n  NVDA+Windows+NumPad Divide (start/stop), NumPad Multiply (region editor),\n  NumPad Minus (scheme manager), NumPad Plus (model), Shift+NumPad Multiply\n  (whole-window picking) and Shift+NumPad Minus (settings). The region editor's\n  save and cancel commands now default to NVDA+Windows+NumPad Enter and\n  NVDA+Windows+NumPad Delete (the decimal point); both the NumLock-off and\n  NumLock-on names of the decimal key are bound. The old\n  NVDA+Alt+Home/End and NVDA+Alt+arrow fallbacks collided with \"review cursor to\n  the start/end of the selection\" and with the Magnifier panning commands.\n- The global NVDA+Alt+arrow fallbacks for the region editor were removed; the\n  editor holds the keyboard focus, so plain arrow keys keep working there.\n- A subtitle that visibly follows a different one is now spoken even when the\n  text is similar (\"he left\" -> \"he came\", \"what?\" -> \"what time?\"). Only an\n  unchanged picture still uses the change threshold to absorb OCR noise, and an\n  identical repeat inside the repeat window stays silent.\n- The 8x8 frame signature now keeps the brightest of a 4x4 sub-grid in every\n  cell. A thin subtitle line could previously fall between the sample rows, in\n  which case every frame looked black, OCR was skipped and the add-on reported\n  protected content instead of recognising anything.\n- New setting: temporarily turn the NVDA Magnifier off while recognition runs\n  and restore it afterwards, just like the Screen Curtain. The saved setting is\n  never changed, and the feature degrades silently when the private NVDA module\n  is unavailable.\n- Braille output is disabled in this release: the \"braille only\" speech mode and\n  the per-scheme \"also show in braille\" switch were removed, and a profile that\n  still stored the old mode is migrated to normal speech once.\n- The Screen Curtain and Magnifier are now restored even when stopping the\n  recognition thread raises, so a failed stop cannot leave the screen black.\n- tests/test_module_load.py --engine no longer reports PASS when the bundled\n  runtime cannot be imported; a requested engine test that does not run is a\n  failure.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796654109000,
+	"translations": [
+		{
+			"language": "zh_CN",
+			"displayName": "视频硬字幕识别 (Subtitle OCR)",
+			"description": "识别视频画面中的硬字幕并朗读出来，完全离线运行。"
+		},
+		{
+			"language": "en",
+			"displayName": "Video Subtitle OCR",
+			"description": "Recognizes hard-coded subtitles in a video picture and reads them aloud. Runs entirely offline."
+		}
+	]
+}
