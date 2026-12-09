@@ -1,0 +1,80 @@
+{
+	"addonId": "AbsoluteNotepadPlusPlus",
+	"displayName": "Absolute Notepad++",
+	"URL": "https://github.com/chaichaimee/AbsoluteNotepadPlusPlus/releases/download/2026.12.0/AbsoluteNotepadPlusPlus-v2026.12.0.nvda-addon",
+	"description": "Notepad++ made fast, spoken and effortless: numbered bookmarks, remembered positions, automatic saving and Thai word movement.\n\nHot Keys:\nALT+Windows+P\nSingle Tap : open Context Menu\nDouble Tap : open Setting\n\nALT+` : Switches to the Next Notepad++ window\nALT+Shift+` : Switches to the Previous Notepad++ window\nCtrl+F2 : Toggle a bookmark on the current line and hear its number \nF2 : Go to the next bookmark and hear its number or its line \nShift+F2 : Go to the previous bookmark and hear its number or its line \nCtrl+Right Arrow : Move to the next word, splitting Thai and CJK text (when enabled) \nCtrl+Left Arrow : Move to the previous word, splitting Thai and CJK text (when enabled) \nNumpad 9 (desktop keyboard layout) or NVDA+Down Arrow (laptop keyboard layout) : Move the review cursor to the next line, including a blank last line \nAlt+F4, Ctrl+F4, Ctrl+W, Ctrl+Shift+W : Save the current file, then close",
+	"sha256": "14842e431c0a040d286f6290ca0105010b8b546bfa1a13531844a52280fe6484",
+	"addonVersionName": "2026.12.0",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 12,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Chai Chaimee",
+	"sourceURL": "https://github.com/chaichaimee/AbsoluteNotepadPlusPlus",
+	"license": "GPL v2",
+	"homepage": "https://github.com/chaichaimee/AbsoluteNotepadPlusPlus",
+	"changelog": "Fix NVDA freeze when opening files in Notepad++. Bookmark numbers on Ctrl+F2, F2 and Shift+F2. Remembers the caret position of each file and returns to it when the file is reopened. Settings page in NVDA settings. Auto-save when closing and on a timer. Option to keep only the newest tab. Alt+` switches Notepad++ windows. Thai and CJK word movement.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796809761000,
+	"translations": [
+		{
+			"language": "en",
+			"displayName": "Absolute Notepad++",
+			"description": "Notepad++ made fast, spoken and effortless: numbered bookmarks, remembered positions, automatic saving and Thai word movement.\n\nHot Keys:\nALT+Windows+P\nSingle Tap : open Context Menu\nDouble Tap : open Setting\n\nALT+` : Switches to the Next Notepad++ window\nALT+Shift+` : Switches to the Previous Notepad++ window\nCtrl+F2 : Toggle a bookmark on the current line and hear its number \nF2 : Go to the next bookmark and hear its number or its line \nShift+F2 : Go to the previous bookmark and hear its number or its line \nCtrl+Right Arrow : Move to the next word, splitting Thai and CJK text (when enabled) \nCtrl+Left Arrow : Move to the previous word, splitting Thai and CJK text (when enabled) \nNumpad 9 (desktop keyboard layout) or NVDA+Down Arrow (laptop keyboard layout) : Move the review cursor to the next line, including a blank last line \nAlt+F4, Ctrl+F4, Ctrl+W, Ctrl+Shift+W : Save the current file, then close"
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/14842e431c0a040d286f6290ca0105010b8b546bfa1a13531844a52280fe6484",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "14842e431c0a040d286f6290ca0105010b8b546bfa1a13531844a52280fe6484",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "30383c3938200000",
+					"raw_md5": "9b81d6abd8de6c7aea4bfc795b474ee2"
+				},
+				"first_submission_date": 1796809767,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796809769,
+				"last_submission_date": 1796809767,
+				"md5": "5a6e4fa5a4c830c5d197e5d4bce233ba",
+				"names": [],
+				"reputation": 0,
+				"sha1": "8e722ae890cd17192ffb8f35d439f1d918c9914d",
+				"sha256": "14842e431c0a040d286f6290ca0105010b8b546bfa1a13531844a52280fe6484",
+				"size": 33391,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
