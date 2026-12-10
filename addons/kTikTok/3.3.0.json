@@ -1,0 +1,39 @@
+{
+	"addonId": "kTikTok",
+	"displayName": "kTikTok - Accessible TikTok Controller & Media Assistant",
+	"URL": "https://github.com/klmlt2008khang-hash/kTikTok/releases/download/v3.3.0/kTikTok-3.3.0.nvda-addon",
+	"description": "Accessible TikTok navigation and media assistant for NVDA created by Nguyen Van Khang (KIT). Press NVDA+T inside TikTok Web, PWA, or TikTok Windows App to enter single-key control mode: silent one-video-at-a-time arrow navigation, instant O(1) active post detection without focus jumps, playback and engagement shortcuts (Space/K, L, C, I, X, 1-9), clean H.264 MP4/MP3 media saving (D/S), independent per-app WASAPI volume control, and private headset speech routing.",
+	"sha256": "a154ffb62a6fb4dd86bca29152282a5dc4825a39efbf677832dc9fa8db253a21",
+	"addonVersionName": "3.3.0",
+	"addonVersionNumber": {
+		"major": 3,
+		"minor": 3,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2022,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Nguyễn Văn Khang KIT",
+	"sourceURL": "https://github.com/klmlt2008khang-hash/kTikTok",
+	"license": "GPL v2",
+	"homepage": "https://github.com/klmlt2008khang-hash/kTikTok",
+	"changelog": "Version 3.3.0:\n- Added O(1) viewport hit-test active video detection without opening comment panels or moving focus.\n- Enhanced universal H.264 MP4 and photo-slideshow media saving with ISO-BMFF magic-byte validation and metadata cleanup.\n- Added independent TikTok app audio volume control and private headset NVDA speech routing.\n- Tested and verified with NVDA 2026.3.2.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796893723000,
+	"translations": [
+		{
+			"language": "vi",
+			"displayName": "kTikTok — Trợ lý Điều khiển & Tải Video TikTok Trợ năng cho NVDA",
+			"description": "Tiện ích trợ năng TikTok chuyên nghiệp do Nguyễn Văn Khang KIT (Email hỗ trợ: K90421173@gmail.com) sáng lập và phát triển cho cộng đồng người dùng NVDA. Nhấn NVDA+T khi đang mở TikTok để vào ngay Chế độ Điều khiển Phím đơn: dùng phím Mũi tên lướt chính xác từng video không đọc chen ngang âm thanh, nhận diện O(1) không nhảy tiêu điểm, tải video/ảnh trượt chuẩn MP4 Full HD H.264 và MP3 kèm làm sạch siêu dữ liệu cá nhân (D/S), phát-dừng (Space/K), thả tim (L), bình luận (C), nghe thông tin kênh & mô tả (I/X), chỉnh âm lượng riêng và tách tiếng NVDA ra tai nghe.",
+			"changelog": "Phiên bản 3.3.0:\n- Nâng cấp nhận diện video đang phát O(1) tức thì không làm nhảy con trỏ hay bật khung bình luận.\n- Chuẩn hóa quy trình tải video/ảnh trượt sang MP4 H.264 kèm kiểm định magic-byte và xóa siêu dữ liệu cá nhân.\n- Tích hợp điều chỉnh âm lượng riêng cho TikTok qua WASAPI và định tuyến tiếng đọc NVDA ra tai nghe riêng.\n- Tương thích đầy đủ từ NVDA 2022.1.0 đến NVDA 2026.3.2."
+		}
+	]
+}
