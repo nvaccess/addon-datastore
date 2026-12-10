@@ -1,0 +1,39 @@
+{
+	"addonId": "KIT",
+	"displayName": "KIT - Accessible Study, OCR & Statistical Math Assistant",
+	"URL": "https://github.com/klmlt2008khang-hash/KIT/releases/download/v5.2.0/KIT-5.2.0.nvda-addon",
+	"description": "Accessible university study, OCR, statistical sonification, and math/economics assistant for NVDA created by Nguyen Van Khang KIT. Combines single-pass GDI/WinRT & uwpOcr screen text extraction, a 100% offline math/finance/accounting solver, optional multi-gateway AI study assistance, statistical number summary with audio sonification charts (NVDA+Shift+U), smart Skim Reading (NVDA+Shift+K), and text/bracket syntax analysis (NVDA+Shift+I).",
+	"sha256": "76a8ca8075deff6d424091355daa988e6cd15e2cd12a51b892d03c15e5a53a29",
+	"addonVersionName": "5.2.0",
+	"addonVersionNumber": {
+		"major": 5,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Nguyễn Văn Khang KIT",
+	"sourceURL": "https://github.com/klmlt2008khang-hash/KIT",
+	"license": "GPL v2",
+	"homepage": "https://github.com/klmlt2008khang-hash/KIT",
+	"changelog": "Version 5.2.0:\n- Unified thread-safe GDI screen capture with main-thread uwpOcr and in-memory WinRT OCR fallback for scanned PDFs and image-based study materials.\n- Expanded 100% offline algebra, calculus, micro/macroeconomics, corporate finance, and statistical sonification engine.\n- Added smart Skim Reading (NVDA+Shift+K), bracket/code syntax analyzer (NVDA+Shift+I), and direct Notepad study note export.\n- Verified compatibility with NVDA 2024.1.0 through NVDA 2026.3.2.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796893820000,
+	"translations": [
+		{
+			"language": "vi",
+			"displayName": "KIT — Máy Tính, Đọc Thống Kê, Nhận Diện OCR & Trợ Lý Học Tập",
+			"description": "Bộ tiện ích hỗ trợ học tập, nhận diện chữ OCR và phân tích toán - thống kê trợ năng cho NVDA do Nguyễn Văn Khang KIT phát triển (v5.2.0): Tích hợp nhận diện chữ uwpOcr & WinRT OCR cho tài liệu PDF scan/hình ảnh, bộ giải Toán - Kinh tế - Tài chính - Kế toán Offline 100% kết hợp trợ lý AI đa luồng, đọc thống kê số liệu kèm biểu đồ âm thanh (NVDA+Shift+U), đọc lướt thông minh Skim Reading (NVDA+Shift+K) và kiểm tra lỗi dấu ngoặc/văn bản (NVDA+Shift+I).",
+			"changelog": "Phiên bản 5.2.0:\n- Hợp nhất nhận diện chữ uwpOcr trên luồng chính NVDA kèm dự phòng WinRT OCR trong RAM cho tài liệu học tập dạng ảnh và PDF scan.\n- Nâng cấp toàn diện bộ giải Toán cao cấp, Kinh tế, Tài chính, Kế toán và thống kê biểu đồ âm thanh Offline 100%.\n- Bổ sung đọc lướt thông minh (NVDA+Shift+K), kiểm tra lỗi văn bản/code (NVDA+Shift+I) và ghi chú kết quả trực tiếp sang Notepad.\n- Chuẩn hóa tương thích từ NVDA 2024.1.0 đến NVDA 2026.3.2."
+		}
+	]
+}
