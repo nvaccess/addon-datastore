@@ -1,0 +1,81 @@
+{
+	"addonId": "khgoogleTranslate",
+	"displayName": "KH Dual Offline & Cloud Translator",
+	"URL": "https://github.com/klmlt2008khang-hash/khgoogleTranslate/releases/download/v11.1.0/khgoogleTranslate-11.1.0.nvda-addon",
+	"description": "Dual-engine translation add-on for NVDA (0ms built-in offline dictionary plus multi-endpoint cloud translation) created by Nguyen Van Khang KIT. Translates NVDA navigator objects, live speech, selected/editable text, and Clipboard content with conflict-free NVDA+Shift and NVDA+Alt shortcuts.",
+	"sha256": "1337486280673389fe017121a823c1c630713a0de3df85d7a82634d8d73054ae",
+	"addonVersionName": "11.1.0",
+	"addonVersionNumber": {
+		"major": 11,
+		"minor": 1,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2019,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Nguyễn Văn Khang KIT",
+	"sourceURL": "https://github.com/klmlt2008khang-hash/khgoogleTranslate",
+	"license": "GPL v2",
+	"homepage": "https://github.com/klmlt2008khang-hash/khgoogleTranslate",
+	"changelog": "Version 11.1.0:\n- Standardized conflict-free NVDA+Shift and NVDA+Alt shortcut layout (removed single-modifier NVDA+Q/E/Z/X conflicts and reassigned NVDA+Alt+Z to NVDA+Alt+W).\n- Combined 0ms offline dictionary lookup with multi-endpoint cloud translation failover for navigator focus, editable fields, and Clipboard.\n- Verified compatibility from NVDA 2019.3.0 through NVDA 2026.3.2.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796893797000,
+	"translations": [
+		{
+			"language": "vi",
+			"displayName": "khgoogle translate — Dịch Thuật Kép Offline & Đám Mây Đa Cổng",
+			"description": "Tiện ích dịch thuật & chuyển đổi ngôn ngữ Kép (Từ điển Offline 0ms & Dịch trực tuyến Đa Cổng) theo con trỏ NVDA, Ô soạn thảo và Clipboard do Nguyễn Văn Khang KIT sáng tạo. Phiên bản 11.1.0 chuẩn hóa toàn bộ hệ thống phím tắt NVDA+Shift và NVDA+Alt (loại bỏ triệt để xung đột với phím thoát NVDA+Q và đổi NVDA+Alt+Z sang NVDA+Alt+W để không trùng với các add-on khác).",
+			"changelog": "Phiên bản 11.1.0:\n- Chuẩn hóa hệ thống phím tắt NVDA+Shift và NVDA+Alt không trùng lặp với phím mặc định của NVDA và các add-on khác.\n- Kết hợp dịch Offline 0ms tức thì và dịch trực tuyến đa cổng cho con trỏ NVDA, ô nhập liệu và Clipboard.\n- Tương thích đầy đủ từ NVDA 2019.3.0 đến NVDA 2026.3.2."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/1337486280673389fe017121a823c1c630713a0de3df85d7a82634d8d73054ae",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "1337486280673389fe017121a823c1c630713a0de3df85d7a82634d8d73054ae",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "00181c1c1d180000",
+					"raw_md5": "d84c0fd7c6f0798a521d9ada9fb60051"
+				},
+				"first_submission_date": 1796893802,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796893803,
+				"last_submission_date": 1796893802,
+				"md5": "57f1391eb39b24debca5262001911baf",
+				"names": [],
+				"reputation": 0,
+				"sha1": "e2d20eaa355042d55bc9116929983308583ab14d",
+				"sha256": "1337486280673389fe017121a823c1c630713a0de3df85d7a82634d8d73054ae",
+				"size": 43663,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
