@@ -1,0 +1,93 @@
+{
+	"addonId": "identificadorShazam",
+	"displayName": "Identificador de Músicas Shazam",
+	"URL": "https://github.com/franciscoarsfigueiredo/identificadorShazam/releases/download/1.0/identificadorShazam-1.0.nvda-addon",
+	"description": "Identifica músicas captadas pelo microfone através do Shazam.",
+	"sha256": "f88a870d9fcd4456c151ae41273744e69369211826622b91172da14f6e83feb2",
+	"addonVersionName": "1.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2023,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "francisco figueiredo e francisco josé piedade",
+	"sourceURL": "https://github.com/franciscoarsfigueiredo/identificadorShazam",
+	"license": "GPL v3",
+	"homepage": "https://github.com/franciscoarsfigueiredo/identificadorShazam",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-3.0.html",
+	"submissionTime": 1797005118000,
+	"translations": [
+		{
+			"language": "pt_PT",
+			"displayName": "Identificador de Músicas Shazam",
+			"description": "Identifica músicas captadas pelo microfone através do Shazam."
+		},
+		{
+			"language": "en",
+			"displayName": "Shazam Music Identifier",
+			"description": "Identifies music captured by the microphone using Shazam."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/f88a870d9fcd4456c151ae41273744e69369211826622b91172da14f6e83feb2",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "f88a870d9fcd4456c151ae41273744e69369211826622b91172da14f6e83feb2",
+				"_type": "file",
+				"crowdsourced_ai_results": [
+					{
+						"analysis": "Package: attrs (whl)\nVersion: 26.1.0\nDescription: Classes Without Boilerplate\n\nThe analyzed code belongs to an NVDA screen reader add-on ('Identificador de Músicas Shazam') that records microphone audio and queries the Shazam API via the shazamio library. The package includes standard Python 3.12 runtime binaries and pure-Python dependencies; no malicious behavior, backdoor, or data exfiltration was detected.",
+						"category": "code_insight",
+						"id": "f88a870d9fcd4456c151ae41273744e69369211826622b91172da14f6e83feb2-file-palm",
+						"source": "palm",
+						"verdict": "benign"
+					}
+				],
+				"filecondis": {
+					"dhash": "0000000000070200",
+					"raw_md5": "9db0af4b9263d5be99851197cb464d2c"
+				},
+				"first_submission_date": 1797005124,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797005144,
+				"last_submission_date": 1797005124,
+				"md5": "4e87b774816229e3ff937b437c09ec9e",
+				"names": [],
+				"reputation": 0,
+				"sha1": "a0ccd2617a59b444b80fe47d0dd451e88f7d9f78",
+				"sha256": "f88a870d9fcd4456c151ae41273744e69369211826622b91172da14f6e83feb2",
+				"size": 16288734,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
