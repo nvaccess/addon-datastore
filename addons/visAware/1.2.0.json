@@ -1,0 +1,44 @@
+{
+	"addonId": "visAware",
+	"displayName": "Vis Aware",
+	"URL": "https://github.com/cary-rowen/visAware/releases/download/v1.2.0/visAware-1.2.0.nvda-addon",
+	"description": "NVDA add-on for OCR, AI-powered image description, automatic recognition, and AI-assisted computer control.",
+	"sha256": "91b617cc35aa8a24c48697a5433856c551cbaf193301fd5d6b484bbdf311eb3d",
+	"addonVersionName": "1.2.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 2,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "cary-rowen <cary-rowen@outlook.com>",
+	"sourceURL": "https://github.com/cary-rowen/visAware",
+	"license": "GPL v2",
+	"changelog": "### 1.2.0\n\n* Added AI-powered subtitle recognition across video platforms, with support for fullscreen and windowed playback and a choice of Chinese, English, or all subtitles.\n* Added a plain text recognition mode for Ollama to address recognition hangs with some models.\n* Fixed missing line breaks in image descriptions displayed in the virtual recognition results document.\n* Fixed incorrect click positions in some recognition results and prevented results without coordinates from triggering clicks.\n* Fixed screen capture issues when using multiple monitors.\n* Improved cancellation responsiveness and prevented cancelled tasks from retrying.\n* Fixed incorrect display of the add-on settings panels in newer NVDA versions.\n* Updated the local RapidOCR engine.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796949543000,
+	"translations": [
+		{
+			"language": "zh_CN",
+			"displayName": "Vis Aware",
+			"description": "为 NVDA 提供 OCR、AI 图像描述、自动识别和 AI 辅助计算机控制的插件。",
+			"changelog": "### 1.2.0\n\n* 新增基于 AI 的字幕识别，全屏/非全屏播放均可识别，可选择朗读中文、英文或全部字幕，不区分平台。\n* 新增 Ollama 纯文本识别模式，改善部分模型识别卡住的问题。\n* 修复图像描述结果在虚拟文档中未正确分行的问题。\n* 修复部分识别结果点击位置异常，以及无坐标结果触发错误点击的问题。\n* 修复多显示器环境下的截图问题。\n* 改善任务取消响应，避免取消后仍继续重试。\n* 修复新版 NVDA 中插件设置面板显示异常的问题。\n* 更新本地 RapidOCR 引擎。"
+		},
+		{
+			"language": "uk",
+			"displayName": "Vis Aware",
+			"description": "Додаток для NVDA для розпізнавання тексту (OCR), опису зображень на основі ШІ, автоматичного розпізнавання та керування комп’ютером за допомогою ШІ помічника.",
+			"changelog": "### 1.2.0\n\n* Added AI-powered subtitle recognition across video platforms, with support for fullscreen and windowed playback and a choice of Chinese, English, or all subtitles.\n* Added a plain text recognition mode for Ollama to address recognition hangs with some models.\n* Fixed missing line breaks in image descriptions displayed in the virtual recognition results document.\n* Fixed incorrect click positions in some recognition results and prevented results without coordinates from triggering clicks.\n* Fixed screen capture issues when using multiple monitors.\n* Improved cancellation responsiveness and prevented cancelled tasks from retrying.\n* Fixed incorrect display of the add-on settings panels in newer NVDA versions.\n* Updated the local RapidOCR engine."
+		}
+	]
+}
