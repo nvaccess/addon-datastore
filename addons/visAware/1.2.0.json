@@ -40,5 +40,47 @@
 			"description": "Додаток для NVDA для розпізнавання тексту (OCR), опису зображень на основі ШІ, автоматичного розпізнавання та керування комп’ютером за допомогою ШІ помічника.",
 			"changelog": "### 1.2.0\n\n* Added AI-powered subtitle recognition across video platforms, with support for fullscreen and windowed playback and a choice of Chinese, English, or all subtitles.\n* Added a plain text recognition mode for Ollama to address recognition hangs with some models.\n* Fixed missing line breaks in image descriptions displayed in the virtual recognition results document.\n* Fixed incorrect click positions in some recognition results and prevented results without coordinates from triggering clicks.\n* Fixed screen capture issues when using multiple monitors.\n* Improved cancellation responsiveness and prevented cancelled tasks from retrying.\n* Fixed incorrect display of the add-on settings panels in newer NVDA versions.\n* Updated the local RapidOCR engine."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/91b617cc35aa8a24c48697a5433856c551cbaf193301fd5d6b484bbdf311eb3d",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "91b617cc35aa8a24c48697a5433856c551cbaf193301fd5d6b484bbdf311eb3d",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000004070600",
+					"raw_md5": "31e611df5e411250b4f98ed67a1cef56"
+				},
+				"first_submission_date": 1796949551,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796949557,
+				"last_submission_date": 1796949551,
+				"md5": "5c30a503f58056b368e94c97c9a70584",
+				"names": [],
+				"reputation": 0,
+				"sha1": "e92af9c7faf6de5dc7b8c675773026d6c905ae6a",
+				"sha256": "91b617cc35aa8a24c48697a5433856c551cbaf193301fd5d6b484bbdf311eb3d",
+				"size": 50699403,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
