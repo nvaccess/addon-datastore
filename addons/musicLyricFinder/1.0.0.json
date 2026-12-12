@@ -1,0 +1,82 @@
+{
+	"addonId": "musicLyricFinder",
+	"displayName": "Music & Lyrics Finder",
+	"URL": "https://github.com/Surveyor123/musicLyricFinder/releases/download/v1.0.0/musicLyricFinder-1.0.0.nvda-addon",
+	"description": "Identify music playing around you or on your computer, and pull up its lyrics.\nRecognize by listening captures your configured microphone and/or system-audio (loopback) device — either one alone, or both mixed together at once if you've set up both in settings. Recognize from file identifies a track from an audio file already on your computer.\nOnce a track is recognized, fetch and read its lyrics in a browsable window with a single keystroke. The recognized track can optionally be copied to the clipboard automatically, and the beep sound played during recognition can be turned off.",
+	"sha256": "d542fd56a5a3e5626278a4567e570c8959f6a07c3df49b4c79855d62ee9264fd",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 1
+	},
+	"channel": "stable",
+	"publisher": "Çağrı Doğan <cagrid@hotmail.com>",
+	"sourceURL": "https://github.com/Surveyor123/musicLyricFinder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Surveyor123/musicLyricFinder",
+	"changelog": "\n### Added\n- System audio can now be captured directly from Windows' default playback device using WASAPI loopback. It works on any computer, including those without \"Stereo Mix\" or a virtual audio cable such as VB-CABLE. This is the new default system-audio source.\n- When the microphone and the default output device are both selected, they are recorded at the same time and mixed into a single recognition pass. If the microphone fails to deliver audio, recognition continues with system audio alone.\n- The \"System-audio source\" and \"Microphone\" dropdowns now have a \"None\" option, so either source can be turned off completely.\n\n### Changed\n- The \"System-audio / loopback device\" setting is now called \"System-audio source\". \"Default output device (no Stereo Mix needed)\" is the first entry, and devices such as Stereo Mix or CABLE Output appear below it after \"Detect audio devices\".\n- \"Detect audio devices\" now keeps your current system-audio choice and only suggests a microphone.\n- When listening starts, the add-on now announces the actual name of the playback device being captured, e.g. \"Listening via system audio (Speakers (Realtek(R) Audio))…\".\n- Updated the settings note and the \"Open settings\" command description.\n\n### Notes\n- Existing configurations that already use a Stereo Mix or virtual-cable device keep working unchanged.\n- NVDA speech and the progress beeps played through the same output device may be picked up during system-audio capture.\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796111792000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Müzik ve Söz Bulucu",
+			"description": "Etrafınızda veya bilgisayarınızda çalan müziği öğrenin ve şarkı sözlerini bulun.\nDinleyerek tanıma, yapılandırılmış mikrofonunuzu ve/veya sistem ses (geri döngü) cihazınızı yakalar - ya tek başına ya da ayarlarda her ikisini de ayarladıysanız her ikisi aynı anda karıştırılmış olarak. Dosyadan tanı, bilgisayarınızda zaten bulunan bir ses dosyasındaki parçayı tanır.\nBir parça tanındığında, tek bir kısayol tuşuyla şarkı sözlerini incelenebilir bir pencerede gösterin ve okuyun. Tanınan parça isteğe bağlı olarak panoya otomatik olarak kopyalanabilir ve tanıma sırasında çalınan bip sesi kapatılabilir.",
+			"changelog": "\n### Eklendi\n- Sistem sesi artık WASAPI loopback kullanılarak doğrudan Windows'un varsayılan oynatma cihazından yakalanabiliyor. \"Stereo Mix\" veya VB-CABLE gibi sanal bir ses kablosu bulunmayan bilgisayarlar da dahil olmak üzere her bilgisayarda çalışır. Bu, yeni varsayılan sistem sesi kaynağıdır.\n- Mikrofon ve varsayılan çıkış cihazı her ikisi de seçildiğinde, aynı anda kaydedilirler ve tek bir tanıma geçişinde karıştırılırlar. Mikrofon ses iletemezse, tanıma yalnızca sistem sesiyle devam eder.\n- \"Sistem sesi kaynağı\" ve \"Mikrofon\" açılır menülerinde artık \"Yok\" seçeneği bulunuyor; bu sayede her iki kaynaktan biri tamamen kapatılabilir.\n\n### Değişti\n- \"Sistem sesi / döngü geri besleme cihazı\" ayarı artık \"Sistem sesi kaynağı\" olarak adlandırılıyor. \"Varsayılan çıkış cihazı (Stereo Karıştırıcı gerekmez)\" ilk giriş ve Stereo Karıştırıcı veya CABLE Output gibi cihazlar, \"Ses cihazlarını algıla\" işleminden sonra onun altında görünür.\n- \n- Dinleme başladığında, eklenti artık yakalanan oynatma cihazının gerçek adını duyurur, örneğin \"Sistem sesiyle dinleme (Hoparlörler (Realtek (R) Ses)) ...\".\n- Ayarlar notu ve \"Ayarları aç\" komut açıklaması güncellendi.\n\n### Notlar\n- Halihazırda bir Stereo Karıştırıcı veya sanal kablolu aygıt kullanan mevcut yapılandırmalar değişmeden çalışmaya devam eder.\n- Sistem sesi kaydı sırasında aynı çıkış aygıtı üzerinden çalınan NVDA konuşması ve ilerleme uyarı sesleri kaydedilebilir.\n"
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/d542fd56a5a3e5626278a4567e570c8959f6a07c3df49b4c79855d62ee9264fd",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "d542fd56a5a3e5626278a4567e570c8959f6a07c3df49b4c79855d62ee9264fd",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000000302",
+					"raw_md5": "aae0ed89054a1507db23b62ce7c853b3"
+				},
+				"first_submission_date": 1796111800,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796111802,
+				"last_submission_date": 1796111800,
+				"md5": "462dc7daf29a987625db9bbba0923fe4",
+				"names": [],
+				"reputation": 0,
+				"sha1": "bdd000be438c89ca249de66acd8853703c3b6593",
+				"sha256": "d542fd56a5a3e5626278a4567e570c8959f6a07c3df49b4c79855d62ee9264fd",
+				"size": 21123154,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/10442"
+}
