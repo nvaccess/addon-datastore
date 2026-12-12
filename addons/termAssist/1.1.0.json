@@ -1,0 +1,82 @@
+{
+	"addonId": "termAssist",
+	"displayName": "TermAssist — terminal assistant",
+	"URL": "https://github.com/9Peera/termAssist/releases/download/v1.1.0/termAssist-1.1.0.nvda-addon",
+	"description": "Makes PuTTY, KiTTY, Windows Terminal and the Windows console easier to use with NVDA when working on Linux servers: sounds when a command finishes or shows an error, output viewer and line review, editing the command line in a normal edit field, writing multi-line text and files, muting typed characters at password prompts, nano/vim/pager announcements, and a searchable Thai/English Ubuntu command library with 13 service packs (Docker, Nginx, MySQL, PostgreSQL and more) that can pick values from the server. Press NVDA+Control+Shift+P in a terminal, then H for help.",
+	"sha256": "887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+	"addonVersionName": "1.1.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 1,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Peera Pilarit",
+	"sourceURL": "https://github.com/9Peera/termAssist",
+	"license": "GPL v2",
+	"homepage": "https://github.com/9Peera/termAssist",
+	"changelog": "Works with NVDA's event system: screen changes are handled when NVDA reports them instead of constant polling, so the add-on is lighter and reacts faster. Password prompts mute typed characters without changing NVDA settings. Questions use NVDA's own message dialog. Tested with NVDA 2026.3.2 and checked against NVDA's development code.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797063647000,
+	"translations": [
+		{
+			"language": "th",
+			"displayName": "TermAssist — ผู้ช่วยเทอร์มินัล",
+			"description": "ช่วยให้ใช้ PuTTY, KiTTY, Windows Terminal และคอนโซลของ Windows กับ NVDA ได้สะดวกขึ้นเมื่อทำงานกับเซิร์ฟเวอร์ Linux: มีเสียงเมื่อคำสั่งเสร็จหรือมีข้อผิดพลาด หน้าต่างดูผลลัพธ์และอ่านบรรทัดย้อนหลัง แก้ไขคำสั่งในช่องแก้ไขปกติ เขียนข้อความหลายบรรทัดและเขียนไฟล์ ปิดเสียงตัวอักษรที่พิมพ์เมื่อป้อนรหัสผ่าน บอกสถานะ nano/vim/โหมดอ่านทีละหน้า และคลังคำสั่ง Ubuntu สองภาษาที่ค้นหาได้ พร้อมชุดบริการ 13 ชุด (Docker, Nginx, MySQL, PostgreSQL และอื่น ๆ) ที่เลือกค่าจากเซิร์ฟเวอร์ได้ กด NVDA+Control+Shift+P ในเทอร์มินัล แล้วกด H เพื่อดูความช่วยเหลือ",
+			"changelog": "ทำงานร่วมกับระบบเหตุการณ์ของ NVDA: ตรวจหน้าจอเมื่อ NVDA แจ้งว่าข้อความเปลี่ยน แทนการตรวจซ้ำตลอดเวลา จึงเบาเครื่องและตอบสนองเร็วขึ้น ปิดเสียงตัวอักษรตอนป้อนรหัสผ่านโดยไม่แก้ค่าตั้งของ NVDA กล่องถามใช้หน้าต่างข้อความของ NVDA เอง ทดสอบกับ NVDA 2026.3.2 และตรวจกับโค้ด NVDA รุ่นที่กำลังพัฒนาแล้ว"
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0010181c15140000",
+					"raw_md5": "28676863708bf86a9361d8c2285ed447"
+				},
+				"first_submission_date": 1797063651,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797063652,
+				"last_submission_date": 1797063651,
+				"md5": "5dc361070a5bf1b946e613827ab37206",
+				"names": [],
+				"reputation": 0,
+				"sha1": "572b0e60bb756f6a6bf5aff1dbd0bc069917d1ac",
+				"sha256": "887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+				"size": 73060,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/13170"
+}
