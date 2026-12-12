@@ -35,5 +35,47 @@
 			"description": "ช่วยให้ใช้ PuTTY, KiTTY, Windows Terminal และคอนโซลของ Windows กับ NVDA ได้สะดวกขึ้นเมื่อทำงานกับเซิร์ฟเวอร์ Linux: มีเสียงเมื่อคำสั่งเสร็จหรือมีข้อผิดพลาด หน้าต่างดูผลลัพธ์และอ่านบรรทัดย้อนหลัง แก้ไขคำสั่งในช่องแก้ไขปกติ เขียนข้อความหลายบรรทัดและเขียนไฟล์ ปิดเสียงตัวอักษรที่พิมพ์เมื่อป้อนรหัสผ่าน บอกสถานะ nano/vim/โหมดอ่านทีละหน้า และคลังคำสั่ง Ubuntu สองภาษาที่ค้นหาได้ พร้อมชุดบริการ 13 ชุด (Docker, Nginx, MySQL, PostgreSQL และอื่น ๆ) ที่เลือกค่าจากเซิร์ฟเวอร์ได้ กด NVDA+Control+Shift+P ในเทอร์มินัล แล้วกด H เพื่อดูความช่วยเหลือ",
 			"changelog": "ทำงานร่วมกับระบบเหตุการณ์ของ NVDA: ตรวจหน้าจอเมื่อ NVDA แจ้งว่าข้อความเปลี่ยน แทนการตรวจซ้ำตลอดเวลา จึงเบาเครื่องและตอบสนองเร็วขึ้น ปิดเสียงตัวอักษรตอนป้อนรหัสผ่านโดยไม่แก้ค่าตั้งของ NVDA กล่องถามใช้หน้าต่างข้อความของ NVDA เอง ทดสอบกับ NVDA 2026.3.2 และตรวจกับโค้ด NVDA รุ่นที่กำลังพัฒนาแล้ว"
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0010181c15140000",
+					"raw_md5": "28676863708bf86a9361d8c2285ed447"
+				},
+				"first_submission_date": 1797063651,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797063652,
+				"last_submission_date": 1797063651,
+				"md5": "5dc361070a5bf1b946e613827ab37206",
+				"names": [],
+				"reputation": 0,
+				"sha1": "572b0e60bb756f6a6bf5aff1dbd0bc069917d1ac",
+				"sha256": "887a526d442f258c0f30774030b0234e7e9456c722db30fee4ef581dbbde74fa",
+				"size": 73060,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
