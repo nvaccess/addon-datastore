@@ -1,0 +1,32 @@
+{
+	"addonId": "GithubStatMonitor",
+	"displayName": "GitHub Stat Monitor",
+	"URL": "https://github.com/NVDATH/Github-Stat-Monitor/releases/download/v1.0.0/GithubStatMonitor-1.0.0.nvda-addon",
+	"description": "GitHub Stat Monitor keeps an eye on the download counts of GitHub releases. Add the repositories you care about, and the add-on checks them in the background and tells you which ones had new downloads or a new release since you last looked.\n\nFeatures:\n• Background checks at an interval you choose, from every 5 minutes to every 24 hours, or off. The first one is made about 30 seconds after NVDA starts.\n• Two commands without default shortcuts, to assign in the Input Gestures dialog: check now (with a progress beep) and show the results. Press the second one twice quickly to open the window even when nothing changed. The window is also in the Tools menu of NVDA, and it has a Settings button.\n• One window for the results and for the repositories. It works like folders: open a repository to see its releases and a release to see its files. The title shows when the data was fetched or the totals, the label of the list says what is listed, and the status bar shows how many GitHub requests were used.\n• Show the downloads of the latest release or the total of all releases, list all repositories or only those that changed since you last viewed them, sort them by downloads or by new downloads, and optionally see the change as 12 (+3).\n• Refresh one repository (F5) or all of them (Ctrl+F5) without leaving the window.\n• Add repositories by owner/name or by pasting their address, rename them (F2), remove them (Delete) and put them in the order you like (Ctrl+Up and Ctrl+Down).\n• The same actions, the most used first, are in the context menu of the list (Applications key or Shift+F10), with two check items to choose for each repository whether to follow its download statistics, its new releases, or both.\n• An Info window for the focused repository, release or file: when a release was published and where, the size of a file, when a repository was last fetched, and the list of its releases with their dates and downloads.\n• Optional alerts for new releases of your repositories, spoken or as a dialog that asks whether to see the details, for all releases, stable ones only or pre-releases only. They use the same checks, so they need no extra request to GitHub.\n• Open the GitHub page of a repository, a release or a file in your web browser (Ctrl+O), and start the download of a file there (Ctrl+D, or Enter on a file), from buttons, the context menu or the Info window.\n• Add fills in the repository you copied, when the clipboard holds one, and the list of files shows their sizes.",
+	"sha256": "ffca657c0f88a8c64f4a6f33cf71968a3ab017a987acc82d8f81027c86c1fca4",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "NVDA_TH",
+	"sourceURL": "https://github.com/NVDATH/Github-Stat-Monitor",
+	"license": "GPL v2",
+	"homepage": "https://github.com/NVDATH/github-stat-monitor",
+	"changelog": "* First release of GitHub Stat Monitor.\n* Checks the download counts of the GitHub releases of the repositories you add, in the background or when you ask, and tells you which ones had new downloads or a new release since you last looked.\n* One window that works like folders: repositories, their releases and their files. Refresh, add, rename, sort and reorder repositories there, see more about any row in an Info window, and open its page on GitHub or start a download in your web browser.\n* Choose for each repository whether to follow its download statistics, its new releases, or both, and optionally get an alert when a new release appears.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797035504000,
+	"translations": []
+}
