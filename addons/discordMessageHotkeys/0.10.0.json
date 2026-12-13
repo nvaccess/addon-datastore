@@ -1,0 +1,31 @@
+{
+	"addonId": "discordMessageHotkeys",
+	"displayName": "Discord Message Hotkeys",
+	"URL": "https://github.com/Leos-Khai/discord-message-hotkeys/releases/download/v0.10.0/discordMessageHotkeys-v0.10.0.nvda-addon",
+	"description": "Read the last 10 messages in the current Discord channel with Alt+1 (newest) through Alt+0 (10th newest). Press the same key twice quickly to reply to that message. Alt+D moves focus to the first unread message (the 'New messages' marker). Alt+V opens the focused message in a read-only window for reviewing with the arrow keys. Ctrl+Shift+S moves focus to the current server in the server list, and Ctrl+Shift+C to the current channel or direct message in the channel list. Ctrl+Shift+Z moves focus to the message box, or the first friend on the Friends page; Ctrl+Shift+A to the first person in Active Now; Ctrl+Shift+X to the user status and settings area. In the new Rust (Phoenix) client, which NVDA cannot browse on its own, the add-on provides browse mode: arrow through messages, quick navigation keys, the Elements List and find. Alt+Shift+N cycles auto-reading of incoming messages in the open channel (off, polite, interrupt); the default is also set in NVDA Settings. NVDA+Ctrl+Shift+F10 saves a structure dump to the Downloads folder for debugging. Outside a channel the hotkeys warn quickly instead of hanging. The message-list search is bounded, time-limited, and cached so it cannot freeze NVDA.",
+	"sha256": "1246e5a43fb3a3e1bd512a9b5c345cbf308c39d2c3206f47fdd19d8a656072c0",
+	"addonVersionName": "0.10.0",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 10,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2022,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"channel": "beta",
+	"publisher": "Leos",
+	"sourceURL": "https://github.com/Leos-Khai/discord-message-hotkeys",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Leos-Khai/discord-message-hotkeys",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797125399000,
+	"translations": []
+}
