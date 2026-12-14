@@ -1,0 +1,39 @@
+{
+	"addonId": "musicLyricFinder",
+	"displayName": "Music & Lyrics Finder",
+	"URL": "https://github.com/Surveyor123/musicLyricFinder/releases/download/v1.0.1/musicLyricFinder-1.0.1.nvda-addon",
+	"description": "Identify music playing around you or on your computer, and pull up its lyrics.\nRecognize by listening captures your configured microphone and/or system-audio (loopback) device — either one alone, or both mixed together at once if you've set up both in settings. Recognize from file identifies a track from an audio file already on your computer.\nOnce a track is recognized, fetch and read its lyrics in a browsable window with a single keystroke. The recognized track can optionally be copied to the clipboard automatically, and the beep sound played during recognition can be turned off.",
+	"sha256": "5f597e10e1d22ebbfe061ad19106c7ed68fca0b841cb66ac74f6e76d33cf219e",
+	"addonVersionName": "1.0.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 1
+	},
+	"channel": "stable",
+	"publisher": "Çağrı Doğan <cagrid@hotmail.com>",
+	"sourceURL": "https://github.com/Surveyor123/musicLyricFinder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Surveyor123/musicLyricFinder",
+	"changelog": "\n### Added\n- Optionally save found lyrics as UTF-8 text files. Choose a destination folder in Settings, or leave the folder field empty to use Documents\\musicLyricFinder. This applies to both automatic lyric lookups and the Show Lyrics command.\n\n### Changed\n- Updated the system audio setup instructions to explain that WASAPI loopback works without Stereo Mix or a virtual audio cable.\n- Documented the audio fingerprint sent to Shazam and the artist and title sent to lrclib.net.\n\n### Fixed\n- Ignore audio device detection results after the settings panel closes.\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797264962000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Müzik ve Söz Bulucu",
+			"description": "Etrafınızda veya bilgisayarınızda çalan müziği öğrenin ve şarkı sözlerini bulun.\nDinleyerek tanıma, yapılandırılmış mikrofonunuzu ve/veya sistem ses (geri döngü) cihazınızı yakalar - ya tek başına ya da ayarlarda her ikisini de ayarladıysanız her ikisi aynı anda karıştırılmış olarak. Dosyadan tanı, bilgisayarınızda zaten bulunan bir ses dosyasındaki parçayı tanır.\nBir parça tanındığında, tek bir kısayol tuşuyla şarkı sözlerini incelenebilir bir pencerede gösterin ve okuyun. Tanınan parça isteğe bağlı olarak panoya otomatik olarak kopyalanabilir ve tanıma sırasında çalınan bip sesi kapatılabilir.",
+			"changelog": "\n### Added\n- Optionally save found lyrics as UTF-8 text files. Choose a destination folder in Settings, or leave the folder field empty to use Documents\\musicLyricFinder. This applies to both automatic lyric lookups and the Show Lyrics command.\n\n### Changed\n- Updated the system audio setup instructions to explain that WASAPI loopback works without Stereo Mix or a virtual audio cable.\n- Documented the audio fingerprint sent to Shazam and the artist and title sent to lrclib.net.\n\n### Fixed\n- Ignore audio device detection results after the settings panel closes.\n"
+		}
+	]
+}
