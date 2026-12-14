@@ -1,0 +1,38 @@
+{
+	"addonId": "AiSound5",
+	"displayName": "AiSound5 Chinese TTS Add-On For NVDA",
+	"URL": "https://github.com/nvdacn/AiSound5/releases/download/2026.12.14/AiSound5-2026.12.14.nvda-addon",
+	"description": "This is an NVDA speech synthesizer that supports Chinese and requires no other dependencies.",
+	"sha256": "b5e2b3d983caa6c8f4aeabbbf70d178902cad80f35bbfd826a496f9a434891d7",
+	"addonVersionName": "2026.12.14",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 12,
+		"patch": 14
+	},
+	"minNVDAVersion": {
+		"major": 2023,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "NVDA Contributors",
+	"sourceURL": "https://github.com/nvdacn/AiSound5",
+	"license": "GPL 2",
+	"changelog": "### 2026.12.14\n\n- Added native support for 32-bit and 64-bit NVDA without a 32-bit speech bridge.\n- Added Chinese/English dual voice mode, with independent rate, pitch and volume settings for the second voice.\n- Added an adjustable rate multiplier from 1.0 to 6.0.\n- Added a reading style setting.\n- Updated translations and documentation.\n- Requires NVDA 2023.1 or later.",
+	"licenseURL": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+	"submissionTime": 1797252687000,
+	"translations": [
+		{
+			"language": "zh_CN",
+			"displayName": "AiSound5 中文语音合成器",
+			"description": "这是一个支持中文的 NVDA 语音合成器，无需其他依赖。",
+			"changelog": "### 2026.12.14\n\n- 原生支持 32 位和 64 位 NVDA，无需 32 位语音桥接。\n- 支持中英文双语音切换，第二语音可独立调整语速、音调和音量。\n- 新增 1.0–6.0 倍语速调节。\n- 支持设置朗读风格。\n- 更新翻译和文档。\n- 最低支持 NVDA 2023.1。"
+		}
+	]
+}
