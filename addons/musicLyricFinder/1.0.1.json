@@ -35,5 +35,47 @@
 			"description": "Etrafınızda veya bilgisayarınızda çalan müziği öğrenin ve şarkı sözlerini bulun.\nDinleyerek tanıma, yapılandırılmış mikrofonunuzu ve/veya sistem ses (geri döngü) cihazınızı yakalar - ya tek başına ya da ayarlarda her ikisini de ayarladıysanız her ikisi aynı anda karıştırılmış olarak. Dosyadan tanı, bilgisayarınızda zaten bulunan bir ses dosyasındaki parçayı tanır.\nBir parça tanındığında, tek bir kısayol tuşuyla şarkı sözlerini incelenebilir bir pencerede gösterin ve okuyun. Tanınan parça isteğe bağlı olarak panoya otomatik olarak kopyalanabilir ve tanıma sırasında çalınan bip sesi kapatılabilir.",
 			"changelog": "\n### Added\n- Optionally save found lyrics as UTF-8 text files. Choose a destination folder in Settings, or leave the folder field empty to use Documents\\musicLyricFinder. This applies to both automatic lyric lookups and the Show Lyrics command.\n\n### Changed\n- Updated the system audio setup instructions to explain that WASAPI loopback works without Stereo Mix or a virtual audio cable.\n- Documented the audio fingerprint sent to Shazam and the artist and title sent to lrclib.net.\n\n### Fixed\n- Ignore audio device detection results after the settings panel closes.\n"
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/5f597e10e1d22ebbfe061ad19106c7ed68fca0b841cb66ac74f6e76d33cf219e",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "5f597e10e1d22ebbfe061ad19106c7ed68fca0b841cb66ac74f6e76d33cf219e",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000000302",
+					"raw_md5": "aae0ed89054a1507db23b62ce7c853b3"
+				},
+				"first_submission_date": 1797264972,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797265026,
+				"last_submission_date": 1797264972,
+				"md5": "4ea5abc38f3b27aec5d8b84dd588f94e",
+				"names": [],
+				"reputation": 0,
+				"sha1": "854d1154d3ed1e024f909ce3eb40f2bf9bd5a345",
+				"sha256": "5f597e10e1d22ebbfe061ad19106c7ed68fca0b841cb66ac74f6e76d33cf219e",
+				"size": 21122439,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
