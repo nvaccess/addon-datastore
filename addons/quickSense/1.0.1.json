@@ -1,0 +1,32 @@
+{
+	"addonId": "quickSense",
+	"displayName": "QuickSense",
+	"URL": "https://github.com/mohitm1y1/quicksense/releases/download/v1.0.1/quickSense-1.0.1.nvda-addon",
+	"description": "\nQuickSense is an NVDA add-on for translating text, summarizing text with Groq or Gemini AI, and working with documents.\n\nFeatures:\n- Translate the current line, selected text, or whole review text with Google Translate.\n- Choose source and target languages in NVDA Settings under QuickSense.\n- Open the QuickSense command layer with NVDA+Shift+Q.\n\t- Press T to translate, S to summarize text with Groq or Gemini, or D for Document Assistant.\n- Use Document Assistant with TXT, DOCX, PDF, and EPUB files to ask questions, summarize content, or convert documents locally.\n- Choose whether translations are spoken, copied to the clipboard, or both.\n- Manage online translation and AI requests in the QuickSense Privacy settings.\n\nQuickSense helps blind users translate, understand, and work with text without leaving their current application.\n",
+	"sha256": "24169788543826422d3fcb27bec6c329db8798c4dd54254ba2eaec1c58b619d5",
+	"addonVersionName": "1.0.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Mohit",
+	"sourceURL": "https://github.com/mohitm1y1/QuickSense/",
+	"license": "GPL v2",
+	"homepage": "https://github.com/mohitm1y1/QuickSense",
+	"changelog": "\nVersion 1.0.1\n\n- Each user now enters their own AI key in QuickSense settings, on the new Models and API tab. You can choose Groq or Gemini.\n- Online features are off until you answer a one-time privacy question.\n- Long translations and long documents are split into parts so they no longer fail. Progress is spoken.\n- The default Gemini model is updated, because Google retired the old one.\n- Models and API tab: choose the AI service first, then only that service's key and model boxes are shown.\n- AI settings are saved right away.\n- EPUB books are read in the correct chapter order.\n- Scanned PDFs now give a clear message.\n- Safer reading of DOCX and EPUB files, with size limits.\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797262814000,
+	"translations": []
+}
