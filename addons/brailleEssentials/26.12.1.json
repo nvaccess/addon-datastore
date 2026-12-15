@@ -131,5 +131,47 @@
 			"description": "This add-on provides essential features for NVDA users relying on braille support. The following features, deriving from Braille Extender, are available:\n\n* Reload two favorite braille display with shortcuts.\n* Automatic review cursor tethering in terminal role like in PuTTY, Powershell, bash, cmd.\n* Auto scroll.\n* Switch between several input/output braille tables.\n* Mark the text with special attributes through dot 7, dot 8 or both.\n* Use two output braille tables simultaneously.\n* Display tab signs as spaces.\n* Reverse forward scroll and back scroll buttons.\n* Say the current line during text scrolling either in review mode, or in focus mode or both.\n* Translate text easily in Unicode braille and vice versa. E.g.: z <--> ⠵.\n* Convert cell description to Unicode braille and vice versa. E.g.: 123 <--> ⠇.\n* Lock braille keyboard.\n* Launch an application/URL with gesture.\n* Braille dictionaries.\n* Type with one-hand from braille keyboard.\n* Display undefined characters from braille tables (including emojis) using altenative representations.\n* Enter any character from braille keyboard (including emojis).\n* Skip blank lines during text scrolling.\n* Speech History Mode.\n\nAnd much more.\n\nFor some braille displays, it extends the braille display commands to provide:\n\n* Offer complete gesture maps including function keys, multimedia keys, quick navigation, etc.\n* Emulate modifier keys, and thus any keyboard shortcut\n* Offer several keyboard configurations concerning the possibility to input dots 7 and 8, enter and backspace\n* Add actions and quick navigation through a rotor",
 			"changelog": "* Updated the add-on code to BrailleExtender commit 2feb287d (2026-11-08):\n\t* NVDA will no longer enter browse mode in Microsoft Word automatically if using braille rotor feature.\n* In Microsoft Word, skip rotor focus-context probing when no braille display is connected, avoiding long UI Automation element scans on large documents (contributed by serrebidev).\n* NVDA will replace tab characters with appropriate number of space characters (contributed by AdamMagued)."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/439e06e5352c4a0a6b2f924b6ff95119d3a88331d4b8faa29003bfdc0e9b78e8",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "439e06e5352c4a0a6b2f924b6ff95119d3a88331d4b8faa29003bfdc0e9b78e8",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000070600",
+					"raw_md5": "1689b6395ffce650f249805722de5f12"
+				},
+				"first_submission_date": 1797335648,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797335650,
+				"last_submission_date": 1797335648,
+				"md5": "8652589b479548c1d74f824804e4a04b",
+				"names": [],
+				"reputation": 0,
+				"sha1": "80d1e27ee9d7b80a0ff46fb74442ca8fea3c2966",
+				"sha256": "439e06e5352c4a0a6b2f924b6ff95119d3a88331d4b8faa29003bfdc0e9b78e8",
+				"size": 838088,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
