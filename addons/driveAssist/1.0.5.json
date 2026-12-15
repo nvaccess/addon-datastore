@@ -1,0 +1,38 @@
+{
+	"addonId": "driveAssist",
+	"displayName": "DriveAssist - Google Drive for NVDA",
+	"URL": "https://github.com/9Peera/driveAssist/releases/download/v1.0.5/DriveAssist-1.0.5.nvda-addon",
+	"description": "Use Google Drive quickly with the keyboard. Drive Commander lets you browse, search and manage files in Google Drive for desktop, with bilingual Thai/English speech and earcons. Layer key: NVDA+Shift+G.",
+	"sha256": "c93517ba2d45bafddf8271d89079a65d4227759ae5338db6918b8feba6183aae",
+	"addonVersionName": "1.0.5",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 5
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Peera Pilarit",
+	"sourceURL": "https://github.com/9Peera/driveAssist",
+	"license": "GPL v2",
+	"homepage": "https://github.com/9Peera/driveAssist",
+	"changelog": "- When a copy, download or upload starts, NVDA says it is running in the background and you can keep using your computer; the size is included\n- เมื่อเริ่มคัดลอก ดาวน์โหลด หรืออัปโหลด NVDA จะบอกขนาดไฟล์ และบอกว่างานทำอยู่เบื้องหลัง ใช้เครื่องต่อได้เลย\n- Progress announcements can be turned on or off and set to every 1, 5, 10, 20, 25, 30, 40 or 50 percent, or every 10 seconds, 30 seconds, 1 minute or 2 minutes (Settings > DriveAssist). In percent mode, if a transfer has made no new progress for a minute, NVDA says it is still running\n- เปิดหรือปิดการอ่านความคืบหน้าได้ และเลือกความถี่ได้ ทุก 1, 5, 10, 20, 25, 30, 40, 50 เปอร์เซ็นต์ หรือทุก 10 วินาที 30 วินาที 1 นาที 2 นาที (การตั้งค่า > DriveAssist) แบบเปอร์เซ็นต์ หากงานไม่ขยับนานเกิน 1 นาที จะบอกว่ายังไม่เสร็จ ทำงานอยู่เบื้องหลัง\n- NVDA+Shift+G then Shift+P turns progress announcements on or off quickly; P now also says how much has been transferred\n- กด NVDA+Shift+G แล้ว Shift+P เพื่อเปิดหรือปิดการอ่านความคืบหน้าอย่างรวดเร็ว และ P บอกด้วยว่าถ่ายโอนไปแล้วเท่าไรจากทั้งหมด\n- Copy and paste with File Explorer: Ctrl+C in Drive Commander, then Ctrl+V in a File Explorer folder or on the desktop puts the files on your computer\n- คัดลอกและวางกับ File Explorer: กด Ctrl+C ใน Drive Commander แล้วกด Ctrl+V ในโฟลเดอร์ของ File Explorer หรือบนเดสก์ท็อป เพื่อเอาไฟล์ลงเครื่อง\n- Large files (over 10 MB), folders and online files are pasted by DriveAssist in the background, straight from Google Drive into that folder, with spoken progress and no temporary copies, so File Explorer, NVDA and Windows do not freeze. Small files and pasting text work as usual\n- ไฟล์ใหญ่กว่า 10 MB โฟลเดอร์ และไฟล์ในบัญชีออนไลน์ DriveAssist จะวางให้เบื้องหลัง คัดลอกจาก Google Drive ตรงไปยังโฟลเดอร์นั้น พร้อมบอกความคืบหน้า และไม่สร้างสำเนาชั่วคราว File Explorer, NVDA และ Windows จึงไม่ค้าง ไฟล์เล็กและการวางข้อความยังทำงานตามปกติ\n- Ctrl+V in Drive Commander uploads files copied in File Explorer\n- คัดลอกไฟล์ใน File Explorer แล้วกด Ctrl+V ใน Drive Commander เพื่ออัปโหลด\n- Ctrl+C on online files also puts their links on the clipboard\n- Ctrl+C ที่ไฟล์ในบัญชีออนไลน์จะคัดลอกลิงก์ไว้ในคลิปบอร์ดด้วย วางในอีเมลหรือแชตได้\n- Ctrl+Shift+D downloads to a folder of your choice (the last folder is remembered)\n- Ctrl+Shift+D ดาวน์โหลดไปที่โฟลเดอร์ที่เลือกเอง (จำโฟลเดอร์ล่าสุดไว้)\n- The Windows clipboard is used directly and only from background threads, so NVDA never waits on it",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797318450000,
+	"translations": [
+		{
+			"language": "th",
+			"displayName": "DriveAssist - ผู้ช่วย Google Drive สำหรับ NVDA",
+			"description": "ใช้งาน Google Drive ได้รวดเร็วด้วยคีย์บอร์ด Drive Commander ช่วยเรียกดู ค้นหา และจัดการไฟล์ใน Google Drive for desktop พร้อมเสียงพูดไทย/อังกฤษและเสียงสัญญาณ คีย์ layer: NVDA+Shift+G"
+		}
+	]
+}
