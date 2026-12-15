@@ -1,0 +1,80 @@
+{
+	"addonId": "messageSweeper",
+	"displayName": "Message Sweeper - Clean Slack & Teams messages for NVDA",
+	"URL": "https://github.com/kinto-technologies/message-sweeper/releases/download/v1.1.1/messageSweeper-1.1.1.nvda-addon",
+	"description": "When you focus a message in Slack or Microsoft Teams, NVDA reads what the app exposes: raw URLs, long runs of emoji labels and fullwidth decoration, leftover markdown symbols, and the sender, body, time and reactions in an order that is hard to follow. Message Sweeper rewrites that announcement: URLs are replaced with the title of the page they point to, runs of decorative emoji are removed and reported separately as a count, markdown and decoration are stripped, and the message is spoken as sender, body, links, time, reactions. The same cleaned text is sent to a braille display.\nOnly consecutive runs of emoji are removed, so emoji that carry information - one per line in a weekly schedule, for example - survive. That is the difference from simply lowering NVDA's symbol level, which applies everywhere and cannot tell decoration from content.\nA toggle command turns processing on or off. No key is assigned to it by default, so give it one under Message Sweeper in NVDA's Input Gestures dialog if you want it. The run length that counts as decoration, where the emoji summary is announced, and what to say when a page title cannot be fetched are configurable in NVDA's Settings, under Message Sweeper.\nFetching page titles requires an internet connection. Verified with Slack Desktop and the new Microsoft Teams on Windows 11.",
+	"sha256": "3ec56ce47480706d304438ee5a377a5bd457b0191071ef6d7276c3c6e225f731",
+	"addonVersionName": "1.1.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 1,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2027,
+		"minor": 1,
+		"patch": 0
+	},
+	"channel": "beta",
+	"publisher": "KINTO Technologies Corporation",
+	"sourceURL": "https://github.com/kinto-technologies/message-sweeper/",
+	"license": "GPL v2",
+	"homepage": "https://github.com/kinto-technologies/message-sweeper",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796776291000,
+	"translations": [
+		{
+			"language": "ja",
+			"displayName": "Message Sweeper - Slack と Teams のメッセージを NVDA で読みやすくする",
+			"description": "Slack や Microsoft Teams のメッセージにフォーカスすると、NVDA はアプリが渡してくる内容をそのまま読み上げます。生の URL、延々と続く絵文字ラベルや全角の装飾、取り残された markdown 記号、そして送信者・本文・時刻・リアクションが追いにくい順序で並びます。Message Sweeper はこの読み上げを組み替えます。URL はリンク先のページタイトルに置き換え、装飾として並んだ絵文字は本文から取り除いて個数だけを別に伝え、markdown と装飾記号を落とし、送信者・本文・リンク・時刻・リアクションの順に読み上げます。同じ整形済みのテキストを点字ディスプレイにも送ります。\n取り除くのは連続した並びだけなので、情報として意味のある絵文字（週間予定の1行に1つ、など）はそのまま残ります。ここが、NVDA の記号読み上げレベルを下げる方法との違いです。記号レベルはすべての場面に一律で効き、装飾と内容を区別できません。\n処理の有効・無効は切り替えコマンドで行います。既定ではキーが割り当てられていないので、必要なときは NVDA の「入力ジェスチャ」の「Message Sweeper」から割り当ててください。装飾とみなす連続の長さ、絵文字の個数を伝える位置、ページタイトルが取得できなかったときの読み上げは、NVDA の設定の「Message Sweeper」で変更できます。\nページタイトルの取得にはインターネット接続が必要です。Slack Desktop と新しい Microsoft Teams（Windows 11）で動作を確認しています。"
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/3ec56ce47480706d304438ee5a377a5bd457b0191071ef6d7276c3c6e225f731",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "3ec56ce47480706d304438ee5a377a5bd457b0191071ef6d7276c3c6e225f731",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0010181c1d280000",
+					"raw_md5": "7036eb9766a6ebf20c21bba23c41f8f7"
+				},
+				"first_submission_date": 1796776296,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796776297,
+				"last_submission_date": 1796776296,
+				"md5": "2157ecd9a85b591e2f4c7c2192659916",
+				"names": [],
+				"reputation": 0,
+				"sha1": "84c3932b1897e7e2e031856cc3af69cb03ef73f2",
+				"sha256": "3ec56ce47480706d304438ee5a377a5bd457b0191071ef6d7276c3c6e225f731",
+				"size": 44499,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/11122"
+}
