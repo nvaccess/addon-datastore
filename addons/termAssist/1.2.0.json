@@ -1,0 +1,39 @@
+{
+	"addonId": "termAssist",
+	"displayName": "TermAssist — terminal assistant",
+	"URL": "https://github.com/9Peera/termAssist/releases/download/v1.2.0/termAssist-1.2.0.nvda-addon",
+	"description": "Makes PuTTY, KiTTY, Windows Terminal and the Windows console easier to use with NVDA when working on Linux servers: sounds when a command finishes or shows an error, output viewer and line review, editing the command line in a normal edit field, writing multi-line text and files, muting typed characters at password prompts, nano/vim/pager announcements, and a searchable Thai/English Ubuntu command library with 13 service packs (Docker, Nginx, MySQL, PostgreSQL and more) that can pick values from the server. Press NVDA+Control+Shift+P in a terminal, then H for help.",
+	"sha256": "d57a356a2f21322f2a09c08ff46454185b5ee7686120a4ee86fceb282ea4d7ec",
+	"addonVersionName": "1.2.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Peera Pilarit",
+	"sourceURL": "https://github.com/9Peera/termAssist",
+	"license": "GPL v2",
+	"homepage": "https://github.com/9Peera/termAssist",
+	"changelog": "New: open a terminal in the folder you are looking at. Press NVDA+Control+Shift+T in File Explorer, on the desktop or in a local terminal, choose Command Prompt, PowerShell, Windows Terminal (any profile), Git Bash, MSYS2, Cygwin, WSL, PuTTY or KiTTY sessions, Visual Studio developer prompts or your own program, optionally as administrator. Linux-style shells open in Windows Terminal for the best NVDA reading.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797314491000,
+	"translations": [
+		{
+			"language": "th",
+			"displayName": "TermAssist — ผู้ช่วยเทอร์มินัล",
+			"description": "ช่วยให้ใช้ PuTTY, KiTTY, Windows Terminal และคอนโซลของ Windows กับ NVDA ได้สะดวกขึ้นเมื่อทำงานกับเซิร์ฟเวอร์ Linux: มีเสียงเมื่อคำสั่งเสร็จหรือมีข้อผิดพลาด หน้าต่างดูผลลัพธ์และอ่านบรรทัดย้อนหลัง แก้ไขคำสั่งในช่องแก้ไขปกติ เขียนข้อความหลายบรรทัดและเขียนไฟล์ ปิดเสียงตัวอักษรที่พิมพ์เมื่อป้อนรหัสผ่าน บอกสถานะ nano/vim/โหมดอ่านทีละหน้า และคลังคำสั่ง Ubuntu สองภาษาที่ค้นหาได้ พร้อมชุดบริการ 13 ชุด (Docker, Nginx, MySQL, PostgreSQL และอื่น ๆ) ที่เลือกค่าจากเซิร์ฟเวอร์ได้ กด NVDA+Control+Shift+P ในเทอร์มินัล แล้วกด H เพื่อดูความช่วยเหลือ",
+			"changelog": "ใหม่: เปิดเทอร์มินัลที่โฟลเดอร์ที่กำลังดูอยู่ กด NVDA+Control+Shift+T ใน File Explorer บนเดสก์ท็อป หรือในเทอร์มินัลบนเครื่อง แล้วเลือก Command Prompt, PowerShell, Windows Terminal (ทุกโปรไฟล์), Git Bash, MSYS2, Cygwin, WSL, เซสชัน PuTTY หรือ KiTTY, Developer Prompt ของ Visual Studio หรือโปรแกรมที่เพิ่มเอง เปิดแบบผู้ดูแลระบบได้ shell แบบ Linux จะเปิดใน Windows Terminal เพื่อให้ NVDA อ่านได้ดีที่สุด"
+		}
+	]
+}
