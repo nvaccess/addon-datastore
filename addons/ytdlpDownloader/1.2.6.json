@@ -1,0 +1,85 @@
+{
+	"addonId": "ytdlpDownloader",
+	"displayName": "Video and Audio Downloader",
+	"URL": "https://github.com/uzunfikret71-stack/nvda-ytdlp-downloader/releases/download/v1.2.6/Video-and-Audio-Downloader-1.2.6.nvda-addon",
+	"description": "Download individual videos and playlists as video or audio from NVDA. Audio downloads offer options to add media metadata and cover art in supported formats.",
+	"sha256": "dfb66547a2b640e73b4325f757d4a73a2240593610c6f1592c98b55cb4c9529f",
+	"addonVersionName": "1.2.6",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 2,
+		"patch": 6
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 3,
+		"patch": 3
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 1
+	},
+	"channel": "stable",
+	"publisher": "Fikret Uzun",
+	"sourceURL": "https://github.com/uzunfikret71-stack/nvda-ytdlp-downloader/tree/v1.2.6",
+	"license": "GPL v2",
+	"homepage": "https://github.com/uzunfikret71-stack/nvda-ytdlp-downloader",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797248030000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Video ve Ses İndirici",
+			"description": "NVDA içinden tek videoları ve oynatma listelerini video veya ses olarak indirmeyi sağlar. Ses indirmelerinde medya bilgisi ve desteklenen biçimlerde kapak görseli ekleme seçenekleri sunar."
+		},
+		{
+			"language": "he",
+			"displayName": "מוריד וידאו ואודיו",
+			"description": "מאפשר הורדת סרטונים בודדים ופלייליסטים מתוך NVDA, כווידאו או כאודיו, באמצעות yt-dlp ו־FFmpeg. בהורדות אודיו מציע הוספת מידע מדיה ותמונת עטיפה בפורמטים הנתמכים. תורגם לעברית על ידי ערן אוזן."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/dfb66547a2b640e73b4325f757d4a73a2240593610c6f1592c98b55cb4c9529f",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "dfb66547a2b640e73b4325f757d4a73a2240593610c6f1592c98b55cb4c9529f",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000020302",
+					"raw_md5": "d6e9816816d9bbebc10d32969ca9ccde"
+				},
+				"first_submission_date": 1797248037,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797248132,
+				"last_submission_date": 1797248037,
+				"md5": "2eaf7175faba4f69b1ab02a96c670b43",
+				"names": [],
+				"reputation": 0,
+				"sha1": "9df6881c7b98d54bc55014c4dfe49f4ca1e1a432",
+				"sha256": "dfb66547a2b640e73b4325f757d4a73a2240593610c6f1592c98b55cb4c9529f",
+				"size": 217540661,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/9455"
+}
