@@ -1,0 +1,81 @@
+{
+	"addonId": "caretPassedText",
+	"displayName": "Caret Passed Text (aka Careta)",
+	"URL": "https://github.com/zaorion/caretPassedText/releases/download/v1.0.0/caretPassedText-1.0.0.nvda-addon",
+	"description": "Complemento para o NVDA que fala o texto atravessado pelo cursor, como o TalkBack e o VoiceOver fazem no celular. Funciona em campos de edição com as setas esquerda e direita (caracteres) e com Ctrl+setas (palavras). Com Ctrl+setas, o cursor para no fim da palavra ao avançar e no início ao voltar, o que facilita apagar e corrigir texto. NVDA+Shift+F12 ativa (bipe agudo) e desativa (bipe grave).\n\nNVDA add-on that speaks the text the caret passed over, as TalkBack and VoiceOver do on phones. It works in edit fields with the left and right arrows (characters) and control+arrows (words). With control+arrows, the caret stops at the end of the word when moving forward and at its start when moving back, which makes deleting and fixing text easier. NVDA+Shift+F12 turns it on (high beep) and off (low beep).",
+	"sha256": "2709acebad23ad59f25b281c2a8c16d5f9399c7bd39a9f834b3ae9372067f7a8",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Zaori",
+	"sourceURL": "https://github.com/zaorion/caretPassedText",
+	"license": "GPL v2",
+	"homepage": "https://github.com/zaorion/caretPassedText",
+	"changelog": "Now works in terminals (Command Prompt, PowerShell, Windows Terminal and command line programs such as Claude Code). In terminals, control+arrows use announce only mode. New setting to turn terminals off. Delete and control+delete now speak the deleted text, like backspace, instead of the character that moved into place. Deleted selections are announced too. First stable version.",
+	"licenseURL": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+	"submissionTime": 1796793781000,
+	"translations": [
+		{
+			"language": "pt_BR",
+			"displayName": "Caret Passed Text (aka Careta)",
+			"description": "Complemento para o NVDA que fala o texto atravessado pelo cursor, como o TalkBack e o VoiceOver fazem no celular. Funciona em campos de edição com as setas esquerda e direita (caracteres) e com Ctrl+setas (palavras). Com Ctrl+setas, o cursor para no fim da palavra ao avançar e no início ao voltar, o que facilita apagar e corrigir texto. NVDA+Shift+F12 ativa (bipe agudo) e desativa (bipe grave).\n\nNVDA add-on that speaks the text the caret passed over, as TalkBack and VoiceOver do on phones. It works in edit fields with the left and right arrows (characters) and control+arrows (words). With control+arrows, the caret stops at the end of the word when moving forward and at its start when moving back, which makes deleting and fixing text easier. NVDA+Shift+F12 turns it on (high beep) and off (low beep).",
+			"changelog": "Agora funciona nos terminais (Prompt de Comando, PowerShell, Windows Terminal e programas de linha de comando, como o Claude Code). No terminal, Ctrl+setas usam o modo só anunciar. Nova opção para desligar nos terminais. Delete e Ctrl+Delete agora falam o que foi apagado, como o Backspace, e não o caractere que veio para o lugar. Texto selecionado apagado também é anunciado. Primeira versão estável."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/2709acebad23ad59f25b281c2a8c16d5f9399c7bd39a9f834b3ae9372067f7a8",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "2709acebad23ad59f25b281c2a8c16d5f9399c7bd39a9f834b3ae9372067f7a8",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "3038383d18100000",
+					"raw_md5": "f5dbdea74f5e7128513a79bb67163eb2"
+				},
+				"first_submission_date": 1796793786,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796793787,
+				"last_submission_date": 1796793786,
+				"md5": "e564960d3e895c812d246ee5f09d95a8",
+				"names": [],
+				"reputation": 0,
+				"sha1": "be161c4d1dea8bdb8bfa9846cf62ff51f6e89866",
+				"sha256": "2709acebad23ad59f25b281c2a8c16d5f9399c7bd39a9f834b3ae9372067f7a8",
+				"size": 24577,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
