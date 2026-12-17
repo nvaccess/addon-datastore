@@ -59,5 +59,673 @@
 			"description": "Descreva telas e imagens, dite por voz, traduza, reescreva textos e faça perguntas sobre conteúdo, com IA local primeiro no seu computador e modelos online opcionais.",
 			"changelog": "1.6.3: na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico com Tab, como os outros campos. 1.6.2: a ajuda virou uma lista, um assunto por item com o texto completo, para ler com as setas, pelo atalho, pelo menu, pelo botão Ajuda e pelo F1 da paleta; a janela de novidades, inclusive a automática ao atualizar, virou lista do mesmo jeito; na janela de histórico, busca, lista de itens e prévia ganharam rótulos anunciados pelo NVDA. 1.6.1: Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser. 1.6.0: ditar em silêncio agora avisa \"Nenhum áudio detectado.\", em vez de não inserir nada em silêncio ou inventar uma transcrição, no ditado, no ditar e traduzir e ao ditar a pergunta sobre a imagem; fala baixinho de verdade continua transcrevendo. Descrever a tela, uma janela ou o foco com a cortina de tela do NVDA ligada agora funciona: a cortina é desligada só para a captura e religada imediatamente depois, no estado exato anterior (temporária ou permanente), sem configuração para mexer; descrição da área de transferência e de arquivo não muda. Se não der para desligar a cortina com segurança, o AccessCription avisa claramente em vez de descrever uma tela preta. 1.5.0: quando o provedor online está sobrecarregado ou a conexão cai, a chamada online agora é repetida antes de voltar para o modelo local: em Configurações, grupo Modelos online, o campo Tentativas online em erro temporário escolhe quantas vezes repetir (de 0 a 5, padrão 2), esperando 5 segundos entre cada uma. Vale para descrição e perguntas (Gemini), ditado, limpeza e reescrita (Groq) e tradução online. Chave recusada, limite de uso e modelo indisponível não são repetidos, e parar os modelos cancela também durante a espera. 1.4.1: na janela de Perguntar sobre a última imagem, a descrição inicial agora é o primeiro item da lista do histórico, com o texto completo para reler com as setas antes das perguntas e respostas, e o botão Copiar conversa copia a descrição junto. 1.4.0: o histórico da janela de Perguntar sobre a última imagem virou uma lista: cada pergunta e cada resposta é um item com o texto completo, para ler com as setas sem precisar dar Enter, e o botão Copiar conversa copia tudo. O vocabulário do ditado já vem com uma listinha inicial de nomes próprios (ditado, AccessCription, NVDA, Laís, Freight Fate e outros); edite nas configurações, grupo Ditado, separado por vírgula, e o que já estava digitado continua. 1.3.1: ao perguntar sobre a última imagem, nenhuma janela extra abre mais ao dar Enter: o NVDA apenas diz \"Perguntando…\" e a resposta entra no histórico da própria janela, sem janela de resultado por cima e sem o foco pular. 1.3.0: a janela de Perguntar sobre a última imagem agora continua aberta: Enter envia a pergunta e a resposta entra no histórico temporário de perguntas e respostas dentro da própria janela, com o campo limpo para a próxima pergunta, para perguntar uma atrás da outra e reler; só Esc ou o botão Fechar fecha. Erros aparecem no histórico e são falados sem fechar, mantendo a pergunta para tentar de novo. Vale online pela Gemini e local. 1.2.1: corrigida a descrição online pela Gemini: o Google aposentou o modelo fixo anterior (Gemini 2.5 Flash) para usuários novos, então o AccessCription agora usa o modelo atual indicado pelo Google (Gemini 3.5 Flash Lite) e, se ele também não estiver disponível na conta, tenta outro modelo da Gemini automaticamente e avisa, antes de voltar para o modelo local. 1.2.0: descrição e perguntas sobre a imagem pela Gemini funcionando: com os modelos online ligados e Online (Gemini) escolhido para descrição e perguntas, a descrição de tela/imagem e as perguntas sobre a última imagem rodam pela Gemini (modelo fixo Gemini 2.5 Flash, chave guardada, mesmo prompt editável e mesmo idioma), voltando sozinho para o modelo local de visão com aviso falado em erro, cota ou sem conexão. O modelo de texto do Groq para limpeza e reescrita agora é um padrão fixo que funciona (qwen/qwen3.8-27b), com reserva automática, e nem ele nem o modelo da Gemini são mais escolhidos nas configurações, para ninguém escolher modelo que a conta não alcança. 1.1.0: corrigido o congelamento ao abrir a janela de modos de reescrita: ela agora abre depois que o comando retorna, como a paleta e a pergunta sobre imagem, com cada passo no log e erro falado em vez de travar o NVDA. 1.0.9: o estilo saiu do ditado e foi para a reescrita: a limpeza do ditado agora só corrige (sem limpeza, somente pontuação ou completa), com modelo de texto forte do Groq por padrão, modelos fracos fora da lista, modelo fraco salvo migrado e preâmbulo conversador ou marcações de contexto removidos da resposta. Reescrever agora abre antes uma janela de modos: corrigir, formal, casual, resumida, detalhada, técnica, descontraída ou instrução livre, reescrevendo direto no lugar como antes, online pelo Groq ou local, com volta ao modelo local e aviso falado. 1.0.8: rodada de correções do ditado: a limpeza online pelo Groq agora usa por padrão um modelo disponível na conta gratuita (Llama 3.1 8B Instant), as configurações listam os modelos de limpeza que a sua chave alcança e um modelo indisponível é tentado de novo com o modelo alternativo em vez de cair em silêncio para o local; e-mails, sites e telefones ditados são reparados com mais cuidado (sem www colado em e-mail ou telefone, sem www.https://, telefone fixo e +55 formatados); o modelo local automático escolhe o melhor modelo instalado (Whisper Small antes do Base) e o ditado online nunca é bloqueado por modelo local ausente; avisos de volta ao local e de corte são falados depois que o texto ditado é inserido, sem a tecla de colar cortá-los; ditados longos são transcritos em pedaços abaixo da janela de 30 segundos do Whisper, cortados nos momentos de silêncio, com os tempos dos segmentos conferidos para uma transcrição truncada ser tentada de novo e avisada em vez de entregue em silêncio. 1.0.7: limpeza e estilo do ditado pelo Groq: ligando os modelos online e escolhendo Online (Groq) para a limpeza do ditado, o texto ditado é corrigido por um modelo de texto do Groq (Llama 3.3 70B por padrão), com a mesma chave do ditado, arrumando pontuação e palavras claramente transcritas erradas pelo contexto. Nas configurações do ditado dá para escolher o estilo da escrita: como falado, casual, formal, técnico ou descontraído; escolher um estilo já liga a limpeza online. Se o Groq falhar, a limpeza volta para o modelo local, ou para a transcrição com arrumação mínima, com aviso falado e sem perder o ditado. 1.0.6: E-mails e sites ditados agora saem juntinhos e em minúsculas: fale \"tadeu ponto junior arroba gmail ponto com\" ou dite o endereço corrido, que o AccessCription reconhece o padrão, junta os pedaços e coloca o arroba antes do provedor conhecido. Vale também para sites com www e telefones celulares ditados em grupos; frases normais com a palavra ponto não mudam. 1.0.5: pontuação do ditado reforçada: o exemplo de estilo que orienta o Whisper ficou mais longo e variado (vírgulas, pontos, uma pergunta e uma exclamação, no idioma do ditado), para ditados longos pelo Groq, e o local também, esquecerem menos a pontuação. Se mesmo assim uma transcrição longa voltar sem pontuação nenhuma, uma rede de segurança local mínima aplica só a maiúscula inicial e o ponto final, sem inventar vírgulas no meio, mesmo com a limpeza do ditado desligada; a ocorrência é registrada no log em debug para medir a frequência. 1.0.4: correção da pontuação do ditado: o Whisper agora recebe uma frase de exemplo curta, pontuada e com maiúsculas, no idioma do ditado, como prompt inicial, junto com o seu vocabulário, para o ditado online pelo Groq (e o local também) voltar com pontuação e maiúsculas mesmo com a limpeza desligada. Se o modelo repetir o exemplo em áudio silencioso ou muito curto, o eco é removido antes de entregar o texto. 1.0.3: ditado online pelo Groq: com os modelos online ligados e Online (Groq) escolhido para o ditado nas configurações, as gravações são transcritas pelo Whisper do Groq (Whisper Large v3 por padrão), respeitando o idioma do ditado e o vocabulário; ditar e traduzir e ditar a pergunta sobre a imagem também usam, e a limpeza do ditado continua local por enquanto. Se o Groq falhar (chave recusada, limite de uso, sem internet, gravação longa demais), o AccessCription avisa o motivo e transcreve com o modelo local, sem perder a gravação. 1.0.2: aplicar as configurações não pode mais travar nem derrubar o NVDA: cada etapa do salvamento é protegida e registrada no log, as chaves criptografadas e o prompt de descrição são gravados em segundo plano, e uma falha mostra um aviso claro em vez de quebrar o diálogo. Chaves guardadas de versões antigas que não descriptografam aqui são preservadas como estão, em vez de apagadas em silêncio ao salvar, e um arquivo de chaves ilegível é guardado ao lado em vez de sobrescrito. 1.0.1: correção do teste de chave da Gemini para as chaves novas do Google AI Studio, que começam com AQ. (o formato antigo AIza continua funcionando); as duas autenticam pelo cabeçalho x-goog-api-key. Resposta de cota ou limite de uso (HTTP 429) agora tem mensagem própria e clara, em vez de erro genérico de rede. 1.0.0: primeira versão estável, com modelos online opcionais, desligados por padrão: um interruptor geral e a escolha local ou online por função (ditado pelo Groq, tradução pelo Microsoft Translator sem chave, descrição, perguntas, reescrita e limpeza do ditado pela Gemini). A tradução online já funciona de ponta a ponta em traduzir seleção, área de transferência, último texto falado e ditar e traduzir, voltando sozinha para o modelo local com aviso falado sem internet ou com erro. As configurações já trazem os modelos da Gemini e do Groq, campos de chave criptografados com DPAPI e botão de testar a chave; a execução da Gemini e do Groq chega nas próximas etapas. Com os modelos online desligados, tudo continua neste computador. 0.4.21: janela de novidades: a cada atualização, o AccessCription mostra o que mudou, com o histórico amigável das versões recentes (0.4.3 a 0.4.21), da mais recente para a mais antiga. Dá para reler quando quiser pela paleta, pelo menu Ferramentas, pelo gestor de gestos ou pelo botão \"Ler as novidades\" nas configurações, e desligar nas configurações (grupo Sistema, \"Mostrar novidades ao atualizar\") ou na própria janela. Ela abre sem bloquear, alguns segundos depois que o NVDA inicia, uma vez por versão. 0.4.20: uma tarefa por vez: enquanto uma descrição, tradução, reescrita, pergunta ou ditado trabalha, outros comandos de tarefa são recusados na hora com aviso falado nomeando a tarefa já em andamento, em vez de enfileirar um segundo pedido no mesmo servidor local ou cancelar a que está rodando, o que podia parecer travamento. Parar os modelos continua cancelando a tarefa ativa; ajuda, configurações, paleta e histórico continuam disponíveis. 0.4.19: correção da travada ao parar os modelos: o anúncio \"Modelos parados e memória liberada\" nunca chegava (uma variável sombreada entregava um texto à fila da interface em vez da função de fala), então o comando parecia travado e era apertado de novo, e cada aperto podia travar o NVDA atrás da trava do runtime segurada enquanto os servidores encerravam. Parar agora avisa na hora, encerra fora da thread do NVDA sem segurar a trava, apertos repetidos só avisam que já está parando, o botão de parar na janela de modelos e aplicar configurações também não esperam mais na thread do NVDA, e uma tarefa iniciada durante a parada espera ela terminar e reacende o runtime. 0.4.18: novo comando \"Perguntar sobre a última imagem\" na paleta, no menu Ferramentas e como comando atribuível no gestor de gestos do NVDA (20 comandos): depois de descrever uma imagem, faça perguntas de acompanhamento sobre ela (por exemplo, a cor de uma roupa) sem descrever tudo de novo. A pergunta pode ser digitada ou ditada no diálogo, que também mostra a descrição anterior; perguntas anteriores sobre a mesma imagem mantêm o contexto. A imagem e a descrição ficam só na memória, nunca em disco; uma nova descrição substitui, parar os modelos não apaga e fechar o NVDA apaga. 0.4.17: correção dos anúncios de conclusão cortados: depois de ditar (e de reescrever, ou inserir do histórico/resultados) a mensagem de inserido e o texto falado agora esperam a tecla sintética de colar pousar, porque ela interrompia a fala do NVDA no meio do anúncio; cancelar a fala em fluxo não silencia mais toda a fala do NVDA quando nada foi falado em fluxo, anúncios duplicados de cancelamento/erro que se cortavam foram removidos, e o resultado da descrição é falado depois que a janela de resultado recebe o foco. 0.4.16: novo comando \"Traduzir o último texto falado\" na paleta, no menu Ferramentas e como comando atribuível no gestor de gestos do NVDA (19 comandos): traduz a última coisa que o NVDA falou, entre os idiomas de origem e destino da tradução nas configurações. Só o último texto útil fica guardado, só na memória e nunca em disco, capturado pelo ponto de extensão pre_speech do próprio NVDA; a fala do próprio AccessCription (resultados e anúncios) e a navegação na paleta nunca entram na captura, então ele nunca traduz a si mesmo. 0.4.15: idiomas, fechando o conjunto: interface, ajuda, configurações e prompts do modelo agora em português (um único locale \"pt\" cobrindo Brasil e Portugal, em vez de só pt_BR), inglês, espanhol, francês, alemão e italiano, seguindo o idioma do NVDA com volta sensata para o inglês; comandos de pontuação falados, predefinições de reescrita e rótulos de contexto também localizados; configurações antigas salvas (idioma pt_BR, prompts personalizados em prompts/pt_BR) continuam funcionando. 0.4.14: removido o comando separado \"Cancelar a tarefa atual\" (criado na 0.4.12): na prática ele fazia a mesma coisa que \"Parar os modelos e liberar memória\", então ficou só este, na paleta e no gestor de gestos (18 comandos de novo). Parar os modelos cancela qualquer tarefa ou gravação em andamento e interrompe a inferência de verdade, liberando o processador em segundos; o próximo uso reacende os modelos sozinho. 0.4.13: cancelar agora cancela de verdade: para o servidor local llama/whisper que está no meio da inferência, liberando o processador em segundos em vez de deixá-lo acima de 90% até a resposta terminar; a próxima tarefa reacende o servidor sozinha, servidor ocioso e aquecido nunca é parado pelo cancelamento, e a mensagem falada avisa que o modelo está parando para liberar o processador. 0.4.12: bipe de progresso enquanto uma tarefa trabalha (tom curto e discreto a cada 2 segundos, primeiro bipe só depois de 2 segundos para tarefas rápidas não biparem, nunca durante a gravação do ditado; configuração \"Bipar enquanto trabalha\" no grupo Resultados, ligada por padrão) e novo comando \"Cancelar a tarefa atual\" na paleta e como comando atribuível no gestor de gestos do NVDA, cancelando a tarefa ou a gravação em andamento com confirmação falada. 0.4.11: novo comando \"Parar os modelos e liberar memória\" na paleta e como comando atribuível no gestor de gestos do NVDA: cancela qualquer tarefa em andamento, fecha os servidores locais llama/whisper, avisa o resultado falado e o próximo uso reacende o runtime sozinho. 0.4.10: correção do \"traduzir seleção\" dizendo que nada estava selecionado: a seleção agora é procurada no foco, no modo de navegação (incluindo ancestrais), no objeto do navegador e na posição de revisão, com o caminho registrado no log em debug; reescrita e descrição usam a mesma procura. Removido o anúncio falado redundante \"Tradução pronta\" depois do resultado falado. 0.4.9: correção de resultado silencioso quando falar resultados está marcado mas a fala em fluxo está desligada numa configuração antiga salva: descrever (e todas as outras tarefas) agora fala o resultado completo no fim, a fala em fluxo continua frase a frase sem repetir, e cada entrega vai para o log (falar/fluxo/mostrar/copiar e caracteres falados). 0.4.8: descrever a área de transferência agora reconhece também arquivo de imagem copiado no Explorador (Ctrl+C no arquivo da foto), não só imagem copiada; arquivo que não é imagem e texto copiado são anunciados com clareza; a janela de resultado agora respeita a configuração \"Mostrar janela com o resultado\" na descrição, na tradução e nos erros (não aparece mais quando desmarcada). 0.4.7: regra mais forte do idioma de destino na tradução, para o modelo pequeno parar de responder no idioma de origem ou das instruções; a descrição registra no log o escopo pedido e o resolvido e avisa com clareza quando a área de transferência não tem imagem; novo grupo Resultados nas configurações (falar, mostrar janela com o resultado, copiar o resultado para a área de transferência; se falar e mostrar estiverem desligados, o resultado é copiado); reescrever agora substitui a seleção direto, com volta para a área de transferência se não der. 0.4.6: correção do ditado com tradução (a etapa de tradução agora usa sempre o modelo de texto, mesmo com modelo automático); todos os comandos da paleta existem como comandos atribuíveis no gestor de gestos do NVDA, incluindo descrever automático, descrever o objeto do navegador, gerenciar modelos e ajuda. 0.4.5: escolha de processamento (Automático = processador, somente processador, ou placa de vídeo com volta automática para o processador; o motor Vulkan virou download opcional para placas dedicadas); comboboxes de modelo listam só modelos instalados mais Automático; o botão de teste agora se chama Testar modelos agora; tradução local com o modelo existente: ditar e traduzir (idioma de destino nas configurações, origem automática) e traduzir seleção ou área de transferência (origem com Automático e destino nas configurações). 0.4.4: uma única categoria de configurações (controles avançados viraram grupos internos); imagens da área de transferência/fotos são reduzidas a 1024px para descrever mais rápido, capturas de tela/janela mantêm 1568px; prompt de descrição padrão mais enxuto (o nível de detalhe é controlado pelo prompt editável); runtime llama.cpp Vulkan opcional com volta automática para CPU quando não há GPU utilizável. 0.4.3: configurações bem mais simples: a categoria principal tem só modelos de ditado e descrição, prompt de descrição editável, idioma e modo do ditado, gerenciar modelos e falar resultados; ajustes técnicos (threads da CPU automáticas, contexto, desligamento ocioso de 10 minutos, tempos limite) ficam embutidos no código; a categoria avançada enxuta mantém limpeza do ditado, vocabulário e nível do log. 0.4.2: o modelo de ditado é escolhido nas configurações básicas (com o estado de instalação) e, com o log em debug, o texto cru e o texto limpo são registrados. 0.4.1: o áudio do ditado é descrito ao Windows como PCM completo, sempre limpo para 16 kHz mono, gravações baixas são amplificadas e o nível da gravação vai para o log. 0.4.0: primeira versão só offline: removidos provedores de nuvem, chaves de API, modo privacidade e alternativa; configurações mais simples, divididas em categorias básica e avançada; controles das configurações com rótulos; o ditado tenta outros formatos de microfone; avisos não congelam mais o NVDA. 0.3.0: runtime local gerenciado com llama.cpp e whisper.cpp; download de modelos verificado e retomável; ditado local como padrão; modelos locais de texto/visão e configurações do runtime. 0.2.0: ditado, reescrita e perguntas; histórico local cifrado; configurações de áudio/transcrição nos provedores; atualizações na paleta, no menu e nas configurações. 0.1.0: primeira versão de desenvolvimento com a ação Descrever."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+				"_type": "file",
+				"bundle_info": {
+					"extensions": {
+						"css": 1,
+						"ini": 6,
+						"md": 42,
+						"mo": 6,
+						"po": 6,
+						"py": 63
+					},
+					"file_types": {
+						"unknown": 124
+					},
+					"highest_datetime": "2026-12-17 06:18:22",
+					"lowest_datetime": "2026-12-16 03:43:26",
+					"num_children": 124,
+					"type": "ZIP",
+					"uncompressed_size": 2197377
+				},
+				"contenthash": "203cde6b89c232a62f1555ef8b539124",
+				"filecondis": {
+					"dhash": "000000000e0f0600",
+					"raw_md5": "40a424802a1882385a89232aa2d6bfe9"
+				},
+				"first_submission_date": 1797492447,
+				"last_analysis_date": 1797492447,
+				"last_analysis_results": {
+					"ALYac": {
+						"category": "undetected",
+						"engine_name": "ALYac",
+						"engine_update": "20261217",
+						"engine_version": "2.0.0.10",
+						"method": "blacklist",
+						"result": null
+					},
+					"APEX": {
+						"category": "type-unsupported",
+						"engine_name": "APEX",
+						"engine_update": "20261216",
+						"engine_version": "6.855",
+						"method": "blacklist",
+						"result": null
+					},
+					"AVG": {
+						"category": "undetected",
+						"engine_name": "AVG",
+						"engine_update": "20261216",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Acronis": {
+						"category": "undetected",
+						"engine_name": "Acronis",
+						"engine_update": "20240328",
+						"engine_version": "1.2.0.121",
+						"method": "blacklist",
+						"result": null
+					},
+					"AhnLab-V3": {
+						"category": "undetected",
+						"engine_name": "AhnLab-V3",
+						"engine_update": "20261217",
+						"engine_version": "3.31.0.10740",
+						"method": "blacklist",
+						"result": null
+					},
+					"Antiy-AVL": {
+						"category": "undetected",
+						"engine_name": "Antiy-AVL",
+						"engine_update": "20261217",
+						"engine_version": "3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Arcabit": {
+						"category": "undetected",
+						"engine_name": "Arcabit",
+						"engine_update": "20261217",
+						"engine_version": "2025.0.0.23",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast": {
+						"category": "undetected",
+						"engine_name": "Avast",
+						"engine_update": "20261216",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast-Mobile": {
+						"category": "undetected",
+						"engine_name": "Avast-Mobile",
+						"engine_update": "20261216",
+						"engine_version": "261216-06",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avira": {
+						"category": "undetected",
+						"engine_name": "Avira",
+						"engine_update": "20261217",
+						"engine_version": "8.3.3.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefender": {
+						"category": "undetected",
+						"engine_name": "BitDefender",
+						"engine_update": "20261217",
+						"engine_version": "7.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefenderFalx": {
+						"category": "type-unsupported",
+						"engine_name": "BitDefenderFalx",
+						"engine_update": "20261022",
+						"engine_version": "2.0.936",
+						"method": "blacklist",
+						"result": null
+					},
+					"CAT-QuickHeal": {
+						"category": "undetected",
+						"engine_name": "CAT-QuickHeal",
+						"engine_update": "20261216",
+						"engine_version": "22.00",
+						"method": "blacklist",
+						"result": null
+					},
+					"CMC": {
+						"category": "undetected",
+						"engine_name": "CMC",
+						"engine_update": "20261216",
+						"engine_version": "2.4.2022.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"CTX": {
+						"category": "undetected",
+						"engine_name": "CTX",
+						"engine_update": "20261217",
+						"engine_version": "2026.10.27.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"ClamAV": {
+						"category": "undetected",
+						"engine_name": "ClamAV",
+						"engine_update": "20261217",
+						"engine_version": "1.5.5.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"CrowdStrike": {
+						"category": "undetected",
+						"engine_name": "CrowdStrike",
+						"engine_update": "20251219",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cylance": {
+						"category": "type-unsupported",
+						"engine_name": "Cylance",
+						"engine_update": "20261209",
+						"engine_version": "3.0.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cynet": {
+						"category": "undetected",
+						"engine_name": "Cynet",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.4",
+						"method": "blacklist",
+						"result": null
+					},
+					"DeepInstinct": {
+						"category": "type-unsupported",
+						"engine_name": "DeepInstinct",
+						"engine_update": "20261213",
+						"engine_version": "5.0.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"DrWeb": {
+						"category": "undetected",
+						"engine_name": "DrWeb",
+						"engine_update": "20261217",
+						"engine_version": "7.0.77.11251",
+						"method": "blacklist",
+						"result": null
+					},
+					"ESET-NOD32": {
+						"category": "undetected",
+						"engine_name": "ESET-NOD32",
+						"engine_update": "20261217",
+						"engine_version": "18.2.18.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Elastic": {
+						"category": "type-unsupported",
+						"engine_name": "Elastic",
+						"engine_update": "20261215",
+						"engine_version": "4.0.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Emsisoft": {
+						"category": "undetected",
+						"engine_name": "Emsisoft",
+						"engine_update": "20261217",
+						"engine_version": "2024.8.0.61147",
+						"method": "blacklist",
+						"result": null
+					},
+					"F-Secure": {
+						"category": "undetected",
+						"engine_name": "F-Secure",
+						"engine_update": "20261217",
+						"engine_version": "18.10.1547.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Fortinet": {
+						"category": "undetected",
+						"engine_name": "Fortinet",
+						"engine_update": "20261217",
+						"engine_version": "7.0.48.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"GData": {
+						"category": "undetected",
+						"engine_name": "GData",
+						"engine_update": "20261217",
+						"engine_version": "GD:27.47092AVA:64.32343",
+						"method": "blacklist",
+						"result": null
+					},
+					"Google": {
+						"category": "undetected",
+						"engine_name": "Google",
+						"engine_update": "20261217",
+						"engine_version": "1797483642",
+						"method": "blacklist",
+						"result": null
+					},
+					"Gridinsoft": {
+						"category": "undetected",
+						"engine_name": "Gridinsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.0.264.174",
+						"method": "blacklist",
+						"result": null
+					},
+					"Ikarus": {
+						"category": "undetected",
+						"engine_name": "Ikarus",
+						"engine_update": "20261216",
+						"engine_version": "6.5.4.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Jiangmin": {
+						"category": "undetected",
+						"engine_name": "Jiangmin",
+						"engine_update": "20261216",
+						"engine_version": "16.0.100",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7AntiVirus": {
+						"category": "undetected",
+						"engine_name": "K7AntiVirus",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61805",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7GW": {
+						"category": "undetected",
+						"engine_name": "K7GW",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61807",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kaspersky": {
+						"category": "undetected",
+						"engine_name": "Kaspersky",
+						"engine_update": "20261217",
+						"engine_version": "22.0.1.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kingsoft": {
+						"category": "undetected",
+						"engine_name": "Kingsoft",
+						"engine_update": "20261216",
+						"engine_version": "None",
+						"method": "blacklist",
+						"result": null
+					},
+					"Lionic": {
+						"category": "undetected",
+						"engine_name": "Lionic",
+						"engine_update": "20261217",
+						"engine_version": "8.16",
+						"method": "blacklist",
+						"result": null
+					},
+					"Malwarebytes": {
+						"category": "undetected",
+						"engine_name": "Malwarebytes",
+						"engine_update": "20261217",
+						"engine_version": "3.1.0.303",
+						"method": "blacklist",
+						"result": null
+					},
+					"MaxSecure": {
+						"category": "undetected",
+						"engine_name": "MaxSecure",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"McAfeeD": {
+						"category": "undetected",
+						"engine_name": "McAfeeD",
+						"engine_update": "20261217",
+						"engine_version": "1.2.0.17082",
+						"method": "blacklist",
+						"result": null
+					},
+					"MicroWorld-eScan": {
+						"category": "undetected",
+						"engine_name": "MicroWorld-eScan",
+						"engine_update": "20261217",
+						"engine_version": "14.0.409.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Microsoft": {
+						"category": "undetected",
+						"engine_name": "Microsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.26110",
+						"method": "blacklist",
+						"result": null
+					},
+					"NANO-Antivirus": {
+						"category": "undetected",
+						"engine_name": "NANO-Antivirus",
+						"engine_update": "20261217",
+						"engine_version": "1.0.170.26895",
+						"method": "blacklist",
+						"result": null
+					},
+					"Paloalto": {
+						"category": "type-unsupported",
+						"engine_name": "Paloalto",
+						"engine_update": "20261217",
+						"engine_version": "0.9.0.1003",
+						"method": "blacklist",
+						"result": null
+					},
+					"Panda": {
+						"category": "undetected",
+						"engine_name": "Panda",
+						"engine_update": "20261216",
+						"engine_version": "4.6.4.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Rising": {
+						"category": "undetected",
+						"engine_name": "Rising",
+						"engine_update": "20261217",
+						"engine_version": "25.0.0.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"SUPERAntiSpyware": {
+						"category": "undetected",
+						"engine_name": "SUPERAntiSpyware",
+						"engine_update": "20261217",
+						"engine_version": "5.6.0.1032",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sangfor": {
+						"category": "undetected",
+						"engine_name": "Sangfor",
+						"engine_update": "20261214",
+						"engine_version": "2.22.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SentinelOne": {
+						"category": "undetected",
+						"engine_name": "SentinelOne",
+						"engine_update": "20260924",
+						"engine_version": "7.8.0.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Skyhigh": {
+						"category": "undetected",
+						"engine_name": "Skyhigh",
+						"engine_update": "20261216",
+						"engine_version": "v2021.2.0+4045",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sophos": {
+						"category": "undetected",
+						"engine_name": "Sophos",
+						"engine_update": "20261217",
+						"engine_version": "3.7.2.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Symantec": {
+						"category": "undetected",
+						"engine_name": "Symantec",
+						"engine_update": "20261217",
+						"engine_version": "1.22.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SymantecMobileInsight": {
+						"category": "type-unsupported",
+						"engine_name": "SymantecMobileInsight",
+						"engine_update": "20260123",
+						"engine_version": "2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TACHYON": {
+						"category": "undetected",
+						"engine_name": "TACHYON",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tamiza": {
+						"category": "undetected",
+						"engine_name": "Tamiza",
+						"engine_update": "20261216",
+						"engine_version": "0.36.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tencent": {
+						"category": "undetected",
+						"engine_name": "Tencent",
+						"engine_update": "20261217",
+						"engine_version": "1.0.0.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trapmine": {
+						"category": "type-unsupported",
+						"engine_name": "Trapmine",
+						"engine_update": "20261208",
+						"engine_version": "4.0.19.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrellixENS": {
+						"category": "undetected",
+						"engine_name": "TrellixENS",
+						"engine_update": "20261216",
+						"engine_version": "6.0.6.653",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro": {
+						"category": "undetected",
+						"engine_name": "TrendMicro",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro-HouseCall": {
+						"category": "undetected",
+						"engine_name": "TrendMicro-HouseCall",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trustlook": {
+						"category": "undetected",
+						"engine_name": "Trustlook",
+						"engine_update": "20261217",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VBA32": {
+						"category": "undetected",
+						"engine_name": "VBA32",
+						"engine_update": "20261217",
+						"engine_version": "5.8.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VIPRE": {
+						"category": "undetected",
+						"engine_name": "VIPRE",
+						"engine_update": "20261216",
+						"engine_version": "6.0.0.35",
+						"method": "blacklist",
+						"result": null
+					},
+					"Varist": {
+						"category": "undetected",
+						"engine_name": "Varist",
+						"engine_update": "20261217",
+						"engine_version": "6.6.1.3",
+						"method": "blacklist",
+						"result": null
+					},
+					"ViRobot": {
+						"category": "undetected",
+						"engine_name": "ViRobot",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"VirIT": {
+						"category": "undetected",
+						"engine_name": "VirIT",
+						"engine_update": "20261216",
+						"engine_version": "9.5.1360",
+						"method": "blacklist",
+						"result": null
+					},
+					"Webroot": {
+						"category": "undetected",
+						"engine_name": "Webroot",
+						"engine_update": "20250227",
+						"engine_version": "1.9.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"Xcitium": {
+						"category": "undetected",
+						"engine_name": "Xcitium",
+						"engine_update": "20261217",
+						"engine_version": "39185",
+						"method": "blacklist",
+						"result": null
+					},
+					"Yandex": {
+						"category": "undetected",
+						"engine_name": "Yandex",
+						"engine_update": "20261217",
+						"engine_version": "5.5.2.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zillya": {
+						"category": "undetected",
+						"engine_name": "Zillya",
+						"engine_update": "20261216",
+						"engine_version": "2.0.0.5755",
+						"method": "blacklist",
+						"result": null
+					},
+					"ZoneAlarm": {
+						"category": "undetected",
+						"engine_name": "ZoneAlarm",
+						"engine_update": "20261216",
+						"engine_version": "6.29-121127822",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zoner": {
+						"category": "undetected",
+						"engine_name": "Zoner",
+						"engine_update": "20261217",
+						"engine_version": "2.2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"alibabacloud": {
+						"category": "undetected",
+						"engine_name": "alibabacloud",
+						"engine_update": "20250321",
+						"engine_version": "2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"huorong": {
+						"category": "undetected",
+						"engine_name": "huorong",
+						"engine_update": "20261216",
+						"engine_version": "99e3bbf:99e3bbf:2fcfcef:2fcfcef",
+						"method": "blacklist",
+						"result": null
+					}
+				},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 8,
+					"undetected": 65
+				},
+				"last_modification_date": 1797492521,
+				"last_submission_date": 1797492447,
+				"magic": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+				"magika": "XPI",
+				"md5": "42721f10e30eb38da2c063765e86eccd",
+				"meaningful_name": "addon.nvda-addon",
+				"names": [
+					"addon.nvda-addon"
+				],
+				"reputation": 0,
+				"sha1": "9f4dc1b994fd8abfade2f1ddcc80b8a73e3b6da3",
+				"sha256": "e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+				"size": 637924,
+				"ssdeep": "12288:F6dPFmkpYRGshS1y6ufeVr2MiSvsXT7ppNlc3J6VVkHD+3OsMW9t:FKjpsw1QGhHlUXJpN+J6kHD0dt",
+				"tags": [
+					"zip"
+				],
+				"times_submitted": 1,
+				"tlsh": "T178D42323DD2CA80EEEC69238C824DD9D72EC9746D068C16B715DD0A4DB5BFF88B75488",
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"trid": [
+					{
+						"file_type": "ZIP compressed archive",
+						"probability": 100
+					}
+				],
+				"type_description": "ZIP",
+				"type_extension": "zip",
+				"type_tag": "zip",
+				"type_tags": [
+					"compressed",
+					"zip"
+				],
+				"unique_sources": 1,
+				"vhash": "ad2a5506c7cf13150f9906c4d9982bbb"
+			}
+		]
+	}
 }
