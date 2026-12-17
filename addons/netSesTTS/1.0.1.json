@@ -35,5 +35,678 @@
 			"description": "9 klasik Sestek Türkçe sesini (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS > Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Yerleşik Belge Okuyucu ve WAV/MP3 ses dönüştürücü ile bağımsız canlı/kişisel Türkçe telaffuz sözlüğü içerir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
 			"changelog": "Sürüm 1.0.1 ile yaptığım yenilik ve düzeltmeler:\n- Ses Yöneticisi'ne 4 yeni klasik Sestek Türkçe sesi ekledim: Klasik Gül (16 kHz), Gül Plus (16 kHz), Levent Plus (16 kHz) ve Levent Klasik (16 kHz). Böylece toplam ses sayısını 5'ten 9'a çıkardım; her biri için bağımsız NVDA canlı telaffuz sözlüğü tanımladım ve mevcut 5 sese hiç dokunmadım (ek motor gerekmez, eklenti paketi ~1,6 MB olarak hafif kalır).\n- NVDA'ya özel bağımsız ve ses bazlı canlı telaffuz sözlüğü altyapısını ekledim; artık yanlış okunan kelimeleri yeni eklenti güncellemesi beklemeden sunucudan anında düzeltebileceğim (çevrimdışı önbellek ve yerleşik sözlük desteğiyle).\n- NVDA Ayarları > Net Ses TTS paneline \"Canlı Sözlüğü Şimdi Güncelle\" düğmesini ve isteğe bağlı otomatik sözlük güncelleme ayarını ekledim (en fazla günde bir kez kontrol edilir, güvenli ekranlarda kapalıdır).\n- Kelimeleri doğrudan yazıldığı gibi dinlemek isteyen kullanıcılar için \"Yerleşik ve canlı Türkçe telaffuz sözlüğünü kullan\" ve \"Tam ham okuma\" (motorun kendi 3 g -> gram, 3 l -> litre, 3 m -> metre, TBMM, YÖK, T.C., Dr. gibi birim/kısaltma açılımlarını da kapatan) seçeneklerini ekledim (kişisel kayıtlar yine çalışır); ayrıca sözlük kapalıyken veya Tam ham okuma açıkken ardışık o/O harflerinin (ör. book, facebook, good, kooperatif, oo) tek o gibi duyulmaması için ekstra sessizlik eklemeden motor parça sınırıyla net biçimde ayrılmasını sağladım (sözlük açıkken doğal akış korunur).\n- Motordaki büyük/küçük harf duyarsız gün kısaltması çakışmasını çözdüm (PDF, JPG, PNG, APK, VPN, GPS gibi 144 kısaltmada 'pe' hecesinin 'Perşembe' okunması) ve Gül (16 kHz) için devre dışı bırakılabilir akustik düzeltmeler ekledim (pardösü ve tüm ekleri, izliyorum, ek almamış gazete).\n- Erişilebilir \"Telaffuz Sözlüğü\" yönetim penceresini ekledim (Araçlar > Net Ses TTS alt menüsü, NVDA Ayarları veya Girdi Hareketleri üzerinden); artık yerleşik ve canlı sözlükteki istediğiniz kelimeleri kendi bilgisayarınızda tek tek tüm seslerde veya yalnızca seçtiğiniz seslerde devre dışı bırakabilir, hangi seste etkin/devre dışı olduğunu görebilir, düzenleyebilir veya yeni kelimeler ekleyebilirsiniz (canlı sözlük güncellense bile tercihleriniz korunur).\n- Araçlar menüsünü sade tutmak için Ses Yöneticisi, Telaffuz Sözlüğü ve Belge Okuyucu öğelerini tek bir Net Ses TTS alt menüsü altında topladım.\n- Erişilebilir \"Belge Okuyucu ve Ses Dönüştürücü\" penceresini ekledim (Araçlar > Net Ses TTS alt menüsü, NVDA Ayarları veya Girdi Hareketleri üzerinden); artık TXT, MD, HTML, RTF, DOCX, ODT, EPUB, metin tabanlı PDF (yerleşik saf Python pypdf ile) ve pano metinlerini seçtiğiniz ses, hız, hız artışı ve perdeyle paragraf paragraf okuyabilir, bölüm/sayfa atlayabilir, kaldığınız yerden devam edebilir (otomatik yer imi) ve harici ffmpeg/lame gerekmeden Windows Media Foundation üzerinden doğrudan WAV (16 kHz mono) veya MP3 (44.1 kHz mono, 64/96/128 kbps) olarak dışa aktarabilirsiniz (etkin telaffuz sözlüğü ve tam ham okuma ayarları otomatik uygulanır). Ayrıca hem NVDA Ayarları hem dışa aktarma penceresine isteğe bağlı \"Dosya adıyla otomatik kaydet\" seçeneğini ekledim; işaretliyken dosyadan açılan belgeler Kaydet penceresi açılmadan doğrudan belgenin bulunduğu klasöre aynı adla kaydedilir (aynı dosya varsa üzerine yazma onayı sorulur).\n- Harf harf okumada (ok tuşlarıyla gezinme veya yazarken) tek harflik etkin sözlük kurallarının (ör. w -> dabılyu, q, x, ğ) uygulanmasını sağladım (çok harfli kelimeler yine hecelenir ve isteyen kullanıcı bu harfleri devre dışı bırakabilir); ayrıca düzeltme işaretli Türkçe ünlülerin (â/Â -> \"düzeltme işaretli a\", î/Î -> \"düzeltme işaretli i\", û/Û -> \"düzeltme işaretli u\") tüm seslerde ve Tam ham okuma dahil tüm modlarda harf harf gezinirken ve tek başınayken doğru adıyla okunmasını ekledim (hâlâ, kâğıt, resmî, sükûnet gibi kelimelerin içi etkilenmez; istenirse sözlükten kapatılabilir).\n- Rakamdan sonra gelen Türkçe ölçü/birim kısaltmaları için bağlam duyarlı açılım ekledim (1 gr -> 1 gram, 1 lt -> 1 litre, 30 sn -> 30 saniye [Sn. Ali etkilenmez], 100 w -> 100 vat [tek başına w etkilenmez], 100 m2/m3, 5000 mAh, 5 kWh, 120 km/sa, 220 v, 50 kr)."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/22f2c63d9d4c4837b5c287ccbcd1315369675337b5dc63cad84bb8ca465c7224",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "22f2c63d9d4c4837b5c287ccbcd1315369675337b5dc63cad84bb8ca465c7224",
+				"_type": "file",
+				"bundle_info": {
+					"extensions": {
+						"dll": 2,
+						"html": 4,
+						"ini": 2,
+						"md": 1,
+						"mo": 1,
+						"py": 73,
+						"tsv": 2,
+						"typed": 1
+					},
+					"file_types": {
+						"HTML": 4,
+						"Portable Executable": 2,
+						"unknown": 81
+					},
+					"highest_datetime": "2026-12-17 13:39:48",
+					"lowest_datetime": "2026-11-19 03:31:28",
+					"num_children": 87,
+					"type": "ZIP",
+					"uncompressed_size": 5306558
+				},
+				"contenthash": "1b31f75d88f11c356cfa7dc5a2a8441a",
+				"filecondis": {
+					"dhash": "0000000000070600",
+					"raw_md5": "21a46a299210dfc6805e0d1b5ce7a3fb"
+				},
+				"first_submission_date": 1797504248,
+				"last_analysis_date": 1797504248,
+				"last_analysis_results": {
+					"ALYac": {
+						"category": "undetected",
+						"engine_name": "ALYac",
+						"engine_update": "20261217",
+						"engine_version": "2.0.0.10",
+						"method": "blacklist",
+						"result": null
+					},
+					"APEX": {
+						"category": "type-unsupported",
+						"engine_name": "APEX",
+						"engine_update": "20261216",
+						"engine_version": "6.855",
+						"method": "blacklist",
+						"result": null
+					},
+					"AVG": {
+						"category": "undetected",
+						"engine_name": "AVG",
+						"engine_update": "20261217",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Acronis": {
+						"category": "undetected",
+						"engine_name": "Acronis",
+						"engine_update": "20240328",
+						"engine_version": "1.2.0.121",
+						"method": "blacklist",
+						"result": null
+					},
+					"AhnLab-V3": {
+						"category": "undetected",
+						"engine_name": "AhnLab-V3",
+						"engine_update": "20261217",
+						"engine_version": "3.31.0.10740",
+						"method": "blacklist",
+						"result": null
+					},
+					"Antiy-AVL": {
+						"category": "undetected",
+						"engine_name": "Antiy-AVL",
+						"engine_update": "20261217",
+						"engine_version": "3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Arcabit": {
+						"category": "undetected",
+						"engine_name": "Arcabit",
+						"engine_update": "20261217",
+						"engine_version": "2025.0.0.23",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast": {
+						"category": "undetected",
+						"engine_name": "Avast",
+						"engine_update": "20261217",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast-Mobile": {
+						"category": "undetected",
+						"engine_name": "Avast-Mobile",
+						"engine_update": "20261217",
+						"engine_version": "261217-00",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avira": {
+						"category": "undetected",
+						"engine_name": "Avira",
+						"engine_update": "20261217",
+						"engine_version": "8.3.3.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefender": {
+						"category": "undetected",
+						"engine_name": "BitDefender",
+						"engine_update": "20261217",
+						"engine_version": "7.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefenderFalx": {
+						"category": "type-unsupported",
+						"engine_name": "BitDefenderFalx",
+						"engine_update": "20261022",
+						"engine_version": "2.0.936",
+						"method": "blacklist",
+						"result": null
+					},
+					"CAT-QuickHeal": {
+						"category": "undetected",
+						"engine_name": "CAT-QuickHeal",
+						"engine_update": "20261216",
+						"engine_version": "22.00",
+						"method": "blacklist",
+						"result": null
+					},
+					"CMC": {
+						"category": "undetected",
+						"engine_name": "CMC",
+						"engine_update": "20261216",
+						"engine_version": "2.4.2022.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"CTX": {
+						"category": "undetected",
+						"engine_name": "CTX",
+						"engine_update": "20261217",
+						"engine_version": "2026.10.27.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"ClamAV": {
+						"category": "timeout",
+						"engine_name": "ClamAV",
+						"engine_update": "20261217",
+						"engine_version": "1.5.5.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"CrowdStrike": {
+						"category": "undetected",
+						"engine_name": "CrowdStrike",
+						"engine_update": "20230417",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cylance": {
+						"category": "type-unsupported",
+						"engine_name": "Cylance",
+						"engine_update": "20261209",
+						"engine_version": "3.0.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cynet": {
+						"category": "undetected",
+						"engine_name": "Cynet",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.4",
+						"method": "blacklist",
+						"result": null
+					},
+					"DeepInstinct": {
+						"category": "undetected",
+						"engine_name": "DeepInstinct",
+						"engine_update": "20261213",
+						"engine_version": "5.0.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"DrWeb": {
+						"category": "undetected",
+						"engine_name": "DrWeb",
+						"engine_update": "20261217",
+						"engine_version": "7.0.77.11251",
+						"method": "blacklist",
+						"result": null
+					},
+					"ESET-NOD32": {
+						"category": "undetected",
+						"engine_name": "ESET-NOD32",
+						"engine_update": "20261217",
+						"engine_version": "18.2.18.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Elastic": {
+						"category": "undetected",
+						"engine_name": "Elastic",
+						"engine_update": "20261215",
+						"engine_version": "4.0.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Emsisoft": {
+						"category": "undetected",
+						"engine_name": "Emsisoft",
+						"engine_update": "20261217",
+						"engine_version": "2024.8.0.61147",
+						"method": "blacklist",
+						"result": null
+					},
+					"F-Secure": {
+						"category": "undetected",
+						"engine_name": "F-Secure",
+						"engine_update": "20261217",
+						"engine_version": "18.10.1547.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Fortinet": {
+						"category": "undetected",
+						"engine_name": "Fortinet",
+						"engine_update": "20261217",
+						"engine_version": "7.0.48.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"GData": {
+						"category": "undetected",
+						"engine_name": "GData",
+						"engine_update": "20261217",
+						"engine_version": "GD:27.47094AVA:64.32343",
+						"method": "blacklist",
+						"result": null
+					},
+					"Google": {
+						"category": "undetected",
+						"engine_name": "Google",
+						"engine_update": "20261217",
+						"engine_version": "1797494481",
+						"method": "blacklist",
+						"result": null
+					},
+					"Gridinsoft": {
+						"category": "undetected",
+						"engine_name": "Gridinsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.0.264.174",
+						"method": "blacklist",
+						"result": null
+					},
+					"Ikarus": {
+						"category": "undetected",
+						"engine_name": "Ikarus",
+						"engine_update": "20261217",
+						"engine_version": "6.5.4.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Jiangmin": {
+						"category": "undetected",
+						"engine_name": "Jiangmin",
+						"engine_update": "20261216",
+						"engine_version": "16.0.100",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7AntiVirus": {
+						"category": "undetected",
+						"engine_name": "K7AntiVirus",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61808",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7GW": {
+						"category": "undetected",
+						"engine_name": "K7GW",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61807",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kaspersky": {
+						"category": "undetected",
+						"engine_name": "Kaspersky",
+						"engine_update": "20261217",
+						"engine_version": "22.0.1.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kingsoft": {
+						"category": "undetected",
+						"engine_name": "Kingsoft",
+						"engine_update": "20261216",
+						"engine_version": "None",
+						"method": "blacklist",
+						"result": null
+					},
+					"Lionic": {
+						"category": "undetected",
+						"engine_name": "Lionic",
+						"engine_update": "20261217",
+						"engine_version": "8.16",
+						"method": "blacklist",
+						"result": null
+					},
+					"Malwarebytes": {
+						"category": "undetected",
+						"engine_name": "Malwarebytes",
+						"engine_update": "20261217",
+						"engine_version": "3.1.0.303",
+						"method": "blacklist",
+						"result": null
+					},
+					"MaxSecure": {
+						"category": "undetected",
+						"engine_name": "MaxSecure",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"McAfeeD": {
+						"category": "undetected",
+						"engine_name": "McAfeeD",
+						"engine_update": "20261217",
+						"engine_version": "1.2.0.17082",
+						"method": "blacklist",
+						"result": null
+					},
+					"MicroWorld-eScan": {
+						"category": "undetected",
+						"engine_name": "MicroWorld-eScan",
+						"engine_update": "20261217",
+						"engine_version": "14.0.409.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Microsoft": {
+						"category": "undetected",
+						"engine_name": "Microsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.26110",
+						"method": "blacklist",
+						"result": null
+					},
+					"NANO-Antivirus": {
+						"category": "undetected",
+						"engine_name": "NANO-Antivirus",
+						"engine_update": "20261217",
+						"engine_version": "1.0.170.26895",
+						"method": "blacklist",
+						"result": null
+					},
+					"Paloalto": {
+						"category": "type-unsupported",
+						"engine_name": "Paloalto",
+						"engine_update": "20261217",
+						"engine_version": "0.9.0.1003",
+						"method": "blacklist",
+						"result": null
+					},
+					"Panda": {
+						"category": "undetected",
+						"engine_name": "Panda",
+						"engine_update": "20261216",
+						"engine_version": "4.6.4.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Rising": {
+						"category": "undetected",
+						"engine_name": "Rising",
+						"engine_update": "20261217",
+						"engine_version": "25.0.0.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"SUPERAntiSpyware": {
+						"category": "undetected",
+						"engine_name": "SUPERAntiSpyware",
+						"engine_update": "20261217",
+						"engine_version": "5.6.0.1032",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sangfor": {
+						"category": "undetected",
+						"engine_name": "Sangfor",
+						"engine_update": "20261214",
+						"engine_version": "2.22.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SentinelOne": {
+						"category": "undetected",
+						"engine_name": "SentinelOne",
+						"engine_update": "20260924",
+						"engine_version": "7.8.0.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Skyhigh": {
+						"category": "undetected",
+						"engine_name": "Skyhigh",
+						"engine_update": "20261216",
+						"engine_version": "v2021.2.0+4045",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sophos": {
+						"category": "undetected",
+						"engine_name": "Sophos",
+						"engine_update": "20261217",
+						"engine_version": "3.7.2.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Symantec": {
+						"category": "undetected",
+						"engine_name": "Symantec",
+						"engine_update": "20261217",
+						"engine_version": "1.22.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SymantecMobileInsight": {
+						"category": "type-unsupported",
+						"engine_name": "SymantecMobileInsight",
+						"engine_update": "20260123",
+						"engine_version": "2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TACHYON": {
+						"category": "undetected",
+						"engine_name": "TACHYON",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tamiza": {
+						"category": "undetected",
+						"engine_name": "Tamiza",
+						"engine_update": "20261216",
+						"engine_version": "0.36.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tencent": {
+						"category": "undetected",
+						"engine_name": "Tencent",
+						"engine_update": "20261217",
+						"engine_version": "1.0.0.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trapmine": {
+						"category": "type-unsupported",
+						"engine_name": "Trapmine",
+						"engine_update": "20261208",
+						"engine_version": "4.0.19.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrellixENS": {
+						"category": "undetected",
+						"engine_name": "TrellixENS",
+						"engine_update": "20261216",
+						"engine_version": "6.0.6.653",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro": {
+						"category": "timeout",
+						"engine_name": "TrendMicro",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro-HouseCall": {
+						"category": "undetected",
+						"engine_name": "TrendMicro-HouseCall",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trustlook": {
+						"category": "undetected",
+						"engine_name": "Trustlook",
+						"engine_update": "20261217",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VBA32": {
+						"category": "undetected",
+						"engine_name": "VBA32",
+						"engine_update": "20261217",
+						"engine_version": "5.8.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VIPRE": {
+						"category": "undetected",
+						"engine_name": "VIPRE",
+						"engine_update": "20261216",
+						"engine_version": "6.0.0.35",
+						"method": "blacklist",
+						"result": null
+					},
+					"Varist": {
+						"category": "undetected",
+						"engine_name": "Varist",
+						"engine_update": "20261217",
+						"engine_version": "6.6.1.3",
+						"method": "blacklist",
+						"result": null
+					},
+					"ViRobot": {
+						"category": "undetected",
+						"engine_name": "ViRobot",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"VirIT": {
+						"category": "undetected",
+						"engine_name": "VirIT",
+						"engine_update": "20261216",
+						"engine_version": "9.5.1360",
+						"method": "blacklist",
+						"result": null
+					},
+					"Webroot": {
+						"category": "undetected",
+						"engine_name": "Webroot",
+						"engine_update": "20250227",
+						"engine_version": "1.9.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"Xcitium": {
+						"category": "undetected",
+						"engine_name": "Xcitium",
+						"engine_update": "20261217",
+						"engine_version": "39185",
+						"method": "blacklist",
+						"result": null
+					},
+					"Yandex": {
+						"category": "undetected",
+						"engine_name": "Yandex",
+						"engine_update": "20261217",
+						"engine_version": "5.5.2.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zillya": {
+						"category": "undetected",
+						"engine_name": "Zillya",
+						"engine_update": "20261216",
+						"engine_version": "2.0.0.5755",
+						"method": "blacklist",
+						"result": null
+					},
+					"ZoneAlarm": {
+						"category": "undetected",
+						"engine_name": "ZoneAlarm",
+						"engine_update": "20261216",
+						"engine_version": "6.29-121127822",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zoner": {
+						"category": "undetected",
+						"engine_name": "Zoner",
+						"engine_update": "20261217",
+						"engine_version": "2.2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"alibabacloud": {
+						"category": "undetected",
+						"engine_name": "alibabacloud",
+						"engine_update": "20250321",
+						"engine_version": "2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"huorong": {
+						"category": "undetected",
+						"engine_name": "huorong",
+						"engine_update": "20261216",
+						"engine_version": "99e3bbf:99e3bbf:2fcfcef:2fcfcef",
+						"method": "blacklist",
+						"result": null
+					}
+				},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 2,
+					"type-unsupported": 6,
+					"undetected": 65
+				},
+				"last_modification_date": 1797504342,
+				"last_submission_date": 1797504248,
+				"magic": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+				"magika": "ZIP",
+				"md5": "5fb6b0ff2a4f62762229ff81953c508b",
+				"meaningful_name": "addon.nvda-addon",
+				"names": [
+					"addon.nvda-addon"
+				],
+				"reputation": 0,
+				"sha1": "6d6fd0d44225e7b32232b637792168984b091a9a",
+				"sha256": "22f2c63d9d4c4837b5c287ccbcd1315369675337b5dc63cad84bb8ca465c7224",
+				"size": 1715497,
+				"ssdeep": "49152:a+ZKjupQd6F9ZWWxlSbDO+2rO+JnYR92dUxl:aSiF6F90WibDjT+JnYD2O/",
+				"tags": [
+					"contains-pe",
+					"zip"
+				],
+				"times_submitted": 1,
+				"tlsh": "T1D48533428CC506E3CAD28FBD99E0C2BBCB74515593B1A5B82DC01766103F9D9BFBE528",
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"trid": [
+					{
+						"file_type": "ZIP compressed archive",
+						"probability": 100
+					}
+				],
+				"type_description": "ZIP",
+				"type_extension": "zip",
+				"type_tag": "zip",
+				"type_tags": [
+					"compressed",
+					"zip"
+				],
+				"unique_sources": 1,
+				"vhash": "cadd6bd8b407c18f3c7aac9ba8a3721b"
+			}
+		]
+	}
 }
