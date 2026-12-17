@@ -1,0 +1,39 @@
+{
+	"addonId": "netSesTTS",
+	"displayName": "Net Ses TTS",
+	"URL": "https://github.com/omer95goktas/netSesTTS/releases/download/v1.0.2/netSesTTS-1.0.2.nvda-addon",
+	"description": "Turkish speech synthesizer add-on for NVDA powered by the native x86/x64 NetOkur synthesis engine for 9 classic Sestek Turkish voices (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan, and Ersin).\nVoices are not bundled inside the add-on package; download and manage them on demand via NVDA Menu -> Tools -> Net Ses TTS -> Voice Manager.\nIncludes a built-in Document Reader & WAV/MP3 Audio Converter and an independent live/personal Turkish pronunciation dictionary.\nDistributed free of charge for non-commercial accessibility use with Sestek voice permission (see SESTEK_LICENSE_NOTICE.md).",
+	"sha256": "16e49ad2586a931a9a0433ed99b774d6f0c3cd548e5e482a45d923d76b298b78",
+	"addonVersionName": "1.0.2",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/netSesTTS",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/netSesTTS",
+	"changelog": "Changes in 1.0.2:\n- Added an optional \"Volume boost\" toggle (similar to \"Rate boost\", disabled by default) to NVDA Speech Settings, the Synth Settings Ring, and the Document Reader & Audio Converter (applied to both live speech/playback and WAV/MP3 export). It applies a soft-limited +6.8 dB (2.2x) gain with a smooth ceiling on the 16-bit PCM audio stream to lift quieter voices such as Gül without hard clipping or crackling.\n- Added a \"Send Feedback...\" item (after a separator, disabled on secure screens) at the bottom of the NVDA Menu -> Tools -> Net Ses TTS submenu, opening a local accessible feedback page with links to the NVDA Add-on Store GitHub community discussion and email for reporting bugs, feature requests, and pronunciation issues.\n- Added a disableable Gül (16 kHz) acoustic fix for \"kipini\" and its dotted-i inflections (e.g. kipi, kipin, kipine, kipini, kipinde, kipinden, kipimiz, kipiniz) so the initial \"k\" is pronounced clearly instead of sounding like \"g\" (other voices and words such as kip, ekip, takip, and kıpır remain untouched).\n- Refined the unsuffixed \"gazete\" acoustic fix from \"ga zete\" to the more natural \"gaze te\" (preventing a slight \"ga sete\" artifact) and extended the disableable \"pardösü\", \"izliyorum\", and unsuffixed \"gazete\" fixes across Gül (16 kHz), Klasik Gül (16 kHz), and Gül Plus (16 kHz) in all modes including \"Read strictly literally\" (suffixed forms like \"gazeteler\" and Gül HD Premium remain untouched).\n- Kept Turkish-spelled \"NVDA\" (\"ne ve de a\") and \"OCR\" / \"ocr\" (\"o ce re\") as well as single-letter names \"w\" (\"dabılyu\"), \"q\" (\"kyu\"), and \"x\" (\"iks\") (including repeated letters such as ww/www and character-by-character reading) active across all voices and modes—even when the default dictionary is off or \"Read strictly literally\" is enabled—while still letting you disable or override any of them in Pronunciation Dictionary Manager (normal-mode unit rules such as \"100 w\" -> \"100 vat\" remain preserved).\n- In \"Read strictly literally\" mode only, separated a single Turkish consonant following an apostrophe after a vowel (and turned an immediately following hyphen/en-dash into a space), so forms like \"Hoca'm\" are spoken as \"Hoca m\" and \"lugati't-türk\" as \"lugati t türk\" instead of merging into one word (multi-letter suffixes like \"Ankara'da\", \"Türkiye'nin\", and \"NVDA'da\", consonant-preceded apostrophes like \"Ahmet'i\" and \"Ömer'i\", and normal mode remain untouched).",
+	"licenseURL": "https://github.com/omer95goktas/netSesTTS/blob/main/SESTEK_LICENSE_NOTICE.md",
+	"submissionTime": 1797532184000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Net Ses TTS",
+			"description": "9 klasik Sestek Türkçe sesini (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS > Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Yerleşik Belge Okuyucu ve WAV/MP3 ses dönüştürücü ile bağımsız canlı/kişisel Türkçe telaffuz sözlüğü içerir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
+			"changelog": "Sürüm 1.0.2 ile yaptığım yenilik ve düzeltmeler:\n- NVDA Konuşma Ayarları'na, Sentezleyici Ayar Halkası'na ve Belge Okuyucu ve Ses Dönüştürücü penceresine \"Hız artışı\" gibi isteğe bağlı (varsayılan kapalı) \"Ses kazancı\" seçeneğini ekledim. Açıldığında 16-bit PCM ses akışına yumuşak sınırlayıcılı +6,8 dB (2,2x) kazanç uygulayarak başta Gül olmak üzere daha kısık sesleri çatlama ve kırpma olmadan yükselttim (hem canlı konuşma/okumada hem WAV/MP3 dışa aktarmada geçerlidir).\n- NVDA Menüsü > Araçlar > Net Ses TTS alt menüsünün en altına (ayırıcı çizgiden sonra, güvenli ekranlarda kapalı) \"Geri Bildirim Gönder...\" öğesini ekledim; tıklandığında hata, özellik isteği ve telaffuz sorunlarını iletebileceğiniz NVDA Eklenti Mağazası GitHub topluluk sayfası ve e-posta bağlantılarını içeren yerel erişilebilir geri bildirim sayfası açılır.\n- Yalnızca Gül (16 kHz) sesinde \"kipini\" ve noktalı i içeren ekli biçimlerinin (kipi, kipin, kipine, kipini, kipinde, kipinden, kipimiz, kipiniz) baştaki \"k\" yerine \"g\" gibi duyulmasını önleyen, Telaffuz Sözlüğü'nden devre dışı bırakılabilir akustik düzeltmeyi ekledim (diğer sesler ile kip, ekip, takip, kıpır gibi kelimeler etkilenmez).\n- Ek almamış \"gazete\" düzeltmesini \"ga sete\" gibi duyulmaması için daha doğal olan \"gaze te\" biçimine güncelledim; ayrıca devre dışı bırakılabilir \"pardösü\", \"izliyorum\" ve ek almamış \"gazete\" akustik düzeltmelerini Gül (16 kHz) yanında Klasik Gül (16 kHz) ve Gül Plus (16 kHz) seslerinde de Tam ham okuma dahil tüm modlarda etkinleştirdim (gazeteler gibi ek almış biçimler ve bu kelimeleri zaten temiz okuyan Gül HD Premium etkilenmez).\n- \"NVDA\" / \"nvda\" (ne ve de a) ve \"OCR\" / \"ocr\" (o ce re) kısaltmaları ile \"w\" (dabılyu), \"q\" (kyu) ve \"x\" (iks) harf adlarının (ww/www tekrarları ve harf harf okuma dahil) yerleşik/canlı sözlük kapalıyken ve \"Tam ham okuma\" açıkken de tüm seslerde çalışmasını sağladım; isteyen kullanıcılar bu kayıtları Telaffuz Sözlüğü'nden tek tek devre dışı bırakabilir veya düzenleyebilir (normal modda 100 w -> 100 vat gibi birim kuralları korunur).\n- Yalnızca \"Tam ham okuma\" modunda, ünlü harften sonra gelen kesme işaretinin ardından tek bir ünsüz harf geldiğinde bu harfin birleştirilmeden ayrı okunmasını sağladım (hemen ardından tire varsa onu da boşluğa çevirdim): ör. \"Hoca'm\" -> \"Hoca m\", \"lugati't-türk\" -> \"lugati t türk\", \"Atabetü'l-Hakayık\" -> \"Atabetü l Hakayık\". Çok harfli ekler (Ankara'da, Türkiye'nin, NVDA'da), ünsüz sonrası kesmeler (Ahmet'i, Ömer'i) ve normal mod etkilenmez."
+		}
+	]
+}
