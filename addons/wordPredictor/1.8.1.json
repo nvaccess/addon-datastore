@@ -1,0 +1,94 @@
+{
+	"addonId": "wordPredictor",
+	"displayName": "Word Predictor",
+	"URL": "https://github.com/RareBird15/wordpredictor/releases/download/v1.8.1/wordPredictor-1.8.1.nvda-addon",
+	"description": "Watches what you type and predicts the next word using n-gram analysis with Kneser-Ney smoothing. Predictions are announced through NVDA's speech engine and can be accepted with NVDA+Control+number keys (1 through 0). Learns from your writing over time. Includes partial-word prediction and terminal auto-detection and a custom app exclusion list and a settings panel.",
+	"sha256": "2d68a1af5346213e431075da71d3525140c9edfa094c82ee9f80ef8b24668da8",
+	"addonVersionName": "1.8.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 8,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Lanie",
+	"sourceURL": "https://github.com/RareBird15/wordpredictor",
+	"license": "GPL v2",
+	"homepage": "https://github.com/RareBird15/wordPredictor",
+	"changelog": "Fixed personal learning not saving across NVDA restarts. Typing punctuation after accepting a prediction removes the inserted space. Automatic partial suggestions are numbered, gesture names are shorter, and pitch-shifted predictions can appear in Speech History.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797559618000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Предсказатель Слов",
+			"description": "Отслеживает ваш ввод и предсказывает следующее слово, используя n-граммовый анализ сглаживания Кнезера-Нея. Предсказания озвучиваются речевым движком NVDA и могут быть приняты с помощью комбинации клавиш NVDA+Control+цифра (от 1 до 0). Обучается на основе вашего текста с течением времени. Включает частичное предсказание слов, автоматическое определение конечного слова, пользовательский список исключений приложений и панель настроек.",
+			"changelog": "Fixed personal learning not saving across NVDA restarts. Typing punctuation after accepting a prediction removes the inserted space. Automatic partial suggestions are numbered, gesture names are shorter, and pitch-shifted predictions can appear in Speech History."
+		},
+		{
+			"language": "tr",
+			"displayName": "Kelime Tahmincisi",
+			"description": "Yazdıklarınızı izler ve Kneser-Ney yumuşatma yöntemiyle n-gram analizi kullanarak bir sonraki kelimeyi tahmin eder. Tahminler, NVDA’nın konuşma motoru aracılığıyla duyurulur ve NVDA + Control + sayı tuşları (1’den 0’a kadar) ile kabul edilebilir. Zamanla yazdıklarınızdan öğrenir. Kısmi kelime tahmini, terminal otomatik algılama, özel uygulama hariç tutma listesi ve ayarlar paneli içerir.",
+			"changelog": "Fixed personal learning not saving across NVDA restarts. Typing punctuation after accepting a prediction removes the inserted space. Automatic partial suggestions are numbered, gesture names are shorter, and pitch-shifted predictions can appear in Speech History."
+		},
+		{
+			"language": "kmr",
+			"displayName": "Pêşbînkerê Peyvan",
+			"description": "Bi karanîna analîza n-gramê bi nermkirina Kneser-Ney, temaşe dike ka hûn çi dinivîsin û peyva din pêşbînî dike. Pêşbînî bi rêya motora axaftinê ya NVDA-yê têne ragihandin û dikarin bi bişkokên NVDA+Control+hejmaran (1 heta 0) werin pejirandin. Bi demê re ji nivîsandina we fêr dibe. Pêşbînîkirina qismî ya peyvan û tespîtkirina otomatîk a termînalê û navnîşek derxistina sepanên xwerû û panelek mîhengan vedihewîne.",
+			"changelog": "Fixed personal learning not saving across NVDA restarts. Typing punctuation after accepting a prediction removes the inserted space. Automatic partial suggestions are numbered, gesture names are shorter, and pitch-shifted predictions can appear in Speech History."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/2d68a1af5346213e431075da71d3525140c9edfa094c82ee9f80ef8b24668da8",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "2d68a1af5346213e431075da71d3525140c9edfa094c82ee9f80ef8b24668da8",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000000302",
+					"raw_md5": "aae0ed89054a1507db23b62ce7c853b3"
+				},
+				"first_submission_date": 1797559624,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797559632,
+				"last_submission_date": 1797559624,
+				"md5": "18331a32a1cd7b3cd8e1724b85e38ce8",
+				"names": [],
+				"reputation": 0,
+				"sha1": "3e206fc6592387127bd4cc5718fb3939ca64ab60",
+				"sha256": "2d68a1af5346213e431075da71d3525140c9edfa094c82ee9f80ef8b24668da8",
+				"size": 32344189,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/10441"
+}
