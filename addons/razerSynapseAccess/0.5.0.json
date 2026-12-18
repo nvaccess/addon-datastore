@@ -1,0 +1,31 @@
+{
+	"addonId": "razerSynapseAccess",
+	"displayName": "Razer Synapse Access",
+	"URL": "https://github.com/teddyborislavova1999-hue/razerSynapseAccess/releases/download/v0.5.0/RazerSynapseAccess-0.5.0.nvda-addon",
+	"description": "Makes Razer Synapse 4 easier to use with NVDA: starts Synapse in focus mode, keeps sliders in focus mode, lets you label unnamed controls, finds unlabeled controls, and saves an accessibility inventory of the Synapse window. Command layer: NVDA+Shift+R inside Synapse, then H for help.",
+	"sha256": "589a6e3de30fadf4bc798617ba7dea4117bee74630e418d31d81a019887866da",
+	"addonVersionName": "0.5.0",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 5,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 4,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Teddy",
+	"sourceURL": "https://github.com/teddyborislavova1999-hue/razerSynapseAccess",
+	"license": "GPL v2",
+	"changelog": "0.5.0: Bulgarian and Turkish interface and documentation translations. 0.4.0: automatic labels for Synapse icon buttons, toggle switches, sliders and dropdowns (reverse engineered from Synapse code); Alt+5/Alt+6 move through all controls including ones Tab cannot reach; Alt+7 presses or toggles. 0.3.0: sliders and spin buttons in Synapse can be changed with arrows, Page Up/Down, Home/End; value is read back and announced, with Chromium fallbacks when Synapse ignores keys. 0.2.3: Alt+1 to Alt+4 for labeling and unnamed-control navigation inside Synapse. 0.2.2: battery shortcut moved to NVDA+Alt+Shift+B. 0.2.1: direct shortcuts for every command. Battery status from anywhere (NVDA+Control+Shift+B), read from Synapse 4 own tray log. Battery diagnostics report. 0.1.0: focus mode handling, custom labels, unnamed control finder, inventory.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797632023000,
+	"translations": []
+}
