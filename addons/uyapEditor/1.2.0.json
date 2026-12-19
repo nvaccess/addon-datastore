@@ -1,0 +1,32 @@
+{
+	"addonId": "uyapEditor",
+	"displayName": "UYAP Doküman Editörü İyileştirmeleri",
+	"URL": "https://github.com/ferhatbkr/uyap-editor-nvda/releases/download/v1.2.0/uyapEditor-1.2.0.nvda-addon",
+	"description": "UYAP Doküman Editörü için NVDA erişilebilirlik iyileştirmeleri: durum çubuğu ve santimetre cinsinden konum okuma, paragraf ve sayfa dolaşımı, paragraf seçimi, Word uyumlu biçimlendirme ve hizalama kısayolları, tablo erişilebilirliği ve hücre gezinmesi, Tablo Ekle ve modal uyarı pencereleri klavye desteği, üst menü ve bağlam menüsü odak iyileştirmeleri, künye hizalama kontrolü ve klasik görünüm geçişi.",
+	"sha256": "b44a0ece9b7798242ec173c75b263ad9466433ee7b948ddc23c5a6a413f82a9f",
+	"addonVersionName": "1.2.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Av. Ferhat Bakıroğlu",
+	"sourceURL": "https://github.com/ferhatbkr/uyap-editor-nvda",
+	"license": "GPL v2",
+	"homepage": "https://github.com/ferhatbkr/uyap-editor-nvda",
+	"changelog": "Sürüm 1.2.0:\n* Çok sütunlu tablo erişilebilirliği ve hücre dolaşımı eklendi (satır okuma yalnızca aktif hücreye kırpılır, NVDA tablo/hücre konumunu bildirir, Tab/Shift+Tab yeni hücreyi okur ve Ctrl+Alt+Oklar ile hücreler arasında gezilir)\n* Ekle > Tablo Ekle açılır penceresi klavye ve konuşma için erişilebilir yapıldı (10x8 boyut ızgarasında yön tuşları, Home/End, Enter/Boşluk, Tab ile özel Tablo Ekle penceresine geçiş, Escape ile iptal ve özel pencereden çıkınca alttaki pencerenin otomatik kapatılması)\n* Alt+F4 çıkışındaki Uyarı gibi modal mesaj pencerelerinde soru metninin otomatik okunması ve Tab/yön tuşları/Enter/Boşluk/Escape ile Evet/Hayır/Vazgeç düğmeleri arasında dolaşım eklendi\n* Alt+Harf (Alt+D, Alt+E, Alt+Z vb.) ve üst menü geçişlerinde odağın pencere çerçevesinde takılı kalması giderildi",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797706896000,
+	"translations": []
+}
