@@ -1,0 +1,32 @@
+{
+	"addonId": "freeAudio",
+	"displayName": "freeAudio: Radio and more",
+	"URL": "https://github.com/Surveyor123/freeAudio/releases/download/v2026.26.0/freeAudio-2026.26.0.nvda-addon",
+	"description": "freeAudio is an internet radio, podcast, audio-book, and local music add-on for NVDA that provides seamless access to thousands of internet radio stations via the Radio Browser open directory, RSS/Atom podcast feeds, the libriVox + GETEM digital library for the visually impaired, and your own local audio files and folders through its built-in jukebox. It features a fully accessible station browser with search, country filter, favourites management, and per-station, per-podcast, per-audio-book, and per-jukebox-track audio profiles. Podcast episodes, audio book chapters, and jukebox tracks resume automatically from where you left off - jukebox folders even pick up on the last track you were playing - with adjustable pitch-preserving playback speed and independent pitch-shift (semitone transpose). Playback is handled by BASS, with support for volume control, audio effects, output device selection, and simultaneous audio mirroring to a second device. Additional features include instant and scheduled recording, time-shift rewind of live radio, sleep and alarm timers, automatic ICY metadata announcements, Shazam-based music recognition, and a liked-songs log with lyrics lookup. All controls and shortcuts are designed for NVDA accessibility.",
+	"sha256": "e8c460a49f05ae8eb8d097470d7e5bb50339149f0873154a511441f7bae38b9a",
+	"addonVersionName": "2026.26.0",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 26,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Çağrı Doğan <cagrid@hotmail.com>",
+	"sourceURL": "https://github.com/Surveyor123/freeAudio",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Surveyor123/freeAudio",
+	"changelog": "\n## Changes Since 25.7\n\n### Command Layer\n\nAdded an optional keyboard mode for controlling freeAudio from anywhere in Windows without opening the Station Browser. Assign a shortcut to **Toggle the freeAudio command layer** in NVDA’s Input Gestures settings; no default toggle is assigned.\n\nWhile the layer is active, listed shortcuts control freeAudio. Commands that open a window or dialog turn the layer off first. Unassigned keys pass through to Windows or NVDA, and system media keys continue to work normally. Input Help bypasses the layer. All command-layer numpad shortcuts work the same with NumLock on or off.\n\n#### Playback and Navigation\n\n| Shortcut | Action |\n|---|---|\n| `Z`, `Numpad4`, `F3`, `Ctrl+←` | Previous item |\n| `B`, `Numpad6`, `F4`, `Ctrl+→` | Next item |\n| `Shift+F3`, `S`, `Numpad7` | Previous group |\n| `Shift+F4`, `D`, `Numpad9` | Next group |\n| `Numpad1` / `Numpad3` | Jump 10 items backward / forward |\n| `Home` / `Numpad-` | Switch to the previous source |\n| `End` / `Numpad+` | Switch to the next source |\n| `←` / `→`, `J` / `K` | Rewind / fast-forward |\n| `Alt+←` / `Alt+→`, `Alt+J` / `Alt+K` | Fine seek |\n| `Shift+←` / `Shift+→`, `Ctrl+J` / `Ctrl+K` | Transpose pitch down / up |\n| `Page Up` / `Page Down`, `Shift+J` / `Shift+K` | Playback speed up / down |\n| `↑` / `↓`, `Numpad8` / `Numpad2`, `F5` / `F6` | Volume up / down |\n\nGroup navigation depends on what is playing: podcasts switch feeds and start the new feed’s first episode, refreshing it if needed; audio books switch parts; jukebox playback switches entries. For radio, it switches stations.\n\n#### Playback Controls and Information\n\n| Shortcut | Action |\n|---|---|\n| `X` | Play or resume; announces if playback is already running |\n| `C`, `Space`, `Numpad0`, `P` | Pause / resume |\n| `V`, `F8` | Stop |\n| `Shift+V` | Fade out and stop |\n| `F2` | Announce what is playing |\n| `I`, `Numpad5` | Announce what is playing; repeated presses give details, copy track information, or start music recognition |\n\n#### Station Browser and FreeAudio Commands\n\n| Shortcut | Action |\n|---|---|\n| `F1` | Open help |\n| `F`, `F9` | Open Favourites |\n| `R` | Open the Station Browser |\n| `O` / `L` / `U` | Open Podcasts / Audio Books / Jukebox |\n| `W` | Open the recordings folder |\n| `E` | Start or stop recording; repeated presses select current-song or every-song recording |\n| `T` | Toggle time-shift buffering |\n| `G` | Go to a time in the playing podcast, audio book, or jukebox track |\n| `F7` | Pause / resume |\n| `F11` | Choose the output device |\n| `F12` | Add a bookmark |\n| `Ctrl+E` | Toggle the equalizer |\n| `Ctrl+P` | Choose an equalizer preset |\n| `Ctrl+Page Up` / `Ctrl+Page Down` | Previous / next Favourites category |\n\n#### Other Commands and Number Entry\n\n| Shortcut | Action |\n|---|---|\n| `M` | Mute / unmute freeAudio |\n| `N` | Toggle freeAudio notifications |\n| `A` | Add the playing station to Favourites, or download the playing podcast episode / audio book |\n| `Q` | Force music recognition |\n| `Ctrl+M` / `Shift+M` | Toggle audio mirroring / Obligato mode |\n| `1`–`0` on the main number row | Enter an item number; it plays after a short pause |\n| `Shift+1`–`Shift+0` | Enter a group number: podcast feed, jukebox entry, or audio book part |\n| `Ctrl+1`–`Ctrl+0` | Toggle audio effects |\n| `Esc` | Turn off the command layer |\n\n### Equalizer Presets and Browser Navigation\n\nExpanded preset management for the existing eleven-band equalizer. Presets can be edited and saved, custom presets can be created, and presets can be deleted or restored to their defaults. `Ctrl+E` and `Ctrl+P` work from any Station Browser tab; `Ctrl+S` saves the selected preset and `Ctrl+Shift+S` saves a preset under a new name. Tab navigation covers all nine pages, including the existing Equalizer tab.\n\n### Other Improvements\n\n- Added **Best Match** to station sorting and clarified search result selection.\n- Podcast episodes previewed from search results can now be seeked and transposed during playback.\n- Jukebox searches announce progress on large disks and include each result’s folder path.\n- Context menus omit actions that do not apply to the selected item.\n- Deleting audio books requires confirmation. Removed jukebox entries are no longer offered for resuming playback.\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797739476000,
+	"translations": []
+}
