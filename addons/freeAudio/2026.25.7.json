@@ -1,0 +1,75 @@
+{
+	"addonId": "freeAudio",
+	"displayName": "freeAudio: Radio and more",
+	"URL": "https://github.com/Surveyor123/freeAudio/releases/download/v2026.25.7/freeAudio-2026.25.7.nvda-addon",
+	"description": "freeAudio is an internet radio, podcast, audio-book, and local music add-on for NVDA that provides seamless access to thousands of internet radio stations via the Radio Browser open directory, RSS/Atom podcast feeds, the libriVox + GETEM digital library for the visually impaired, and your own local audio files and folders through its built-in jukebox. It features a fully accessible station browser with search, country filter, favourites management, and per-station, per-podcast, per-audio-book, and per-jukebox-track audio profiles. Podcast episodes, audio book chapters, and jukebox tracks resume automatically from where you left off - jukebox folders even pick up on the last track you were playing - with adjustable pitch-preserving playback speed and independent pitch-shift (semitone transpose). Playback is handled by BASS, with support for volume control, audio effects, output device selection, and simultaneous audio mirroring to a second device. Additional features include instant and scheduled recording, time-shift rewind of live radio, sleep and alarm timers, automatic ICY metadata announcements, Shazam-based music recognition, and a liked-songs log with lyrics lookup. All controls and shortcuts are designed for NVDA accessibility.",
+	"sha256": "d5344f2b28645230ed4ed4b94b1d8acf26ebd0edc5a0e4a129b8783eb34bf086",
+	"addonVersionName": "2026.25.7",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 25,
+		"patch": 7
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Çağrı Doğan <cagrid@hotmail.com>",
+	"sourceURL": "https://github.com/Surveyor123/freeAudio",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Surveyor123/freeAudio",
+	"changelog": "\n# Release Notes for 2026.25.7\n\n### New Features\n\n- **Favourite categories**: Organise stations into custom categories without duplicating station records. A station can belong to several categories, and deleting a category does not delete its stations. Categories keep their own order and cursor positions, support copying multiple marked stations, and can be managed from the category list context menu (New, Rename, Delete, Move up, Move down). The comma key reorganises the category list.\n- **Per-station audio profiles**: Save volume, effects and EQ independently for each station, with six save combinations. Unsaved groups use global defaults. The EQ page's Save stores global defaults; Save Audio Profile stores the station profile.\n- **Eleven-band equalizer**: Bands are 32, 64, 125, 250, 500, 1000, 2000, 4000, 8000, 12000 and 16000 Hz. Adds a 32 Hz band and replaces 62 Hz with 64 Hz. Existing nine/ten-band settings are retained through compatibility mapping.\n- **Floating-point audio headroom**: Playback and DSP paths stay in floating point so boosted audio is not clipped before final volume is applied. No automatic limiter, compressor, normalisation or fixed attenuation is added; large boosts can still clip the final output.\n\n* New: \"Go to time\" command (Ctrl+Win+G). While a podcast, audio book or jukebox file is playing, it asks for a time (H:MM:SS, M:SS or seconds) and jumps straight to it.\n  - The dialog starts with the current position and shows the file's length.\n  - Invalid times, or times past the end of the file, are explained and can be corrected without retyping.\n  - The new position is announced as elapsed and remaining time.\n\n* New: \"Save the time-shift buffer to the recordings folder when switching stations or stopping\" option in the freeAudio settings (off by default). When enabled, the buffer of the station you are leaving is kept as a normal recording instead of being deleted.\n  - Saved files use the same folder, file naming and output format settings as instant recordings.\n  - Requires the time-shift buffer to be enabled. Buffers shorter than 10 seconds are not saved.\n  - Automatic stops (such as a lost connection) and closing NVDA do not save the buffer.\n\n### Improvements\n\n- Copy/Paste station commands can be found in the favourites list context menu (including Paste into an empty category); Ctrl+C/Ctrl+V and multi-station copying are available as well.\n- Shorter period-key marking announcement, reusing existing \"Marked\"/\"Unmarked\" strings and suppressing redundant selection speech.\n- Favourites/category data protected after a master-file load error; UTF-8 BOM favourites files accepted.\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1796741584000,
+	"translations": [],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/d5344f2b28645230ed4ed4b94b1d8acf26ebd0edc5a0e4a129b8783eb34bf086",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "d5344f2b28645230ed4ed4b94b1d8acf26ebd0edc5a0e4a129b8783eb34bf086",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000070600",
+					"raw_md5": "aa5f6f95cb73f5061817567e8129282c"
+				},
+				"first_submission_date": 1796741591,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1796741600,
+				"last_submission_date": 1796741591,
+				"md5": "c8179a4bb972e7b823d39f037be96ea9",
+				"names": [],
+				"reputation": 0,
+				"sha1": "afbb68bf8c3fbb4eb246a8c500888d8bc5f3e86b",
+				"sha256": "d5344f2b28645230ed4ed4b94b1d8acf26ebd0edc5a0e4a129b8783eb34bf086",
+				"size": 49795996,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/11907"
+}
