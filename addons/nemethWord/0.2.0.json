@@ -1,0 +1,37 @@
+{
+	"addonId": "nemethWord",
+	"displayName": "Nemeth Math",
+	"URL": "https://github.com/hurthuang/NVDA-nemethWord/releases/download/v0.2.0/nemethWord-0.2.0.nvda-addon",
+	"description": "Type math in Nemeth braille, with the braille keys of a braille display or with F D S J K L, and insert it into Microsoft Word as a native equation or into LibreOffice Writer as a Math object. NVDA+Alt+W types a new equation or edits the one at the cursor (a MathType equation is replaced by a Word equation); NVDA+Alt+Shift+W speaks the equation at the cursor. Also lets NVDA read MathType and Equation 3.0 equations and EQ fields in Word, and formulas in LibreOffice Writer (speech, braille, NVDA+Alt+M) without MathType installed. Requires Word 2021 or later (or Microsoft 365), or LibreOffice whose bundled Python matches NVDA's.",
+	"sha256": "9f5c932a2927a32a03b616eca945f325ceccbb753da8855b2d0ca8376cac629f",
+	"addonVersionName": "0.2.0",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "hurt",
+	"sourceURL": "https://github.com/hurthuang/NVDA-nemethWord",
+	"license": "GPL v2",
+	"homepage": "https://github.com/hurthuang/NVDA-nemethWord",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797894198000,
+	"translations": [
+		{
+			"language": "zh_TW",
+			"displayName": "Nemeth 數學式",
+			"description": "在 Word 或 LibreOffice Writer 裡用點字鍵或六點鍵打 Nemeth，轉成數學式：NVDA+Alt+W 輸入（游標在數學式上時是修改，MathType 算式改好換成 Word 數學式），NVDA+Alt+Shift+W 念出游標所在的數學式。也讓 NVDA 讀得到 Word 裡的 MathType、方程式 3.0、EQ 欄位算式和 LibreOffice Writer 的數學式（語音、點字、NVDA+Alt+M），不用裝 MathType。"
+		}
+	]
+}
