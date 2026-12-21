@@ -1,0 +1,39 @@
+{
+	"addonId": "netSesTTS",
+	"displayName": "Net Ses TTS",
+	"URL": "https://github.com/omer95goktas/netSesTTS/releases/download/v1.0.5/netSesTTS-1.0.5.nvda-addon",
+	"description": "Turkish speech synthesizer add-on for NVDA powered by the native x86/x64 NetOkur synthesis engine for 9 classic Sestek Turkish voices (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan, and Ersin).\nVoices are not bundled inside the add-on package; download and manage them on demand via NVDA Menu -> Tools -> Net Ses TTS -> Voice Manager.\nIncludes a built-in Document Reader & WAV/MP3 Audio Converter and an independent live/personal Turkish pronunciation dictionary.\nDistributed free of charge for non-commercial accessibility use with Sestek voice permission (see SESTEK_LICENSE_NOTICE.md).",
+	"sha256": "b105907366d38dfad7521e262fc22c9d6535872f6983147d52be7e0afc661ee8",
+	"addonVersionName": "1.0.5",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 5
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/netSesTTS",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/netSesTTS",
+	"changelog": "Changes in 1.0.5:\n- Added Windows sleep/wake (Modern Standby, S3 sleep, and Hibernate) and audio-device recovery protection: when the computer enters sleep, active speech is cancelled and both the mapped .spd voice session and WavePlayer audio output are cleanly released beforehand (and Document Reader playback is safely stopped with its paragraph bookmark saved); upon waking (or whenever an unbiased-interrupt-time sleep jump is detected), the voice session and audio output are reopened cleanly with short spin-up retries, mid-utterance audio endpoint errors recover automatically on the next utterance, and synthDoneSpeaking is always delivered so NVDA neither crashes nor stalls after waking.",
+	"licenseURL": "https://github.com/omer95goktas/netSesTTS/blob/main/SESTEK_LICENSE_NOTICE.md",
+	"submissionTime": 1797873384000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Net Ses TTS",
+			"description": "9 klasik Sestek Türkçe sesini (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS > Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Yerleşik Belge Okuyucu ve WAV/MP3 ses dönüştürücü ile bağımsız canlı/kişisel Türkçe telaffuz sözlüğü içerir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
+			"changelog": "Sürüm 1.0.5 ile yaptığım yenilik ve düzeltmeler:\n- Bilgisayar uykuya geçip uyandığında (Modern Standby, klasik S3 uyku ve Hazırda Beklet) oluşabilen NVDA çökmesini ve ses kopmasını önleyen uyku/uyanma korumasını ekledim. Sistem uykuya geçerken devam eden konuşmayı iptal edip açık .spd ses oturumu ile ses çıkışı bağlantısını uykudan önce temizce kapattım (Belge Okuyucu okuma yapıyorsa kaldığı paragraf yer imini kaydederek güvenli biçimde durdurur); uyanışta ise disk veya ses aygıtı geç hazır olsa bile ses oturumu ve ses çıkışının kısa yeniden denemeyle sıfırdan temiz açılmasını, konuşma sırasında kopan ses aygıtının bir sonraki okumada otomatik toparlanmasını ve konuşma kuyruğunun kilitlenmemesini sağladım."
+		}
+	]
+}
