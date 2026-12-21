@@ -1,0 +1,45 @@
+{
+	"addonId": "accessibleSoundRecorder",
+	"displayName": "Accessible Sound Recorder",
+	"URL": "https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.0/accessibleSoundRecorder-1.0.0.nvda-addon",
+	"description": "Zero-dependency system audio and microphone recorder for NVDA (32-bit and 64-bit).\nRecord system audio, microphone, or both simultaneously directly to MP3 (96-320 kbps) or WAV using built-in Windows WASAPI and Media Foundation—no external ffmpeg or lame required.\nSupports selecting specific microphones and external sound cards, leak-free start/stop voice prompts and sound cues, pause/resume (NVDA+E), and instant stop/save (NVDA+W).",
+	"sha256": "d2bb780e4ec2462894bd8e10ac1dbe947c67df64253ac4871534a2b88f67255e",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/accessibleSoundRecorder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/accessibleSoundRecorder",
+	"changelog": "Initial 1.0.0 release:\n- Record system audio only, microphone only, or both simultaneously directly to MP3 (96-320 kbps) or WAV without external tools.\n- Full input (microphone) and output (system audio) device selection with external sound card channel centering.\n- Leak-free start/stop notifications with built-in voice prompts and configurable NVDA+E (start/pause/resume) and NVDA+W (stop and save) shortcuts.",
+	"licenseURL": "https://github.com/omer95goktas/accessibleSoundRecorder/blob/main/LICENSE",
+	"submissionTime": 1797879306000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Accessible Sound Recorder",
+			"description": "Диктофон системного звука и микрофона для NVDA (32-бит и 64-бит), не требующий внешних программ (ffmpeg, lame и др.). Записывает только системный звук, только микрофон или оба источника одновременно напрямую в MP3 (96–320 кбит/с) или WAV через встроенные компоненты Windows WASAPI и Media Foundation. Поддерживает выбор микрофонов и внешних звуковых карт, центрирование каналов, чистые уведомления без попадания в запись, паузу/продолжение (NVDA+E) и мгновенную остановку с сохранением (NVDA+W).",
+			"changelog": "Первый выпуск (1.0.0):\n- Прямая запись системного звука, микрофона или обоих источников одновременно в MP3 (96–320 кбит/с) и WAV без сторонних утилит.\n- Выбор устройств ввода (микрофона) и вывода (системного звука) с центрированием каналов для внешних звуковых карт.\n- Настраиваемые уведомления без попадания в запись и горячие клавиши NVDA+E (старт/пауза/продолжить) и NVDA+W (стоп и сохранение)."
+		},
+		{
+			"language": "tr",
+			"displayName": "Accessible Sound Recorder",
+			"description": "NVDA için harici program (ffmpeg, lame vb.) gerektirmeyen sistem sesi ve mikrofon kaydedici (32-bit ve 64-bit uyumlu). Yerleşik Windows WASAPI ve Media Foundation altyapısıyla sadece sistem sesini, sadece mikrofonu veya ikisini aynı anda doğrudan MP3 (96-320 kbps) ya da WAV olarak kaydeder. Çoklu mikrofon ve harici ses kartı seçimi, kayda sızmayan özel sesli başlangıç/bitiş anonsları, NVDA+E ile başlat/duraklat/devam et ve NVDA+W ile kaydı sonlandırma özelliklerini içerir.",
+			"changelog": "İlk sürüm (1.0.0):\n- Ek program kurmadan sadece sistem sesini, sadece mikrofonu veya her ikisini aynı anda doğrudan MP3 (96-320 kbps) ve WAV biçiminde kaydetme özelliğini ekledim.\n- Çoklu mikrofon ve harici ses kartları için giriş ve çıkış aygıtı seçimi ile iki kanala ortalama desteğini ekledim.\n- Kayda sızmayan özel sesli anonslar ile özelleştirilebilir NVDA+E (başlat/duraklat/devam et) ve NVDA+W (kaydı sonlandır) kısayollarını tanımladım."
+		}
+	]
+}
