@@ -1,0 +1,32 @@
+{
+	"addonId": "AIAssistant",
+	"displayName": "AI assistant",
+	"URL": "https://github.com/adil-adysh/NVDA-AI-assistant/releases/download/v0.16.0/AIAssistant-0.16.0.nvda-addon",
+	"description": "\nNVDA AI Assistant adds AI-powered summaries, chat, screenshot understanding, and contextual interaction directly into NVDA.\n\nFeatures include:\n\n* page and document summaries\n* image and screenshot description\n* persistent chat conversations\n* page content and screenshot attachment\n* runtime provider and model switching\n* support for Ollama, OpenAI-compatible APIs, Gemini, LiteRT-LM, and advanced HF-only llama.cpp presets\n* provider enable/disable and per-model sampling settings\n\nThe add-on includes a WebView-based chat interface with streaming responses, conversation history, and contextual workflows designed for NVDA users.\n\t",
+	"sha256": "d1720fb670371a85ef5ef8bf90dfc057af8e83dbc8c20873e3a2afb971b60585",
+	"addonVersionName": "0.16.0",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 16,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "adil shaikh",
+	"sourceURL": "https://github.com/adil-adysh/NVDA-AI-assistant",
+	"license": "GPL v2",
+	"homepage": "https://github.com/adil-adysh/NVDA-AI-assistant",
+	"changelog": "\n\tWhat's new since 0.13.1\n\n\tAdded\n\t• press NVDA+Shift+A, then O for a page outline or G to correct spelling and grammar in the focused edit box\n\t• connect external MCP servers under Settings > MCP Servers and Tools (including NVDA MCP Bridge), search and preview tools, bulk-approve read-only tools, and limit tool calls per response\n\t• ask questions about the current page in chat with optional local embedding models (Manage Embedding Models) and automatic keyword fallback\n\t• copy chat responses as plain text or Markdown with the buttons or Alt+T and Alt+K\n\t• LiteRT-LM catalog now includes 21 vision-language models plus Qwen4 35B-A3B (Q2/Q3/Q4, vision, thinking, GPU/NPU), per-model backend overrides, inline download progress, and single-file Hugging Face imports\n\t• llama.cpp server support (advanced) with portable Hugging Face-only presets, read-only cache picker, speculative draft models, runtime options, and router-mode switching without restarting\n\t• assistant-layer phase announcements (loading, readiness, fetching), keypress feedback, Escape-to-cancel, clearer invalid-key hints, live llama.cpp state tags in M, and passive local server status in R\n\n\tChanged\n\t• upgraded LiteRT-LM runtime to 0.21.0; upgrade notice shows installed vs available versions, Settings explains GPU/NPU backends, and model details list verified supported backends\n\t• open Manage AI Providers from Settings or Tools > AI Assistant, combine Enabled state and Model status filters, and use separate Enable and Disable buttons\n\t• choose whether the active local server starts with NVDA or on first request, whether one-shot results are displayed or spoken, and control chat announcements and progress messages separately\n\t• Escape hides chat while requests continue; Stop response keeps partial answers; drafts and attachments stay preserved; think mode appears only for models that support it\n\t• llama.cpp preset manager translates runtime status, shows server running/loaded counts, and opens faster offline\n\n\tFixed\n\t• llama.cpp reports failed model loads immediately, applies executable changes on the next start, and preserves model files and external servers when removing presets\n\t• LiteRT-LM applies saved settings with clean restarts, honors artifact context limits, and retries cleanup past locked or read-only files\n\t• preserved chat focus/caret and view titles, stripped thinking traces from proofreading, improved page chat passage ranking, labeled MCP search/filter controls, avoided duplicate readiness announcements, and improved UI host recovery\n\t\t",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797825172000,
+	"translations": []
+}
