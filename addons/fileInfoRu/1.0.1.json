@@ -1,0 +1,39 @@
+{
+	"addonId": "fileInfoRu",
+	"displayName": "Быстрые сведения о файле",
+	"URL": "https://github.com/andreykadelite/nvda-file-info-ru/releases/download/v1.0.1/fileInfoRu-1.0.1.nvda-addon",
+	"description": "Quick file information in Russian. In File Explorer or on the desktop, press NVDA+Alt+I for a summary or NVDA+Alt+Enter to search and copy properties. Reports file size, media duration, tags and more.",
+	"sha256": "06653e95bc20a7f3723b4fdc0c6efe939fa1224f9023bfa7a7bd034adfe634eb",
+	"addonVersionName": "1.0.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2022,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Зотов Андрей Анатольевич",
+	"sourceURL": "https://github.com/andreykadelite/nvda-file-info-ru/tree/v1.0.1",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://ac-lab.su/",
+	"changelog": "When adding up video durations, the add-on now checks Windows properties if MediaInfo reports only the frame size.",
+	"licenseURL": "https://github.com/andreykadelite/nvda-file-info-ru/blob/v1.0.1/LICENSE",
+	"submissionTime": 1797876267000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Быстрые сведения о файле",
+			"description": "Выделите файл в Проводнике или на рабочем столе. Нажмите NVDA+Alt+I для сводки или NVDA+Alt+Enter для поиска и копирования свойств. Для нескольких файлов NVDA назовёт общий размер и длительность записей.",
+			"changelog": "Если MediaInfo сообщает размеры кадра без длительности, дополнение теперь берёт длительность видео из свойств Windows и учитывает её в общей сумме."
+		}
+	]
+}
