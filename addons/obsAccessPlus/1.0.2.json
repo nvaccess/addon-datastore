@@ -1,0 +1,32 @@
+{
+	"addonId": "obsAccessPlus",
+	"displayName": "OBS Access Plus",
+	"URL": "https://github.com/mfurqanptv-spec/OBS-Access-Plus/releases/download/v1.0.2/obsAccessPlus-1.0.2.nvda-addon",
+	"description": "Makes OBS Studio fully usable with NVDA. Live announcements of streaming, recording, scene and mute changes through OBS's WebSocket server, even when OBS is in the background; keyboard commands for streaming, recording, scenes and every audio source; YouTube broadcasts that can be created, scheduled and chosen by keyboard; plain-language help for Settings; mixer volume in whole decibels with spoken levels; a one-key bug report; and names for hundreds of unlabeled controls across OBS's windows.",
+	"sha256": "d16fedabe2e869cec3f952791b747333a6874547255b40ea031999263f717fda",
+	"addonVersionName": "1.0.2",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Muhammad Furqan",
+	"sourceURL": "https://github.com/mfurqanptv-spec/OBS-Access-Plus",
+	"license": "GPL v2",
+	"homepage": "https://github.com/mfurqanptv-spec/OBS-Access-Plus",
+	"changelog": "Scenes and sources: NVDA says when a source is hidden, locked, added, removed or moved (with its new place), and NVDA+Control+Shift+V shows or hides it. After Add Source the focus moves to the new source. Studio Mode: the Scenes list says which scene is live and which is in the preview, and NVDA+Control+Shift+T does the transition. Fixes: NVDA no longer loses the focus after moving a source or renaming with F2, the Add Source dialog no longer jumps back to the Sources list, and buttons no longer end with \"Enter\".",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797832889000,
+	"translations": []
+}
