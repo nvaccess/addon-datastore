@@ -1,0 +1,32 @@
+{
+	"addonId": "KeyboardShortcutsAutocompletePro",
+	"displayName": "Keyboard Shortcut Autocomplete Professional",
+	"URL": "https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro/releases/download/1.1.4/keyboardShortcutsPro-1.1.4.nvda-addon",
+	"description": "Professional text expansion addon for NVDA that allows you to define abbreviations and expand them into full text.\n\nFeatures:\n- Define custom text shortcuts and their expansions\n- Expand shortcuts with NVDA+E\n- Professional shortcuts manager with search, import/export\n- Support for multiple languages including Arabic\n- Undo last expansion\n- Live hints while typing\n- Thread-safe and reliable operation\n\nPerfect for:\n- Email addresses and signatures\n- Common phrases and greetings\n- Technical terms and jargon\n- Multi-language text expansion\n- Productivity enhancement\n",
+	"sha256": "1eab6402fbb80911652dc0a5990bfa9cb8836318e368256e04ac2829fee58e00",
+	"addonVersionName": "1.1.4",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 1,
+		"patch": 4
+	},
+	"minNVDAVersion": {
+		"major": 2019,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Mohammed Khaled Mahmoud",
+	"sourceURL": "https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Mohammedkhaled96/keyboard_shortcut_autocomplete_pro",
+	"changelog": "Compatible with NVDA 2026.1 and later, last tested with NVDA 2026.3.3.\n- Fixed \"Failed to expand shortcut\" when the clipboard has no text.\n- Fixed expansion in browser edit boxes, including when the cursor is inside the shortcut.\n- Shortcuts that contain spaces now expand.\n- Undo checks the text before replacing it.\n- The previous clipboard text is put back only after the paste has finished.\n- The shortcuts manager has a single Close button.\n- Disabled on secure screens. Portable copies keep their own shortcuts.\n- Offers to remove version 1.1.1, which used a misspelled add-on name.\n- Fixed expansion while the keyboard is set to Arabic or another non-Latin language.\n- Closing the shortcuts list or the manager returns you to the window you were in, and the list speaks the shortcut you chose.\n- No live hints in NVDA's own windows, such as the add-on's Add and Edit dialogs.\n- Editing a shortcut always shows its full text, and spaces or line breaks around the text are kept.\n- The manager keeps your place in the list and updates its status when you press NVDA+Alt+Shift+K.\n- Faster expansion and undo.\n- Fixed an error in the NVDA log when Windows shows a UAC prompt.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797983115000,
+	"translations": []
+}
