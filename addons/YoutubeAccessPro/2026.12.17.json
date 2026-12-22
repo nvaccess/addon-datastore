@@ -28,5 +28,47 @@
 	"changelog": "\n2026.12.17: อัปเดต yt-dlp 2026.12.12 พร้อมแนบ yt-dlp-ejs 0.9.0 และ QuickJS-ng v0.18.0 แก้ปัญหาดาวน์โหลดไม่ได้/HTTP 403 และไม่สร้างไฟล์, เพิ่มการตรวจสอบไฟล์จริงก่อนแจ้งเสร็จสิ้น, แสดงเปอร์เซ็นต์และความเร็วเมื่อกด F3, เพิ่มคีย์ลัด Shift+F3 ยกเลิกดาวน์โหลดเฉพาะรายการ, ปรับปรุงคิวดาวน์โหลดและคาราโอเกะ, แก้บั๊กย้อนกลับจากช่อง/ค้นหาเพลย์ลิสต์/เปลี่ยนชื่อซ้ำ, และรองรับ NVDA 2026.3.3 / Updated yt-dlp to 2026.12.12 with bundled yt-dlp-ejs 0.9.0 and QuickJS-ng v0.18.0 to fix HTTP 403 and empty downloads; verified real output files before announcing completion; added live F3 progress status, Shift+F3 cancel download, download queue throttling, single-pass Karaoke encoding, Channel Backspace/playlist search/rename fixes, and NVDA 2026.3.3 support.\n2026.11.02: รองรับ NVDA 2026.3 / Confirmed compatibility with NVDA 2026.3.\n2026.10.10: ค้นหาได้สูงสุด 500 รายการเรียงใหม่ไปเก่า, ดาวน์โหลดเพลย์ลิสต์ใหญ่เป็นรอบละ 100 ลิงก์ / Up to 500 search results newest first; large playlist downloads in batches of 100.\n2026.09.18: เพิ่มโหมดคาราโอเกะ ตัดเสียงร้องขณะเล่นเพลง (Shift+F8) และดาวน์โหลดเป็นคาราโอเกะ MP3 ตัดเสียงร้อง (Shift+F1) / Added Karaoke mode: vocal cut during playback (Shift+F8) and Karaoke MP3 download (Shift+F1).\n2026.09.11: เพิ่มประสิทธิภาพการเล่นเพลย์ลิสต์, ย้ายปุ่ม Export/Import, รองรับ Shorts / Improved playlist playback, moved Export/Import buttons, supported Shorts.\n2026.09.02: รองรับ NVDA 2026.2 / Confirmed compatibility with NVDA 2026.2.\n2026.08.25: แก้ไขการดาวน์โหลด MP4 / Fixed MP4 downloads.\n2026.08.20: ปรับปรุงการตรวจสอบอัปเดต yt-dlp / Improved yt-dlp update checks.\n2026.08.18: เปิดคลิปถ่ายทอดสดในเบราว์เซอร์ และเพิ่มการค้นหา Live / Open live streams in browser and added Live search.\n2026.07.19: เวอร์ชันแรกสำหรับการค้นหา เล่น และดาวน์โหลด YouTube / Initial release.\n",
 	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
 	"submissionTime": 1797913275000,
-	"translations": []
+	"translations": [],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/f361fbc95b8ab023aa13871a7d878d6b86c031265994f36bcd306e5d6e3d080c",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "f361fbc95b8ab023aa13871a7d878d6b86c031265994f36bcd306e5d6e3d080c",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "000000000e0f0a00",
+					"raw_md5": "b6ceb3affe0f17f092e7d05f737b819d"
+				},
+				"first_submission_date": 1797913289,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797913379,
+				"last_submission_date": 1797913289,
+				"md5": "dfaf49dd3818b63b323b272adc1c7a60",
+				"names": [],
+				"reputation": 0,
+				"sha1": "b5951a09ccaf091d9d8dfd88a4fbacf6e4a65fdc",
+				"sha256": "f361fbc95b8ab023aa13871a7d878d6b86c031265994f36bcd306e5d6e3d080c",
+				"size": 383085438,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
