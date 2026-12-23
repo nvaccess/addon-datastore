@@ -1,0 +1,39 @@
+{
+	"addonId": "SmartHomeControl",
+	"displayName": "Smart Home Control",
+	"URL": "https://github.com/BlindByte06/SmartHomeControl/releases/download/v26.12.2/SmartHomeControl-26.12.2.nvda-addon",
+	"description": "Control smart home devices (Meross, Netatmo, VeSync, Cozytouch/Atlantic, Petlibro - Cozytouch and Petlibro experimental) directly from NVDA",
+	"sha256": "0350d5c0243500979563b96b343375ea6e2c324c8274ee2324f14a5dd8eb2f4a",
+	"addonVersionName": "26.12.2",
+	"addonVersionNumber": {
+		"major": 26,
+		"minor": 12,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Philipp Hasel",
+	"sourceURL": "https://github.com/BlindByte06/SmartHomeControl",
+	"license": "GPL v2",
+	"homepage": "https://github.com/BlindByte06/SmartHomeControl",
+	"changelog": "- New: pressed twice, the energy command shows the consumption of every metering plug in a reading window.\n- New: Ctrl+S in the device menu opens the settings.\n- The buttons of the device menu name one key each, and their keys work anywhere in the dialog.\n- F1 outside the device list shows every key of the device menu.\n- A device that can be switched has one row for its state and the switch, such as \"Status: on - press Enter to toggle\".\n- A collapsed Meross device shows its state, such as \"on\" or a temperature.\n- The Wi-Fi signal of Cozytouch and Petlibro devices is a word with the dBm value.\n- Fine dust is shown with its unit µg/m³ in every language, and announcements say the unit in words.\n- The device search compares names and models, not states, and the hit is read once.\n- The device menu and the settings announce the current tab by name.\n- The lists of the history and the platform status have a name, and their first entry is selected.\n- After a Meross lamp is switched, only the new state is read.\n- After the brightness or the color of a Meross lamp is changed, the focus stays on that row.\n- The brightness of a Meross lamp is set from 1 to 100.\n- A Meross lamp in warm white is shown in white mode, also after NVDA is restarted.\n- The device search also selects an outlet of a collapsed power strip.\n- The favorites tab shows a changed state after the next update.\n- A Cozytouch device is shown offline only after several polls in a row went unanswered.\n- A changed boost duration of a Cozytouch water heater is recorded in the history.\n- In the device menu, the focus on a row of a Cozytouch or Petlibro device stays on that row when rows above it appear or disappear.\n- Escape cancels the safety prompts of the add-on.\n- The prompt before the history is deleted has the buttons \"Delete\" and \"Cancel\".\n- The accelerator keys of controls outside the tabs also work while the focus is inside a tab.\n- In the settings, the notification options of VeSync, Cozytouch and Petlibro are announced with their group.\n- The device search finds devices before platforms and categories, also when it is started from the favorites.\n- In the Netatmo thermostat dialog the focus starts on the temperature, and the duration controls form the group \"Duration\".\n- Announcements say \"1 device\" and \"1 change\" instead of \"1 device(s)\" and \"1 change(s)\".\n- A Meross hub is announced with the number of its sensors.\n- After F5 in the favorites tab the focus stays on the same entry, and open groups stay open.\n- A device switched in the favorites tab keeps its slot number.\n- After a refresh fails, the focus returns to where it was.\n- The dialogs of the add-on no longer open without speech and braille while NVDA waits for a web view of another program.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798028545000,
+	"translations": [
+		{
+			"language": "de",
+			"displayName": "Smart Home Control",
+			"description": "Smart-Home-Geräte (Meross, Netatmo, VeSync, Cozytouch/Atlantic, Petlibro - Cozytouch und Petlibro experimentell) direkt aus NVDA steuern",
+			"changelog": "- Neu: Zweimal gedrückt zeigt der Energiebefehl den Verbrauch jeder Messsteckdose in einem Lesefenster.\n- Neu: Strg+E im Geräte-Menü öffnet die Einstellungen.\n- Die Schaltflächen des Geräte-Menüs nennen je eine Taste, und diese Tasten wirken überall im Dialog.\n- F1 außerhalb der Geräteliste zeigt alle Tasten des Geräte-Menüs.\n- Ein schaltbares Gerät hat eine Zeile für Zustand und Schalter, etwa \"Status: ein - Enter zum Umschalten\".\n- Ein zugeklapptes Meross-Gerät zeigt seinen Zustand, etwa \"ein\" oder eine Temperatur.\n- Das WLAN-Signal von Cozytouch- und Petlibro-Geräten ist ein Wort mit dem dBm-Wert.\n- Feinstaub steht in jeder Sprache mit der Einheit µg/m³, und Ansagen nennen die Einheit in Worten.\n- Die Gerätesuche vergleicht Namen und Modelle, nicht Zustände, und der Treffer wird einmal vorgelesen.\n- Geräte-Menü und Einstellungen sagen die aktuelle Registerkarte mit ihrem Namen an.\n- Die Listen von Verlauf und Plattform-Status haben einen Namen, und ihr erster Eintrag ist ausgewählt.\n- Nach dem Schalten einer Meross-Lampe wird nur der neue Zustand vorgelesen.\n- Nach dem Ändern von Helligkeit oder Farbe einer Meross-Lampe bleibt der Fokus auf dieser Zeile.\n- Die Helligkeit einer Meross-Lampe wird von 1 bis 100 eingestellt.\n- Eine Meross-Lampe in Warmweiß wird im Weißmodus angezeigt, auch nach einem Neustart von NVDA.\n- Die Gerätesuche wählt auch einen Ausgang einer zugeklappten Steckdosenleiste aus.\n- Die Registerkarte Favoriten zeigt einen geänderten Zustand nach der nächsten Aktualisierung.\n- Ein Cozytouch-Gerät gilt erst als offline, wenn mehrere Abfragen hintereinander unbeantwortet blieben.\n- Eine geänderte Boost-Dauer der Cozytouch-Warmwasser-Wärmepumpe wird im Verlauf festgehalten.\n- Im Geräte-Menü bleibt der Fokus auf einer Zeile eines Cozytouch- oder Petlibro-Geräts, wenn darüber Zeilen hinzukommen oder wegfallen.\n- Escape bricht die Sicherheitsabfragen des Add-ons ab.\n- Die Abfrage vor dem Löschen des Verlaufs hat die Schaltflächen \"Löschen\" und \"Abbrechen\".\n- Die Kurztasten von Bedienelementen außerhalb der Registerkarten funktionieren auch, wenn der Fokus in einer Registerkarte steht.\n- In den Einstellungen werden die Benachrichtigungsoptionen von VeSync, Cozytouch und Petlibro mit ihrer Gruppe angesagt.\n- Die Gerätesuche findet Geräte vor Plattformen und Kategorien, auch wenn sie aus den Favoriten gestartet wird.\n- Im Netatmo-Thermostat-Dialog steht der Fokus zuerst auf der Temperatur, und die Bedienelemente für die Dauer bilden die Gruppe \"Dauer\".\n- Ansagen lauten \"1 Gerät\" und \"1 Änderung\" statt \"1 Gerät(e)\" und \"1 Änderung(en)\".\n- Ein Meross-Hub wird mit der Zahl seiner Sensoren angesagt.\n- Nach F5 in der Registerkarte Favoriten bleibt der Fokus auf demselben Eintrag, und offene Gruppen bleiben offen.\n- Ein in den Favoriten geschaltetes Gerät behält seine Platznummer.\n- Schlägt das Aktualisieren fehl, kehrt der Fokus dorthin zurück, wo er war.\n- Die Dialoge der Erweiterung öffnen sich nicht mehr ohne Sprache und Braille, während NVDA auf eine Webansicht eines anderen Programms wartet."
+		}
+	]
+}
