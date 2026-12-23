@@ -1,0 +1,39 @@
+{
+	"addonId": "espeakAdvanced",
+	"displayName": "eSpeak NG Advanced",
+	"URL": "https://github.com/animeshahilya/espeak-ng/releases/download/v2.19/espeakAdvanced-1.3.0.nvda-addon",
+	"description": "The eSpeak NG Advanced fork as an NVDA voice: the engine and voice data of the eSpeak NG Advanced Android app, with its pronunciation fixes for Indian languages and its newer upstream eSpeak NG fixes.\nOn 64-bit NVDA it can also read chosen languages with its own natural voices, downloaded from its settings.\nIt works like NVDA's built-in eSpeak NG, which stays available beside it, unchanged.",
+	"sha256": "ee585672b09b24635227c8d2e9c58694273000c739bdf505f92cca434bd51a90",
+	"addonVersionName": "1.3.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 3,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "animeshahilya",
+	"sourceURL": "https://github.com/animeshahilya/espeak-ng",
+	"license": "GPL v3",
+	"homepage": "https://github.com/animeshahilya/espeak-ng/tree/android/nvda-addon",
+	"changelog": "It is now in Hindi.\nSettings have the same names as in the Android app: Pause length, Smoother sound, Sound enhancement and Read Hinglish.\nNew natural voices: Japanese voices that read kanji, small tiny-voca voices for French, Greek, Turkish, Urdu, Italian, Persian, Vietnamese and Brazilian Portuguese, and Natasha for Russian.\nMany natural voices make speech faster or need less space. Voices you already have update by themselves.\n\"Voice engines\" in the natural voices settings chooses which kinds of voices are listed, and can turn eSpeak off.\nSeveral voices can be imported at once, importing the same voice again no longer adds a second copy, and voice names are clearer.\nBetter pronunciation now also covers French, Turkish, Oromo and Russian.\nNames, Kannada, pauses in Indian languages and numbers like 3.14 are read better, and very long names and words are safer.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-3.0.html",
+	"submissionTime": 1798034634000,
+	"translations": [
+		{
+			"language": "hi",
+			"displayName": "eSpeak NG Advanced",
+			"description": "eSpeak NG Advanced, NVDA की एक आवाज़ के रूप में: eSpeak NG Advanced Android ऐप का इंजन और डेटा, भारतीय भाषाओं के उच्चारण में सुधार और नए eSpeak NG के सुधारों के साथ।\n64-बिट NVDA पर यह चुनी हुई भाषाएँ अपनी नेचुरल आवाज़ों में भी पढ़ सकता है, जो इसकी सेटिंग से डाउनलोड होती हैं।\nयह NVDA के अपने eSpeak NG की तरह काम करता है, जो बिना बदले इसके साथ उपलब्ध रहता है।",
+			"changelog": "It is now in Hindi.\nSettings have the same names as in the Android app: Pause length, Smoother sound, Sound enhancement and Read Hinglish.\nNew natural voices: Japanese voices that read kanji, small tiny-voca voices for French, Greek, Turkish, Urdu, Italian, Persian, Vietnamese and Brazilian Portuguese, and Natasha for Russian.\nMany natural voices make speech faster or need less space. Voices you already have update by themselves.\n\"Voice engines\" in the natural voices settings chooses which kinds of voices are listed, and can turn eSpeak off.\nSeveral voices can be imported at once, importing the same voice again no longer adds a second copy, and voice names are clearer.\nBetter pronunciation now also covers French, Turkish, Oromo and Russian.\nNames, Kannada, pauses in Indian languages and numbers like 3.14 are read better, and very long names and words are safer."
+		}
+	]
+}
