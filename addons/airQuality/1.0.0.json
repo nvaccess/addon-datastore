@@ -1,0 +1,32 @@
+{
+	"addonId": "airQuality",
+	"displayName": "Air Quality",
+	"URL": "https://github.com/NVDATH/airQuality/releases/download/v1.0.0/airQuality-1.0.0.nvda-addon",
+	"description": "Air Quality reports PM2.5, AQI and other pollutant values from the Air4Thai and WAQI stations that you choose, shows a forecast, and alerts you when the air quality changes.\n\nStations\nSearch for a place, check the stations you want and save them in a list. Air4Thai (Thailand Pollution Control Department) needs no token. WAQI (World Air Quality Index) needs a free token. Each station is shown with its level and a heart symbol, its AQI, the pollutants you choose, and the time of the data.\n\nReading\nAssign keys to the commands in the Input Gestures dialog, category Air quality, to hear your stations or to hear which of them have a dangerous air quality. The window, opened from the Preferences menu of NVDA, has a status bar with the same summary, a forecast for WAQI stations, and a context menu with every command.\n\nAlerts\nBe told when the air quality level of a station gets worse or better, by speech, beeps or sound files.\n\nData: Air4Thai, Pollution Control Department, Thailand; World Air Quality Index Project (waqi.info) and the agencies that run the stations. Readings are never saved to disk.",
+	"sha256": "91813c71b0106e913ab1b5dc068fbfd7e9244e0bdb73f69ecea53802389aaca5",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "NVDA_TH",
+	"sourceURL": "https://github.com/NVDATH/airQuality/",
+	"license": "GPL v2",
+	"homepage": "https://github.com/NVDATH/airQuality",
+	"changelog": "First release. Air Quality reports the air quality of the Air4Thai and WAQI stations that you choose, shows the pollutants you want, forecasts, and alerts you when the air quality changes.\n\n### Stations and data\n\n- Two data sources: Air4Thai (Thailand Pollution Control Department, no token needed) and WAQI (World Air Quality Index, a free token is needed).\n- Search for stations by place or station name and add several at once: the results are a check list. WAQI is the first choice in the search.\n- Only the stations you saved are updated. Air4Thai gives every station in one request, WAQI one request per station.\n- WAQI station names are shortened: the name in Thai script when the station has one, otherwise the first part of the name. You can give any station a name of your own with F2, and the name is used everywhere (list, copy, speech, alerts).\n- Each station shows its level with a heart symbol and a name, the AQI, the pollutants you choose, the source and the time of the data. Air4Thai uses the Thai AQI (5 levels) and WAQI the US AQI (6 levels). The two scales are never converted into each other.\n- Pollutants: choose any of PM2.5, PM10, O3, CO, NO2 and SO2 (PM2.5 and PM10 by default). The particles of Air4Thai show their concentration in micrograms per cubic meter and their index. All other values are indexes, as the sources give them.\n- The time of the data is shown in the time zone of your computer, as a clock time or as how long ago. Data more than three hours old is marked as outdated.\n- WAQI sometimes stamps a reading one hour later than the moment it was fetched. Such a time is now corrected.\n- Forecast: the PM2.5 forecast of a WAQI station, day by day, in a window of its own (Enter, or Forecast in the context menu).\n- Automatic update at the start of every hour (a few minutes after, when the sources have published the new hour), if you switch it on.\n\n### Reading the air quality\n\n- Three commands in the Input Gestures dialog, category Air quality, with no gesture assigned: read the air quality of the stations switched on for the hotkey, open the Air quality window, and read which stations have a dangerous air quality.\n- Data older than five minutes is updated first, then read.\n- Dangerous means the red level on both scales: AQI 201 and above for Air4Thai, AQI 151 and above for WAQI. The window has a status bar (NVDA+End) with the same summary. Outdated data is left out.\n- Air quality... in the Preferences menu of NVDA opens the window.\n\n### The station list\n\n- Keys in the list: F5 updates the selected station, Control+F5 all stations, F2 renames, Delete removes (after a question), Control+C copies the row with the column headers, Control+Up and Control+Down move the station, Enter shows the forecast.\n- A context menu with every command, the most used first. Read with the hotkey and Alerts for this station are check items.\n- The order of the list is the order in which the stations are read.\n\n### Alerts\n\n- An alert when the air quality level of a station gets worse or better, switched on in the Alerts tab of the settings. The first reading of a station only sets the starting level. A level only changes when the AQI is two points beyond its limit, so a value that stays near a limit does not alert every hour.\n- Minimum AQI for alerts: changes between levels that both end below this AQI are ignored (51 by default).\n- Methods: a spoken message, beeps, or sound files. The beeps differ: falling for worse, rising for better. Choose a WAV file for each event, play it to try it, clear it to go back to the beeps.\n- Alerts can be switched off for single stations. Old data and failed updates never alert.\n\n### Settings\n\n- One window with two tabs, General and Alerts, saved together with OK.\n- General: WAQI token (with a button that opens the page where a free token is requested), automatic update, time format, heart symbols, and the pollutants to display.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798058594000,
+	"translations": []
+}
