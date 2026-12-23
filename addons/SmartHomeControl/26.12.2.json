@@ -35,5 +35,56 @@
 			"description": "Smart-Home-Geräte (Meross, Netatmo, VeSync, Cozytouch/Atlantic, Petlibro - Cozytouch und Petlibro experimentell) direkt aus NVDA steuern",
 			"changelog": "- Neu: Zweimal gedrückt zeigt der Energiebefehl den Verbrauch jeder Messsteckdose in einem Lesefenster.\n- Neu: Strg+E im Geräte-Menü öffnet die Einstellungen.\n- Die Schaltflächen des Geräte-Menüs nennen je eine Taste, und diese Tasten wirken überall im Dialog.\n- F1 außerhalb der Geräteliste zeigt alle Tasten des Geräte-Menüs.\n- Ein schaltbares Gerät hat eine Zeile für Zustand und Schalter, etwa \"Status: ein - Enter zum Umschalten\".\n- Ein zugeklapptes Meross-Gerät zeigt seinen Zustand, etwa \"ein\" oder eine Temperatur.\n- Das WLAN-Signal von Cozytouch- und Petlibro-Geräten ist ein Wort mit dem dBm-Wert.\n- Feinstaub steht in jeder Sprache mit der Einheit µg/m³, und Ansagen nennen die Einheit in Worten.\n- Die Gerätesuche vergleicht Namen und Modelle, nicht Zustände, und der Treffer wird einmal vorgelesen.\n- Geräte-Menü und Einstellungen sagen die aktuelle Registerkarte mit ihrem Namen an.\n- Die Listen von Verlauf und Plattform-Status haben einen Namen, und ihr erster Eintrag ist ausgewählt.\n- Nach dem Schalten einer Meross-Lampe wird nur der neue Zustand vorgelesen.\n- Nach dem Ändern von Helligkeit oder Farbe einer Meross-Lampe bleibt der Fokus auf dieser Zeile.\n- Die Helligkeit einer Meross-Lampe wird von 1 bis 100 eingestellt.\n- Eine Meross-Lampe in Warmweiß wird im Weißmodus angezeigt, auch nach einem Neustart von NVDA.\n- Die Gerätesuche wählt auch einen Ausgang einer zugeklappten Steckdosenleiste aus.\n- Die Registerkarte Favoriten zeigt einen geänderten Zustand nach der nächsten Aktualisierung.\n- Ein Cozytouch-Gerät gilt erst als offline, wenn mehrere Abfragen hintereinander unbeantwortet blieben.\n- Eine geänderte Boost-Dauer der Cozytouch-Warmwasser-Wärmepumpe wird im Verlauf festgehalten.\n- Im Geräte-Menü bleibt der Fokus auf einer Zeile eines Cozytouch- oder Petlibro-Geräts, wenn darüber Zeilen hinzukommen oder wegfallen.\n- Escape bricht die Sicherheitsabfragen des Add-ons ab.\n- Die Abfrage vor dem Löschen des Verlaufs hat die Schaltflächen \"Löschen\" und \"Abbrechen\".\n- Die Kurztasten von Bedienelementen außerhalb der Registerkarten funktionieren auch, wenn der Fokus in einer Registerkarte steht.\n- In den Einstellungen werden die Benachrichtigungsoptionen von VeSync, Cozytouch und Petlibro mit ihrer Gruppe angesagt.\n- Die Gerätesuche findet Geräte vor Plattformen und Kategorien, auch wenn sie aus den Favoriten gestartet wird.\n- Im Netatmo-Thermostat-Dialog steht der Fokus zuerst auf der Temperatur, und die Bedienelemente für die Dauer bilden die Gruppe \"Dauer\".\n- Ansagen lauten \"1 Gerät\" und \"1 Änderung\" statt \"1 Gerät(e)\" und \"1 Änderung(en)\".\n- Ein Meross-Hub wird mit der Zahl seiner Sensoren angesagt.\n- Nach F5 in der Registerkarte Favoriten bleibt der Fokus auf demselben Eintrag, und offene Gruppen bleiben offen.\n- Ein in den Favoriten geschaltetes Gerät behält seine Platznummer.\n- Schlägt das Aktualisieren fehl, kehrt der Fokus dorthin zurück, wo er war.\n- Die Dialoge der Erweiterung öffnen sich nicht mehr ohne Sprache und Braille, während NVDA auf eine Webansicht eines anderen Programms wartet."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/0350d5c0243500979563b96b343375ea6e2c324c8274ee2324f14a5dd8eb2f4a",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "0350d5c0243500979563b96b343375ea6e2c324c8274ee2324f14a5dd8eb2f4a",
+				"_type": "file",
+				"crowdsourced_ai_results": [
+					{
+						"analysis": "Package: aiohappyeyeballs (whl)\nVersion: 2.7.1\nDescription: Happy Eyeballs for asyncio\n\nThe analyzed package contains legitimate source code comprising the aiohappyeyeballs library along with dependencies and components of an NVDA screen reader add-on (SmartHomeControl). No malicious behavior, obfuscation, secret exfiltration, or unauthorized execution was detected.",
+						"category": "code_insight",
+						"id": "0350d5c0243500979563b96b343375ea6e2c324c8274ee2324f14a5dd8eb2f4a-file-palm",
+						"source": "palm",
+						"verdict": "benign"
+					}
+				],
+				"filecondis": {
+					"dhash": "000000000e0f0c00",
+					"raw_md5": "31fb64b23a1c897af126d2b5a578cc10"
+				},
+				"first_submission_date": 1798028549,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798028583,
+				"last_submission_date": 1798028549,
+				"md5": "0a7a8ca4f419e1e9a1298039e2c3a191",
+				"names": [],
+				"reputation": 0,
+				"sha1": "3ce722146d7987754152ab0122d184918941197d",
+				"sha256": "0350d5c0243500979563b96b343375ea6e2c324c8274ee2324f14a5dd8eb2f4a",
+				"size": 6099347,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
