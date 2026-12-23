@@ -38,5 +38,56 @@
 			"displayName": "Media Player for NVDA",
 			"description": "A lightweight background media player for NVDA powered by VLC. Allows controlling audio and video playback, recursive folder playlists, speed adjustment, flexible time jump, audio output routing, and convenient single-key shortcuts directly within NVDA."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/5d98ef7ad4b04171c7cfe6568d897a53264b23a184d68eaba1011e1bbf3a1981",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "5d98ef7ad4b04171c7cfe6568d897a53264b23a184d68eaba1011e1bbf3a1981",
+				"_type": "file",
+				"crowdsourced_ai_results": [
+					{
+						"analysis": "Package: python-vlc (whl)\nVersion: 3.0.21203\nDescription: VLC bindings for python.\n\nThe package contains source code for an NVDA screen reader MediaPlayer plugin bundled with standard, unmodified python-vlc ctypes bindings. No credential theft, unexpected child processes, remote payloads, or exfiltration logic were identified.",
+						"category": "code_insight",
+						"id": "5d98ef7ad4b04171c7cfe6568d897a53264b23a184d68eaba1011e1bbf3a1981-file-palm",
+						"source": "palm",
+						"verdict": "benign"
+					}
+				],
+				"filecondis": {
+					"dhash": "000000000e070600",
+					"raw_md5": "34499d91aa1f5ec3cbce787b70d17795"
+				},
+				"first_submission_date": 1798028559,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798028578,
+				"last_submission_date": 1798028559,
+				"md5": "f8391f81ca4edf8d3997d3756666f08e",
+				"names": [],
+				"reputation": 0,
+				"sha1": "da346df06185c3f2614b909ebd70984ff17bed2b",
+				"sha256": "5d98ef7ad4b04171c7cfe6568d897a53264b23a184d68eaba1011e1bbf3a1981",
+				"size": 61777189,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
