@@ -1,0 +1,731 @@
+{
+	"addonId": "AccessCription",
+	"displayName": "AccessCription",
+	"URL": "https://github.com/tadeujrtec/AccessCription/releases/download/v1.6.3/AccessCription-1.6.3.nvda-addon",
+	"description": "Describe screens and images, dictate by voice, translate, rewrite texts and ask questions about content, with local-first AI on your computer and optional online models.",
+	"sha256": "e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+	"addonVersionName": "1.6.3",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 6,
+		"patch": 3
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Tadeu Júnior",
+	"sourceURL": "https://github.com/tadeujrtec/AccessCription",
+	"license": "GPL v2",
+	"homepage": "https://github.com/tadeujrtec/AccessCription",
+	"changelog": "1.6.3: in the history window, the search field now announces its Search history label on Tab, like the other fields. 1.6.2: help is now a list, one topic per item with the full text, readable with the arrow keys, from the shortcut, the menu, the palette Help button and F1; the what's-new window, including the automatic one after an update, is a list in the same way; the history window search field, item list and preview now have labels NVDA announces. 1.6.1: fixed the help and history commands: help no longer freezes NVDA when it opens (it is shown after the command returns, like the palette), and history answers again instead of dying silently when it was off in an old saved configuration; the Save history on this computer check box is back in settings, System group. 1.6.0: dictating silence now says \"No audio detected.\" instead of inserting nothing quietly or inventing a transcript, in dictate, dictate-and-translate and dictating the image question; quiet real speech still transcribes. Describing the screen, a window or the focus with NVDA's screen curtain on now works: the curtain is lifted only for the capture itself and restored immediately afterwards in its exact previous state (temporary or permanent), with no setting to change; clipboard and file description are unaffected. If the curtain cannot be lifted safely, AccessCription warns clearly instead of describing a black screen. 1.5.0: when the online provider is overloaded or the connection drops, the online call is now repeated before falling back to the local model: in Settings, Online models group, the Online attempts on temporary error field chooses how many times to repeat (0 to 5, default 2), waiting 5 seconds between attempts. It covers description and questions (Gemini), dictation, cleanup and rewrite (Groq) and online translation. A refused key, quota and an unavailable model are never repeated, and stopping the models also cancels during the wait. 1.4.1: in the Ask about the last image window, the initial description is now the first item in the history list, with the full text to re-read with the arrow keys before the questions and answers, and Copy conversation copies the description along with them. 1.4.0: the history in the Ask about the last image window is now a list: each question and each answer is one item holding the full text, readable with the up and down arrows without pressing Enter, and a Copy conversation button copies the whole exchange. The dictation vocabulary now starts with a short list of proper names (ditado, AccessCription, NVDA, Laís, Freight Fate and others) so recognition stops swapping those words; edit it in settings, Dictation group, comma-separated, and anything already typed is kept. 1.3.1: asking about the last image no longer opens an extra window on Enter: NVDA just says \"Asking…\" and the answer goes into the history inside the same window, with no result window on top and no focus jump. 1.3.0: the Ask about the last image window now stays open: Enter sends the question and the answer is appended to the temporary question-and-answer history inside the window itself, with the question box cleared for the next question, so follow-ups can be asked one after another and re-read; only Esc or the Close button closes it. Errors are shown in the history and spoken without closing, keeping the question for a retry. Works online through Gemini and locally. 1.2.1: fixed online description through Gemini: Google retired the previous fixed model (Gemini 2.5 Flash) for new users, so AccessCription now uses the current model Google points to (Gemini 3.5 Flash Lite) and, if that is also unavailable on the account, automatically tries another Gemini model and says so, before falling back to the local vision model. 1.2.0: Gemini description and image questions are live: with online models on and Online (Gemini) chosen for description and questions, screen/image description and follow-up questions about the last image run through Gemini (fixed Gemini 2.5 Flash model, stored key, same editable prompt and language), falling back to the local vision model automatically with a spoken warning on error, quota or no connection. The Groq text model for cleanup and rewrite is now a fixed default that works (qwen/qwen3.8-27b) with an automatic reserve, and neither it nor the Gemini model is chosen in settings any more, so nobody picks a model their account cannot reach. 1.1.0: fixed the freeze when opening the rewrite mode dialog: it is now shown after the command returns, like the palette and the image-question dialog, with each step logged and errors spoken instead of hanging NVDA. 1.0.9: style moved from dictation to rewrite: dictation cleanup only corrects now (off, punctuation only or full), with a strong Groq text model by default, weak models filtered out of the list, a saved weak model migrated, and chatty preambles or echoed context tags stripped from the answer. Rewrite now opens a mode dialog first: correct, formal, casual, summarised, detailed, technical, relaxed or a free instruction, rewriting in place as before, online through Groq or locally, falling back to the local model with a spoken warning. 1.0.8: dictation fix round: online cleanup through Groq now defaults to a model available on the free account (Llama 3.1 8B Instant), settings lists the cleanup models your key can reach, and an unavailable model is retried with the fallback model instead of silently falling back to local; dictated e-mails, websites and phone numbers are repaired more conservatively (no www glued onto e-mails or phone numbers, no www.https://, landlines and +55 formatted); the automatic local model picks the best installed model (Whisper Small over Base) and online dictation is never blocked by a missing local model; fallback and truncation warnings are spoken after the dictated text is inserted, so the paste keystroke no longer cuts them off; long dictations are transcribed in pieces under Whisper's 30-second window, cut at quiet moments, with segment timestamps checked so a truncated transcript is retried and reported instead of silently delivered. 1.0.7: dictation cleanup and style through Groq: with online models on and Online (Groq) chosen for dictation cleanup, dictated text is corrected by a Groq text model (Llama 3.3 70B by default), with the same key as dictation, fixing punctuation and clearly mis-transcribed words from context. A writing style can be chosen in the dictation settings: as spoken, casual, formal, technical or relaxed; choosing a style already turns online cleanup on. If Groq fails, cleanup returns to the local model, or to the minimally tidied transcript, with a spoken warning and without losing the dictation. 1.0.6: Dictated e-mails and websites now come out joined up and in lower case: say \"john dot smith at gmail dot com\" or dictate the address in one go, and AccessCription recognises the pattern, joins the pieces and puts the @ before a known provider. It also works for www sites and mobile numbers dictated in groups; ordinary sentences with the word dot do not change. 1.0.5: stronger dictation punctuation: the style example that guides Whisper is now longer and more varied (commas, full stops, a question and an exclamation, in the dictation language), so long dictations through Groq, and local dictation too, forget punctuation less often. If a long transcript still comes back with no punctuation at all, a minimal local safety net applies just the initial capital and the final full stop, without inventing commas in the middle, even with dictation cleanup off; the occurrence is logged in debug so its frequency can be measured. 1.0.4: dictation punctuation fix: Whisper now receives a short, correctly punctuated and capitalised example sentence in the dictation language as its initial prompt, together with your vocabulary, so online dictation through Groq (and local dictation too) comes back with punctuation and capital letters even with cleanup off. If the model echoes the example on silent or very short audio, the echo is stripped before the text is delivered. 1.0.3: online dictation through Groq: with online models on and Online (Groq) chosen for dictation in settings, recordings are transcribed by Groq's Whisper (Whisper Large v3 by default), honouring the dictation language and vocabulary; dictate-and-translate and dictating the image question use it too, while dictation cleanup stays local for now. If Groq fails (key refused, usage limit, no internet, recording too long), AccessCription says why and transcribes with the local model, without losing the recording. 1.0.2: applying settings can no longer freeze or take NVDA down: each save step is guarded and logged, the encrypted keys and the description prompt are written on a background thread, and a failure shows a clear warning instead of breaking the dialog. Stored keys from old versions that cannot be decrypted here are preserved verbatim instead of being silently erased when settings are saved, and an unreadable secrets file is kept aside instead of overwritten. 1.0.1: fixed the Gemini key test for the new Google AI Studio keys starting with AQ. (the old AIza format keeps working); both authenticate through the x-goog-api-key header. A quota or rate-limit answer (HTTP 429) now gets its own clear message instead of a generic network error. 1.0.0: first stable release, with optional online models, off by default: a master switch and a local-or-online choice per function (dictation through Groq, translation through Microsoft Translator with no key, description, questions, rewrite and dictation cleanup through Gemini). Online translation already works end to end in translate selection, clipboard, last spoken text and dictate-and-translate, falling back to the local model automatically with a spoken warning when offline or on error. Settings already bring the Gemini and Groq models, DPAPI-encrypted key fields and a test-key button; Gemini and Groq execution arrives in the next stages. With online models off, everything stays on this computer. 0.4.21: what's-new window: on each update AccessCription shows what changed, with the friendly history of recent versions (0.4.3 to 0.4.21), newest first. Re-read it any time from the palette, the Tools menu, Input Gestures or the \"Read the what's new\" button in settings, and turn it off in settings (System group, \"Show what's new on update\") or in the window itself. It opens modeless, a couple of seconds after NVDA starts, once per version. 0.4.20: one task at a time: while a description, translation, rewrite, question or dictation is working, other task commands are refused at once with a spoken message naming the task already in progress, instead of queueing a second request on the same local server or cancelling the running one, which could feel like a freeze. Stopping the models still cancels the active task; help, settings, palette and history stay available. 0.4.19: fixed the freeze when stopping the models: the \"Models stopped and memory freed\" announcement never arrived (a shadowed variable handed a string to the UI queue instead of the speech function), so the command seemed hung and was pressed again, and each press could hang NVDA behind the runtime lock held while the servers terminated. Stopping now announces immediately, terminates off the NVDA thread without holding the lock, repeated presses just say it is already stopping, the models dialog stop button and applying settings no longer wait on the NVDA thread either, and a task started during the stop waits for it and restarts the runtime. 0.4.18: new \"Ask about the last image\" command in the palette, the Tools menu and as an assignable NVDA input gesture (20 commands): after describing an image, ask follow-up questions about it (for example, the colour of a piece of clothing) without describing everything again. The question can be typed or dictated in the dialog, which also shows the previous description; earlier questions about the same image keep their context. The image and its description stay only in memory, never on disk; a new description replaces them, stopping the models does not erase them, and closing NVDA does. 0.4.17: fixed completion announcements being cut off: after dictating (and rewriting, or inserting from history/results) the \"inserted\" message and the spoken text now wait until the synthetic paste keystroke has landed, because that keystroke interrupted NVDA speech mid-announcement; cancelling streamed speech no longer silences all NVDA speech when nothing was streamed, duplicate cancel/error announcements that cut each other were removed, and the description result is spoken after the result window takes focus. 0.4.16: new \"Translate the last spoken text\" command in the palette, the Tools menu and as an assignable NVDA input gesture (19 commands): it translates the last thing NVDA said, between the translation source and target languages from settings. Only the last useful text is kept, in memory only and never on disk, captured through NVDA's own pre_speech extension point; AccessCription's own speech (results and announcements) and palette navigation never enter the capture, so it never translates itself. 0.4.15: languages, closing the set: interface, help, settings and model prompts now in Portuguese (one \"pt\" locale covering Brazil and Portugal, instead of pt_BR only), English, Spanish, French, German and Italian, following the NVDA language with sensible fallback; spoken punctuation commands, rewrite presets and context labels also localised; old saved settings (language pt_BR, prompt overrides under prompts/pt_BR) keep working. 0.4.14: removed the separate \"Cancel the current task\" command (added in 0.4.12): in practice it did the same thing as \"Stop the models and free memory\", so only the latter remains, in the palette and Input Gestures (18 commands again). Stopping the models cancels any running task or recording and really interrupts the inference, freeing the CPU in seconds; the next use restarts the models on its own. 0.4.13: cancelling really cancels now: it stops the local llama/whisper server that is mid-inference, freeing the CPU in seconds instead of leaving it at 90%+ until the answer finished; the next task restarts the server on demand, an idle warm server is never stopped by cancelling, and the spoken message says the model is being stopped to free the processor. 0.4.12: progress beep while a task works (short discreet tone every 2 seconds, first beep after 2 seconds so quick tasks never beep, never while recording dictation; \"Beep while working\" setting in the Results group, on by default) and a new \"Cancel the current task\" command in the palette and as an assignable NVDA input gesture, cancelling the running task or dictation recording with a spoken confirmation. 0.4.11: new \"Stop the models and free memory\" command in the palette and as an assignable NVDA input gesture: it cancels any running task, stops the local llama/whisper servers, announces the result, and the next use restarts the runtime on its own. 0.4.10: fixed \"translate selection\" claiming no text was selected: selection is now looked up on the focus, browse-mode tree interceptor (including ancestors), navigator object and review position, with the path logged in debug; rewrite and describe share the same lookup. Removed the redundant spoken \"Translation ready\" announcement after the spoken result. 0.4.9: fixed silent results when speaking is on but streaming speech is off in an old saved configuration: describe (and every other task) now speaks the complete result at the end, streaming still speaks sentence by sentence without repeating, and each delivery is logged (speak/stream/show/copy and characters spoken). 0.4.8: describing the clipboard now also recognises an image file copied in Explorer (Ctrl+C on the photo file), not only a copied bitmap; a copied non-image file and copied text are announced clearly; the result window now respects the \"Show result window\" setting in describe, translate and errors (it no longer pops up when unchecked). 0.4.7: stronger translation target-language rule so the small model stops answering in the source/instruction language; describe logs requested/resolved scope and warns clearly when the clipboard has no image; new Results settings group (speak, show result window, copy result to clipboard; a result is copied if speak and show are both off); rewrite now replaces the selection directly, falling back to the clipboard. 0.4.6: fixed dictate-and-translate (the translation step now always uses the text model, even with the automatic model); every palette command is now an assignable NVDA input gesture, including smart describe, describe navigator object, manage models and help. 0.4.5: processing choice (Automatic = CPU, CPU only, or GPU with automatic CPU fallback; Vulkan runtime is now an optional download for dedicated graphics cards); model comboboxes list only installed models plus Automatic; the runtime test button is now called Test models now; local translation with the existing model: dictate and translate (target language in settings, source automatic) and translate selection or clipboard (source with Automatic, and target, in settings). 0.4.4: one single settings category (advanced controls moved into groups); clipboard/photo images are reduced to 1024px for faster description while screen/window captures keep 1568px; shorter default description prompt (detail level is controlled through the editable prompt); optional Vulkan llama.cpp runtime with automatic CPU fallback when no usable GPU is found. 0.4.3: drastically simpler settings: main category has only dictation/description models, editable description prompt, dictation language/mode, model management and speaking results; technical tuning (CPU threads automatic, context, idle shutdown 10 minutes, timeouts) is embedded in code; slim advanced category keeps dictation cleanup, vocabulary and log level. 0.4.2: the dictation model is chosen in the basic settings (with installed state), and with log level debug the raw and cleaned transcripts are logged. 0.4.1: dictation audio is described to Windows as complete PCM, always cleaned to 16 kHz mono, quiet recordings are amplified, and the recording level is logged. 0.4.0: offline-only first release: removed cloud providers, API keys, privacy mode and fallback; simpler settings split into basic and advanced categories; labelled settings controls; dictation tries other microphone formats; warnings no longer freeze NVDA. 0.3.0: managed local runtime with llama.cpp and whisper.cpp; verified, resumable model downloads; local-first dictation; local text/vision models and runtime settings. 0.2.0: dictate, rewrite and ask actions; encrypted local history; provider audio/transcription settings; palette, menu and settings updates. 0.1.0: first development release with the Describe action.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797492441000,
+	"translations": [
+		{
+			"language": "es",
+			"displayName": "AccessCription",
+			"description": "Describe pantallas e imágenes, dicta por voz, traduce, reescribe textos y haz preguntas sobre contenido, con IA local primero en tu ordenador y modelos en línea opcionales.",
+			"changelog": "1.6.3: en la ventana de historial, el campo de búsqueda ahora anuncia su etiqueta Buscar en el historial con Tab, como los demás campos. 1.6.2: la ayuda ahora es una lista, un tema por elemento con el texto completo, para leer con las flechas, desde el atajo, el menú, el botón Ayuda y el F1 de la paleta; la ventana de novedades, incluida la automática al actualizar, es una lista del mismo modo; en la ventana de historial, la búsqueda, la lista de elementos y la vista previa tienen etiquetas que NVDA anuncia. 1.6.1: corregidos los comandos de ayuda e historial: la ayuda ya no congela NVDA al abrirse y el historial vuelve a responder en vez de fallar en silencio cuando estaba desactivado en una configuración antigua; la casilla Guardar el historial en este ordenador volvió a los ajustes, grupo Sistema. 1.6.0: dictar en silencio ahora avisa \"No se detectó ningún audio.\", en lugar de no insertar nada en silencio o inventar una transcripción, en el dictado, en dictar y traducir y al dictar la pregunta sobre la imagen; la voz baja de verdad sigue transcribiéndose. Describir la pantalla, una ventana o el foco con la cortina de pantalla de NVDA activada ahora funciona: la cortina se desactiva solo para la captura y se reactiva inmediatamente después, en su estado exacto anterior (temporal o permanente), sin ningún ajuste que cambiar; la descripción del portapapeles y de archivos no cambia. Si la cortina no se puede desactivar con seguridad, AccessCription avisa claramente en lugar de describir una pantalla negra. 1.5.0: cuando el proveedor en línea está sobrecargado o se cae la conexión, la llamada en línea ahora se repite antes de volver al modelo local: en Configuración, grupo Modelos en línea, el campo Intentos en línea ante un error temporal elige cuántas veces repetir (de 0 a 5, predeterminado 2), esperando 5 segundos entre cada una. Vale para descripción y preguntas (Gemini), dictado, limpieza y reescritura (Groq) y traducción en línea. Una clave rechazada, el límite de uso y un modelo no disponible no se repiten, y detener los modelos también cancela durante la espera. 1.4.1: en la ventana de Preguntar sobre la última imagen, la descripción inicial ahora es el primer elemento de la lista del historial, con el texto completo para releerlo con las flechas antes de las preguntas y respuestas, y Copiar conversación copia también la descripción. 1.4.0: el historial de la ventana Preguntar sobre la última imagen ahora es una lista: cada pregunta y cada respuesta es un elemento con el texto completo, para leer con las flechas sin pulsar Intro, y el botón Copiar conversación lo copia todo. El vocabulario del dictado ya trae una lista inicial breve de nombres propios (ditado, AccessCription, NVDA, Laís, Freight Fate y otros); edítala en ajustes, grupo Dictado, separada por comas, y lo ya escrito se conserva. 1.3.1: al preguntar sobre la última imagen, ya no se abre ninguna ventana extra al pulsar Intro: NVDA solo dice «Preguntando…» y la respuesta entra en el historial de la propia ventana, sin ventana de resultado encima y sin que el foco salte. 1.3.0: la ventana de Preguntar sobre la última imagen ahora sigue abierta: Intro envía la pregunta y la respuesta entra en el historial temporal de preguntas y respuestas dentro de la propia ventana, con el campo limpio para la siguiente pregunta, para preguntar una tras otra y releer; solo Esc o el botón Cerrar la cierra. Los errores aparecen en el historial y se anuncian sin cerrar, conservando la pregunta para reintentar. Funciona en línea con Gemini y en local. 1.2.1: corregida la descripción en línea mediante Gemini: Google retiró el modelo fijo anterior (Gemini 2.5 Flash) para usuarios nuevos, así que AccessCription ahora usa el modelo actual que indica Google (Gemini 3.5 Flash Lite) y, si tampoco está disponible en la cuenta, prueba otro modelo de Gemini automáticamente y avisa, antes de volver al modelo local. 1.2.0: descripción y preguntas sobre la imagen mediante Gemini funcionando: con los modelos en línea activados y En línea (Gemini) elegido para descripción y preguntas, la descripción de pantalla/imagen y las preguntas sobre la última imagen funcionan mediante Gemini (modelo fijo Gemini 2.5 Flash, clave guardada, mismo prompt editable y mismo idioma), volviendo solo al modelo local de visión con aviso hablado ante un error, la cuota o sin conexión. El modelo de texto de Groq para limpieza y reescritura ahora es un predeterminado fijo que funciona (qwen/qwen3.8-27b), con reserva automática, y ni él ni el modelo de Gemini se eligen ya en la configuración, para que nadie elija un modelo que su cuenta no alcanza. 1.1.0: corregido el bloqueo al abrir la ventana de modos de reescritura: ahora se abre después de que el comando termina, como la paleta y la pregunta sobre la imagen, con cada paso en el registro y errores hablados en vez de colgar NVDA. 1.0.9: el estilo salió del dictado y pasó a la reescritura: la limpieza del dictado ahora solo corrige (sin limpieza, solo puntuación o completa), con un modelo de texto fuerte de Groq por defecto, modelos débiles fuera de la lista, modelo débil guardado migrado y preámbulos o marcas de contexto eliminados de la respuesta. Reescribir ahora abre antes una ventana de modos: corregir, formal, casual, resumida, detallada, técnica, desenfadada o instrucción libre, reescribiendo en el lugar como antes, en línea mediante Groq o local, con vuelta al modelo local y aviso hablado. 1.0.8: ronda de correcciones del dictado: la limpieza en línea con Groq usa ahora por defecto un modelo disponible en la cuenta gratuita (Llama 3.1 8B Instant), los ajustes listan los modelos de limpieza que tu clave alcanza y un modelo no disponible se reintenta con el modelo alternativo en vez de volver en silencio al local; correos, sitios y teléfonos dictados se reparan con más cuidado (sin www pegado a correos o teléfonos, sin www.https://, fijos y +55 formateados); el modelo local automático elige el mejor modelo instalado (Whisper Small antes que Base) y el dictado en línea nunca se bloquea por un modelo local ausente; los avisos de vuelta al local y de corte se dicen después de insertar el texto dictado, sin que la tecla de pegar los corte; los dictados largos se transcriben en partes por debajo de la ventana de 30 segundos de Whisper, cortadas en los silencios, comprobando los tiempos de los segmentos para reintentar y avisar una transcripción truncada en vez de entregarla en silencio. 1.0.7: limpieza y estilo del dictado por Groq: con los modelos en línea activados y En línea (Groq) elegido para la limpieza del dictado, el texto dictado lo corrige un modelo de texto de Groq (Llama 3.3 70B por defecto), con la misma clave del dictado, arreglando la puntuación y las palabras claramente mal transcritas por el contexto. En la configuración del dictado se puede elegir el estilo de escritura: como se habló, casual, formal, técnico o desenfadado; elegir un estilo ya activa la limpieza en línea. Si Groq falla, la limpieza vuelve al modelo local, o a la transcripción con arreglo mínimo, con aviso hablado y sin perder el dictado. 1.0.6: Los correos y sitios dictados ahora salen unidos y en minúsculas: di \"juan punto pérez arroba gmail punto com\" o dicta la dirección de corrido, y AccessCription reconoce el patrón, une las partes y pone la arroba antes del proveedor conocido. También vale para sitios con www y móviles dictados en grupos; las frases normales con la palabra punto no cambian. 1.0.5: puntuación del dictado reforzada: el ejemplo de estilo que guía a Whisper ahora es más largo y variado (comas, puntos, una pregunta y una exclamación, en el idioma del dictado), para que los dictados largos por Groq, y también el local, olviden menos la puntuación. Si aun así una transcripción larga vuelve sin puntuación alguna, una red de seguridad local mínima aplica solo la mayúscula inicial y el punto final, sin inventar comas en el medio, incluso con la limpieza del dictado desactivada; la ocurrencia se registra en el registro en depuración para medir su frecuencia. 1.0.4: corrección de la puntuación del dictado: Whisper ahora recibe una frase de ejemplo corta, puntuada y con mayúsculas, en el idioma del dictado, como prompt inicial, junto con tu vocabulario, para que el dictado en línea mediante Groq (y también el local) vuelva con puntuación y mayúsculas incluso con la limpieza desactivada. Si el modelo repite el ejemplo con audio silencioso o muy corto, el eco se elimina antes de entregar el texto. 1.0.3: dictado en línea mediante Groq: con los modelos en línea activados y En línea (Groq) elegido para el dictado en la configuración, las grabaciones se transcriben con el Whisper de Groq (Whisper Large v3 por defecto), respetando el idioma del dictado y el vocabulario; dictar y traducir y dictar la pregunta sobre la imagen también lo usan, y la limpieza del dictado sigue siendo local por ahora. Si Groq falla (clave rechazada, límite de uso, sin internet, grabación demasiado larga), AccessCription dice el motivo y transcribe con el modelo local, sin perder la grabación. 1.0.2: aplicar la configuración ya no puede colgar ni tumbar NVDA: cada paso del guardado está protegido y registrado, las claves cifradas y el prompt de descripción se escriben en segundo plano, y un fallo muestra un aviso claro en lugar de romper el diálogo. Las claves guardadas de versiones antiguas que no se pueden descifrar aquí se conservan tal cual en lugar de borrarse en silencio al guardar, y un archivo de claves ilegible se guarda aparte en lugar de sobrescribirse. 1.0.1: corrección de la prueba de clave de Gemini para las claves nuevas de Google AI Studio, que empiezan por AQ. (el formato antiguo AIza sigue funcionando); ambas se autentican con la cabecera x-goog-api-key. La respuesta de cuota o límite de uso (HTTP 429) ahora tiene su propio mensaje claro, en lugar de un error genérico de red. 1.0.0: primera versión estable, con modelos en línea opcionales, desactivados por defecto: un interruptor general y la elección local o en línea por función (dictado por Groq, traducción por Microsoft Translator sin clave, descripción, preguntas, reescritura y limpieza del dictado por Gemini). La traducción en línea ya funciona de principio a fin en traducir selección, portapapeles, último texto hablado y dictar y traducir, volviendo sola al modelo local con aviso hablado sin internet o con error. La configuración ya trae los modelos de Gemini y Groq, campos de clave cifrados con DPAPI y botón para probar la clave; la ejecución de Gemini y Groq llega en las próximas etapas. Con los modelos en línea desactivados, todo sigue en este ordenador. 0.4.21: ventana de novedades: en cada actualización, AccessCription muestra lo que cambió, con el historial amigable de las versiones recientes (0.4.3 a 0.4.21), de la más reciente a la más antigua. Se puede releer cuando se quiera desde la paleta, el menú Herramientas, Gestos de entrada o el botón «Leer las novedades» en los ajustes, y desactivar en los ajustes (grupo Sistema, «Mostrar novedades al actualizar») o en la propia ventana. Se abre sin bloquear, unos segundos después de que NVDA arranca, una vez por versión. 0.4.20: una tarea cada vez: mientras una descripción, traducción, reescritura, pregunta o dictado trabaja, otros comandos de tarea se rechazan al instante con un aviso hablado que nombra la tarea ya en curso, en lugar de poner en cola una segunda petición en el mismo servidor local o cancelar la que está en marcha, lo que podía parecer un bloqueo. Detener los modelos sigue cancelando la tarea activa; la ayuda, la configuración, la paleta y el historial siguen disponibles. 0.4.19: corregida la congelación al detener los modelos: el anuncio de modelos detenidos y memoria liberada nunca llegaba (una variable sombreada entregaba un texto a la cola de la interfaz en lugar de la función de voz), así que el comando parecía colgado y se pulsaba otra vez, y cada pulsación podía colgar NVDA tras el bloqueo del runtime mantenido mientras los servidores terminaban. Detener ahora avisa al instante, termina fuera del hilo de NVDA sin mantener el bloqueo, las pulsaciones repetidas solo avisan de que ya se está deteniendo, el botón de detener en la ventana de modelos y aplicar la configuración tampoco esperan ya en el hilo de NVDA, y una tarea iniciada durante la detención espera a que termine y reinicia el runtime. 0.4.18: nuevo comando \"Preguntar sobre la última imagen\" en la paleta, en el menú Herramientas y como comando asignable en Gestos de entrada de NVDA (20 comandos): después de describir una imagen, haz preguntas de seguimiento sobre ella (por ejemplo, el color de una prenda) sin describirlo todo de nuevo. La pregunta se puede escribir o dictar en el diálogo, que también muestra la descripción anterior; las preguntas anteriores sobre la misma imagen mantienen el contexto. La imagen y su descripción quedan solo en la memoria, nunca en disco; una nueva descripción las sustituye, detener los modelos no las borra y cerrar NVDA sí. 0.4.17: corregidos los anuncios de finalización que se cortaban: después de dictar (y de reescribir, o insertar desde el historial/resultados) el mensaje de insertado y el texto hablado ahora esperan a que aterrice la tecla sintética de pegar, porque interrumpía la voz de NVDA en mitad del anuncio; cancelar la voz en flujo ya no silencia toda la voz de NVDA cuando no se habló nada en flujo, se eliminaron anuncios duplicados de cancelación/error que se cortaban entre sí, y el resultado de la descripción se habla después de que la ventana de resultado recibe el foco. 0.4.16: nuevo comando \"Traducir el último texto hablado\" en la paleta, en el menú Herramientas y como comando asignable en Gestos de entrada de NVDA (19 comandos): traduce lo último que dijo NVDA, entre los idiomas de origen y destino de la traducción en la configuración. Solo se guarda el último texto útil, solo en memoria y nunca en disco, capturado mediante el punto de extensión pre_speech del propio NVDA; la voz del propio AccessCription (resultados y anuncios) y la navegación por la paleta nunca entran en la captura, así que nunca se traduce a sí mismo. 0.4.15: idiomas, cerrando el conjunto: interfaz, ayuda, configuración y prompts del modelo ahora en portugués (un único locale \"pt\" que cubre Brasil y Portugal, en lugar de solo pt_BR), inglés, español, francés, alemán e italiano, siguiendo el idioma de NVDA con vuelta sensata al inglés; comandos de puntuación hablados, ajustes de reescritura y etiquetas de contexto también localizados; la configuración antigua guardada (idioma pt_BR, prompts personalizados en prompts/pt_BR) sigue funcionando."
+		},
+		{
+			"language": "it",
+			"displayName": "AccessCription",
+			"description": "Descrivi schermi e immagini, detta a voce, traduci, riscrivi testi e fai domande sui contenuti, con IA locale prima sul tuo computer e modelli online facoltativi.",
+			"changelog": "1.6.3: nella finestra della cronologia, il campo di ricerca ora annuncia la sua etichetta Cerca nella cronologia con Tab, come gli altri campi. 1.6.2: la guida è diventata un elenco, un argomento per elemento con il testo completo, da leggere con le frecce, dalla scorciatoia, dal menu, dal pulsante Guida e da F1 nella tavolozza; la finestra delle novità, compresa quella automatica dopo un aggiornamento, è un elenco allo stesso modo; nella finestra della cronologia, ricerca, elenco degli elementi e anteprima hanno etichette annunciate da NVDA. 1.6.1: corretti i comandi di guida e cronologia: la guida non blocca più NVDA all'apertura e la cronologia risponde di nuovo invece di fallire in silenzio quando era disattivata in una vecchia configurazione; la casella Salva la cronologia su questo computer è tornata nelle impostazioni, gruppo Sistema. 1.6.0: dettare in silenzio ora annuncia \"Nessun audio rilevato.\", invece di non inserire nulla in silenzio o inventare una trascrizione, nella dettatura, in detta e traduci e dettando la domanda sull'immagine; la voce bassa vera continua a essere trascritta. Descrivere lo schermo, una finestra o il focus con la tenda dello schermo di NVDA attiva ora funziona: la tenda viene sollevata solo per la cattura e ripristinata subito dopo, nello stato esatto precedente (temporanea o permanente), senza impostazioni da cambiare; la descrizione degli appunti e dei file non cambia. Se la tenda non può essere sollevata in sicurezza, AccessCription avvisa chiaramente invece di descrivere uno schermo nero. 1.5.0: quando il fornitore online è sovraccarico o la connessione cade, la chiamata online ora viene ripetuta prima di tornare al modello locale: in Impostazioni, gruppo Modelli online, il campo Tentativi online in caso di errore temporaneo sceglie quante volte ripetere (da 0 a 5, predefinito 2), aspettando 5 secondi tra un tentativo e l'altro. Vale per descrizione e domande (Gemini), dettatura, pulizia e riscrittura (Groq) e traduzione online. Una chiave rifiutata, il limite di utilizzo e un modello non disponibile non vengono mai ripetuti, e fermare i modelli annulla anche durante l'attesa. 1.4.1: nella finestra Chiedi sull'ultima immagine, la descrizione iniziale ora è la prima voce dell'elenco della cronologia, con il testo completo da rileggere con le frecce prima delle domande e delle risposte, e Copia conversazione copia anche la descrizione. 1.4.0: la cronologia della finestra Chiedi sull'ultima immagine è ora un elenco: ogni domanda e ogni risposta è una voce con il testo completo, da leggere con le frecce senza premere Invio, e il pulsante Copia conversazione copia tutto. Il vocabolario della dettatura contiene già un breve elenco iniziale di nomi propri (ditado, AccessCription, NVDA, Laís, Freight Fate e altri); modificalo nelle impostazioni, gruppo Dettatura, separato da virgole, e quanto già scritto viene conservato. 1.3.1: chiedendo sull'ultima immagine, con Invio non si apre più nessuna finestra extra: NVDA dice solo «Domanda in corso…» e la risposta entra nella cronologia della stessa finestra, senza finestra dei risultati sopra e senza salti di focus. 1.3.0: la finestra Chiedi sull'ultima immagine ora resta aperta: Invio invia la domanda e la risposta entra nella cronologia temporanea di domande e risposte dentro la finestra stessa, con il campo pulito per la domanda successiva, per fare domande una dopo l'altra e rileggerle; solo Esc o il pulsante Chiudi la chiude. Gli errori compaiono nella cronologia e vengono annunciati senza chiudere, mantenendo la domanda per riprovare. Funziona online tramite Gemini e in locale. 1.2.1: corretta la descrizione online tramite Gemini: Google ha ritirato il modello fisso precedente (Gemini 2.5 Flash) per i nuovi utenti, quindi AccessCription ora usa il modello attuale indicato da Google (Gemini 3.5 Flash Lite) e, se anche questo non è disponibile sull'account, prova automaticamente un altro modello Gemini e lo segnala, prima di tornare al modello locale. 1.2.0: descrizione e domande sull'immagine tramite Gemini funzionanti: con i modelli online attivi e Online (Gemini) scelto per descrizione e domande, la descrizione di schermo/immagine e le domande sull'ultima immagine passano tramite Gemini (modello fisso Gemini 2.5 Flash, chiave salvata, stesso prompt modificabile e stessa lingua), tornando da solo al modello locale di visione con avviso parlato in caso di errore, quota o senza connessione. Il modello di testo Groq per pulizia e riscrittura ora è un modello fisso che funziona (qwen/qwen3.8-27b), con riserva automatica, e né lui né il modello Gemini si scelgono più nelle impostazioni, così nessuno sceglie un modello che il suo account non raggiunge. 1.1.0: corretto il blocco all'apertura della finestra dei modi di riscrittura: ora si apre dopo che il comando termina, come la palette e la domanda sull'immagine, con ogni passo nel registro ed errori annunciati invece di bloccare NVDA. 1.0.9: lo stile è uscito dalla dettatura ed è passato alla riscrittura: la pulizia della dettatura ora corregge soltanto (nessuna, solo punteggiatura o completa), con un modello di testo Groq forte come predefinito, modelli deboli fuori dalla lista, modello debole salvato migrato e preamboli o marcature di contesto rimossi dalla risposta. Riscrivere ora apre prima una finestra di modi: correggi, formale, casual, riassunta, dettagliata, tecnica, rilassata o istruzione libera, riscrivendo sul posto come prima, online tramite Groq o in locale, con ritorno al modello locale e avviso parlato. 1.0.8: serie di correzioni della dettatura: la pulizia online tramite Groq usa ora per impostazione predefinita un modello disponibile nell'account gratuito (Llama 3.1 8B Instant), le impostazioni elencano i modelli di pulizia raggiungibili dalla tua chiave e un modello non disponibile viene riprovato con il modello alternativo invece di tornare in silenzio al locale; e-mail, siti e telefoni dettati vengono riparati con più cautela (niente www incollato a e-mail o telefoni, niente www.https://, fissi e +55 formattati); il modello locale automatico sceglie il miglior modello installato (Whisper Small prima di Base) e la dettatura online non viene mai bloccata da un modello locale assente; gli avvisi di ritorno al locale e di taglio vengono detti dopo l'inserimento del testo dettato, senza essere tagliati dal tasto incolla; le dettature lunghe vengono trascritte a pezzi sotto la finestra di 30 secondi di Whisper, tagliati nei silenzi, controllando i tempi dei segmenti per riprovare e segnalare una trascrizione troncata invece di consegnarla in silenzio. 1.0.7: pulizia e stile della dettatura tramite Groq: con i modelli online attivati e Online (Groq) scelto per la pulizia della dettatura, il testo dettato viene corretto da un modello di testo Groq (Llama 3.3 70B per impostazione predefinita), con la stessa chiave della dettatura, sistemando punteggiatura e parole chiaramente trascritte male dal contesto. Nelle impostazioni della dettatura si può scegliere lo stile di scrittura: come parlato, casual, formale, tecnico o rilassato; scegliere uno stile attiva già la pulizia online. Se Groq fallisce, la pulizia torna al modello locale, o alla trascrizione con sistemazione minima, con avviso parlato e senza perdere la dettatura. 1.0.6: E-mail e siti dettati ora escono uniti e in minuscolo: di' \"mario punto rossi chiocciola gmail punto com\" oppure detta l'indirizzo tutto d'un fiato, e AccessCription riconosce il modello, unisce i pezzi e mette la chiocciola prima del provider conosciuto. Vale anche per i siti con www e i cellulari dettati a gruppi; le frasi normali con la parola punto non cambiano. 1.0.5: punteggiatura della dettatura rafforzata: l'esempio di stile che guida Whisper ora è più lungo e vario (virgole, punti, una domanda e un'esclamazione, nella lingua della dettatura), così le dettature lunghe tramite Groq, e anche quella locale, dimenticano meno spesso la punteggiatura. Se una lunga trascrizione torna comunque senza alcuna punteggiatura, una rete di sicurezza locale minima applica solo la maiuscola iniziale e il punto finale, senza inventare virgole nel mezzo, anche con la pulizia della dettatura disattivata; l'occorrenza viene registrata nel registro in debug per misurarne la frequenza. 1.0.4: correzione della punteggiatura della dettatura: Whisper ora riceve una breve frase di esempio, punteggiata e con le maiuscole, nella lingua della dettatura, come prompt iniziale, insieme al tuo vocabolario, così la dettatura online tramite Groq (e anche quella locale) torna con punteggiatura e maiuscole anche con la pulizia disattivata. Se il modello ripete l'esempio con audio silenzioso o molto breve, l'eco viene rimosso prima della consegna del testo. 1.0.3: dettatura online tramite Groq: con i modelli online attivi e Online (Groq) scelto per la dettatura nelle impostazioni, le registrazioni vengono trascritte dal Whisper di Groq (Whisper Large v3 per impostazione predefinita), rispettando la lingua di dettatura e il vocabolario; detta e traduci e dettare la domanda sull'immagine lo usano anch'essi, mentre la pulizia della dettatura resta locale per ora. Se Groq fallisce (chiave rifiutata, limite di utilizzo, niente internet, registrazione troppo lunga), AccessCription dice il motivo e trascrive con il modello locale, senza perdere la registrazione. 1.0.2: applicare le impostazioni non può più bloccare né far cadere NVDA: ogni passaggio del salvataggio è protetto e registrato, le chiavi cifrate e il prompt di descrizione vengono scritti in background, e un errore mostra un avviso chiaro invece di rompere la finestra di dialogo. Le chiavi salvate da versioni vecchie che qui non si decifrano vengono conservate come sono invece di essere cancellate in silenzio al salvataggio, e un file di chiavi illeggibile viene messo da parte invece di essere sovrascritto. 1.0.1: corretta la verifica della chiave Gemini per le nuove chiavi di Google AI Studio che iniziano con AQ. (il vecchio formato AIza continua a funzionare); entrambe si autenticano con l’intestazione x-goog-api-key. La risposta di quota o limite di utilizzo (HTTP 429) ora ha un messaggio proprio e chiaro, invece di un generico errore di rete. 1.0.0: prima versione stabile, con modelli online facoltativi, disattivati per impostazione predefinita: un interruttore generale e la scelta locale o online per funzione (dettatura tramite Groq, traduzione tramite Microsoft Translator senza chiave, descrizione, domande, riscrittura e pulizia della dettatura tramite Gemini). La traduzione online funziona già dall'inizio alla fine in traduci selezione, appunti, ultimo testo parlato e detta e traduci, tornando da sola al modello locale con avviso parlato senza internet o in caso di errore. Le impostazioni portano già i modelli Gemini e Groq, i campi chiave cifrati con DPAPI e un pulsante per provare la chiave; l'esecuzione di Gemini e Groq arriva nelle prossime fasi. Con i modelli online disattivati, tutto resta su questo computer. 0.4.21: finestra delle novità: a ogni aggiornamento, AccessCription mostra cosa è cambiato, con la storia amichevole delle versioni recenti (da 0.4.3 a 0.4.21), dalla più recente alla più vecchia. Si può rileggere quando si vuole dalla palette, dal menu Strumenti, dai Gesti di immissione o dal pulsante «Leggi le novità» nelle impostazioni, e disattivare nelle impostazioni (gruppo Sistema, «Mostra le novità all'aggiornamento») o nella finestra stessa. Si apre senza bloccare, pochi secondi dopo l'avvio di NVDA, una volta per versione. 0.4.20: un'attività alla volta: mentre una descrizione, traduzione, riscrittura, domanda o dettatura lavora, gli altri comandi di attività vengono rifiutati subito con un messaggio parlato che nomina l'attività già in corso, invece di mettere in coda una seconda richiesta sullo stesso server locale o annullare quella in esecuzione, il che poteva sembrare un blocco. Fermare i modelli annulla ancora l'attività attiva; aiuto, impostazioni, palette e cronologia restano disponibili. 0.4.19: corretto il blocco durante l'arresto dei modelli: l'annuncio di modelli fermati e memoria liberata non arrivava mai (una variabile oscurata consegnava un testo alla coda dell'interfaccia invece della funzione vocale), così il comando sembrava bloccato e veniva premuto di nuovo, e ogni pressione poteva bloccare NVDA dietro il blocco del runtime tenuto mentre i server terminavano. L'arresto ora avvisa subito, termina fuori dal thread di NVDA senza tenere il blocco, le pressioni ripetute dicono solo che è già in corso, il pulsante di arresto nella finestra dei modelli e l'applicazione delle impostazioni non aspettano più nel thread di NVDA, e un'attività avviata durante l'arresto ne aspetta la fine e riavvia il runtime. 0.4.18: nuovo comando «Chiedi sull'ultima immagine» nella palette, nel menu Strumenti e come comando assegnabile in Gesti e tasti di immissione di NVDA (20 comandi): dopo aver descritto un'immagine, fai domande di approfondimento su di essa (per esempio, il colore di un capo di abbigliamento) senza descrivere tutto di nuovo. La domanda si può scrivere o dettare nella finestra di dialogo, che mostra anche la descrizione precedente; le domande precedenti sulla stessa immagine mantengono il contesto. L'immagine e la sua descrizione restano solo in memoria, mai su disco; una nuova descrizione le sostituisce, fermare i modelli non le cancella e chiudere NVDA sì. 0.4.17: corretti gli annunci di completamento tagliati: dopo la dettatura (e la riscrittura, o l'inserimento da cronologia/risultati) il messaggio di inserimento e il testo pronunciato ora aspettano che il tasto sintetico di incolla sia arrivato, perché interrompeva la voce di NVDA a metà annuncio; annullare la voce in flusso non silenzia più tutta la voce di NVDA quando nulla è stato pronunciato in flusso, rimossi gli annunci duplicati di annullamento/errore che si tagliavano a vicenda, e il risultato della descrizione viene pronunciato dopo che la finestra dei risultati ha ricevuto il focus. 0.4.16: nuovo comando «Traduci l'ultimo testo pronunciato» nella palette, nel menu Strumenti e come comando assegnabile in Gesti e tasti di immissione di NVDA (19 comandi): traduce l'ultima cosa detta da NVDA, tra le lingue di origine e destinazione della traduzione nelle impostazioni. Solo l'ultimo testo utile viene conservato, solo in memoria e mai su disco, catturato tramite il punto di estensione pre_speech di NVDA stesso; la voce di AccessCription (risultati e annunci) e la navigazione nella palette non entrano mai nella cattura, quindi non traduce mai se stesso. 0.4.15: lingue, il set è completo: interfaccia, guida, impostazioni e prompt del modello ora in portoghese (un unico locale \"pt\" che copre Brasile e Portogallo, invece del solo pt_BR), inglese, spagnolo, francese, tedesco e italiano, seguendo la lingua di NVDA con ritorno sensato all'inglese; comandi di punteggiatura dettati, preimpostazioni di riscrittura ed etichette di contesto anch'essi localizzati; le vecchie impostazioni salvate (lingua pt_BR, prompt personalizzati in prompts/pt_BR) continuano a funzionare."
+		},
+		{
+			"language": "fr",
+			"displayName": "AccessCription",
+			"description": "Décrivez des écrans et des images, dictez à la voix, traduisez, réécrivez des textes et posez des questions sur du contenu, avec une IA locale d'abord sur votre ordinateur et des modèles en ligne facultatifs.",
+			"changelog": "1.6.3 : dans la fenêtre d'historique, le champ de recherche annonce désormais son étiquette Rechercher dans l'historique avec Tab, comme les autres champs. 1.6.2 : l'aide est devenue une liste, un sujet par élément avec le texte complet, à lire avec les flèches, depuis le raccourci, le menu, le bouton Aide et le F1 de la palette ; la fenêtre des nouveautés, y compris celle automatique après une mise à jour, est une liste de la même façon ; dans la fenêtre d'historique, la recherche, la liste des éléments et l'aperçu ont des étiquettes annoncées par NVDA. 1.6.1 : commandes d'aide et d'historique corrigées : l'aide ne fige plus NVDA à l'ouverture et l'historique répond à nouveau au lieu d'échouer en silence quand il était désactivé dans une ancienne configuration ; la case Enregistrer l'historique sur cet ordinateur est de retour dans les paramètres, groupe Système. 1.6.0 : dicter en silence annonce désormais « Aucun audio détecté. », au lieu de ne rien insérer en silence ou d'inventer une transcription, dans la dictée, dicter et traduire et la dictée de la question sur l'image ; une voix douce réelle continue d'être transcrite. Décrire l'écran, une fenêtre ou le focus avec le rideau d'écran de NVDA activé fonctionne désormais : le rideau est levé uniquement pour la capture et rétabli immédiatement après, dans son état exact précédent (temporaire ou permanent), sans aucun réglage à changer ; la description du presse-papiers et des fichiers ne change pas. Si le rideau ne peut pas être levé en sécurité, AccessCription avertit clairement au lieu de décrire un écran noir. 1.5.0 : quand le fournisseur en ligne est surchargé ou que la connexion tombe, l'appel en ligne est désormais répété avant de revenir au modèle local : dans les Paramètres, groupe Modèles en ligne, le champ Tentatives en ligne en cas d'erreur temporaire choisit combien de fois répéter (de 0 à 5, 2 par défaut), avec 5 secondes d'attente entre chaque tentative. Cela vaut pour la description et les questions (Gemini), la dictée, le nettoyage et la réécriture (Groq) et la traduction en ligne. Une clé refusée, la limite d'utilisation et un modèle indisponible ne sont jamais répétés, et arrêter les modèles annule aussi pendant l'attente. 1.4.1 : dans la fenêtre Poser une question sur la dernière image, la description initiale est désormais le premier élément de la liste de l'historique, avec le texte complet à relire avec les flèches avant les questions et les réponses, et Copier la conversation copie aussi la description. 1.4.0 : l'historique de la fenêtre Poser une question sur la dernière image est maintenant une liste : chaque question et chaque réponse est un élément avec le texte complet, à lire avec les flèches sans appuyer sur Entrée, et le bouton Copier la conversation copie tout. Le vocabulaire de la dictée contient déjà une courte liste initiale de noms propres (ditado, AccessCription, NVDA, Laís, Freight Fate et d'autres) ; modifiez-la dans les paramètres, groupe Dictée, séparée par des virgules, et ce qui était déjà saisi est conservé. 1.3.1 : en posant une question sur la dernière image, plus aucune fenêtre supplémentaire ne s'ouvre avec Entrée : NVDA dit seulement « Question en cours… » et la réponse entre dans l'historique de la même fenêtre, sans fenêtre de résultat par-dessus et sans saut de focus. 1.3.0 : la fenêtre Poser une question sur la dernière image reste désormais ouverte : Entrée envoie la question et la réponse s'ajoute à l'historique temporaire de questions et réponses dans la fenêtre elle-même, avec le champ vidé pour la question suivante, pour enchaîner les questions et les relire ; seuls Échap ou le bouton Fermer la ferment. Les erreurs s'affichent dans l'historique et sont annoncées sans fermer, en conservant la question pour réessayer. Fonctionne en ligne via Gemini et en local. 1.2.1 : description en ligne par Gemini corrigée : Google a retiré l'ancien modèle fixe (Gemini 2.5 Flash) pour les nouveaux utilisateurs, AccessCription utilise donc le modèle actuel indiqué par Google (Gemini 3.5 Flash Lite) et, s'il n'est pas non plus disponible sur le compte, essaie automatiquement un autre modèle Gemini en le signalant, avant de revenir au modèle local. 1.2.0 : description et questions sur l'image par Gemini fonctionnelles : avec les modèles en ligne activés et En ligne (Gemini) choisi pour la description et les questions, la description d'écran/image et les questions sur la dernière image passent par Gemini (modèle fixe Gemini 2.5 Flash, clé enregistrée, même prompt modifiable et même langue), avec retour automatique au modèle local de vision et avertissement parlé en cas d'erreur, de quota ou sans connexion. Le modèle de texte Groq pour le nettoyage et la réécriture est maintenant un modèle fixe qui fonctionne (qwen/qwen3.8-27b), avec réserve automatique, et ni lui ni le modèle Gemini ne se choisissent plus dans les paramètres, pour que personne ne choisisse un modèle inaccessible à son compte. 1.1.0 : correction du gel à l'ouverture de la fenêtre des modes de réécriture : elle s'ouvre désormais après la fin de la commande, comme la palette et la question sur l'image, chaque étape étant journalisée et les erreurs annoncées au lieu de bloquer NVDA. 1.0.8 : série de corrections de la dictée : le nettoyage en ligne via Groq utilise désormais par défaut un modèle disponible sur le compte gratuit (Llama 3.1 8B Instant), les paramètres listent les modèles de nettoyage accessibles à votre clé et un modèle indisponible est réessayé avec le modèle de secours au lieu de revenir en silence au local ; les e-mails, sites et téléphones dictés sont réparés plus prudemment (pas de www collé aux e-mails ou téléphones, pas de www.https://, fixes et +55 formatés) ; le modèle local automatique choisit le meilleur modèle installé (Whisper Small avant Base) et la dictée en ligne n'est jamais bloquée par un modèle local absent ; les avertissements de retour au local et de coupure sont dits après l'insertion du texte dicté, sans être coupés par la touche de collage ; les longues dictées sont transcrites en morceaux sous la fenêtre de 30 secondes de Whisper, coupés dans les silences, avec vérification des temps des segments pour réessayer et signaler une transcription tronquée au lieu de la livrer en silence. 1.0.7 : nettoyage et style de la dictée par Groq : avec les modèles en ligne activés et En ligne (Groq) choisi pour le nettoyage de la dictée, le texte dicté est corrigé par un modèle de texte Groq (Llama 3.3 70B par défaut), avec la même clé que la dictée, en arrangeant la ponctuation et les mots clairement mal transcrits d'après le contexte. Dans les paramètres de la dictée, on peut choisir le style d'écriture : comme parlé, décontracté, formel, technique ou détendu ; choisir un style active déjà le nettoyage en ligne. Si Groq échoue, le nettoyage revient au modèle local, ou à la transcription minimalement arrangée, avec un avertissement parlé et sans perdre la dictée. 1.0.6: Les e-mails et sites dictés sortent maintenant collés et en minuscules : dites « jean point dupont arobase gmail point com » ou dictez l'adresse d'une traite, et AccessCription reconnaît le motif, joint les morceaux et met l'arobase avant le fournisseur connu. Cela vaut aussi pour les sites en www et les portables dictés par groupes ; les phrases ordinaires avec le mot point ne changent pas. 1.0.5 : ponctuation de la dictée renforcée : l'exemple de style qui guide Whisper est désormais plus long et plus varié (virgules, points, une question et une exclamation, dans la langue de la dictée), pour que les longues dictées via Groq, et la dictée locale aussi, oublient moins souvent la ponctuation. Si une longue transcription revient malgré tout sans aucune ponctuation, un filet de sécurité local minimal applique seulement la majuscule initiale et le point final, sans inventer de virgules au milieu, même avec le nettoyage de la dictée désactivé ; l'occurrence est consignée dans le journal en débogage pour en mesurer la fréquence. 1.0.4 : correction de la ponctuation de la dictée : Whisper reçoit désormais une courte phrase d'exemple, ponctuée et avec majuscules, dans la langue de la dictée, comme prompt initial, avec votre vocabulaire, afin que la dictée en ligne par Groq (et la dictée locale aussi) revienne avec ponctuation et majuscules même avec le nettoyage désactivé. Si le modèle répète l'exemple sur un audio silencieux ou très court, l'écho est retiré avant la livraison du texte. 1.0.3 : dictée en ligne par Groq : modèles en ligne activés et En ligne (Groq) choisi pour la dictée dans les paramètres, les enregistrements sont transcrits par le Whisper de Groq (Whisper Large v3 par défaut), en respectant la langue de dictée et le vocabulaire ; dicter et traduire et dicter la question sur l'image l'utilisent aussi, et le nettoyage de la dictée reste local pour le moment. Si Groq échoue (clé refusée, limite d'utilisation, pas d'internet, enregistrement trop long), AccessCription dit pourquoi et transcrit avec le modèle local, sans perdre l'enregistrement. 1.0.2 : appliquer les paramètres ne peut plus geler ni faire tomber NVDA : chaque étape de l'enregistrement est protégée et journalisée, les clés chiffrées et le prompt de description sont écrits en arrière-plan, et un échec affiche un avertissement clair au lieu de casser la boîte de dialogue. Les clés enregistrées par d'anciennes versions qui ne se déchiffrent pas ici sont conservées telles quelles au lieu d'être effacées en silence lors de l'enregistrement, et un fichier de clés illisible est mis de côté au lieu d'être écrasé. 1.0.1 : correction du test de clé Gemini pour les nouvelles clés Google AI Studio commençant par AQ. (l’ancien format AIza fonctionne toujours) ; les deux s’authentifient via l’en-tête x-goog-api-key. Une réponse de quota ou de limite d’utilisation (HTTP 429) a désormais son propre message clair au lieu d’une erreur réseau générique. 1.0.0 : première version stable, avec des modèles en ligne facultatifs, désactivés par défaut : un interrupteur général et le choix local ou en ligne par fonction (dictée par Groq, traduction par Microsoft Translator sans clé, description, questions, réécriture et nettoyage de la dictée par Gemini). La traduction en ligne fonctionne déjà de bout en bout pour traduire la sélection, le presse-papiers, le dernier texte parlé et dicter et traduire, avec retour automatique au modèle local et avertissement parlé sans internet ou en cas d'erreur. Les paramètres apportent déjà les modèles Gemini et Groq, les champs de clé chiffrés avec DPAPI et un bouton pour tester la clé ; l'exécution Gemini et Groq arrive aux prochaines étapes. Modèles en ligne désactivés, tout reste sur cet ordinateur. 0.4.21 : fenêtre des nouveautés : à chaque mise à jour, AccessCription montre ce qui a changé, avec l'historique convivial des versions récentes (0.4.3 à 0.4.21), de la plus récente à la plus ancienne. On peut la relire à tout moment depuis la palette, le menu Outils, les Gestes de commande ou le bouton « Lire les nouveautés » dans les paramètres, et la désactiver dans les paramètres (groupe Système, « Afficher les nouveautés lors des mises à jour ») ou dans la fenêtre elle-même. Elle s'ouvre sans bloquer, quelques secondes après le démarrage de NVDA, une fois par version. 0.4.20 : une tâche à la fois : pendant qu'une description, une traduction, une réécriture, une question ou une dictée travaille, les autres commandes de tâche sont refusées aussitôt avec un message parlé nommant la tâche déjà en cours, au lieu de mettre une deuxième requête en file sur le même serveur local ou d'annuler celle qui tourne, ce qui pouvait ressembler à un gel. Arrêter les modèles annule toujours la tâche active ; l'aide, les paramètres, la palette et l'historique restent disponibles. 0.4.19 : correction du gel lors de l'arrêt des modèles : l'annonce d'arrêt et de mémoire libérée n'arrivait jamais (une variable masquée remettait un texte à la file de l'interface au lieu de la fonction de parole), la commande semblait donc bloquée et était relancée, et chaque lancement pouvait geler NVDA derrière le verrou du runtime gardé pendant la terminaison des serveurs. L'arrêt annonce désormais immédiatement, termine hors du fil de NVDA sans garder le verrou, les lancements répétés disent simplement que c'est déjà en cours, le bouton d'arrêt de la fenêtre des modèles et l'application des paramètres n'attendent plus non plus sur le fil de NVDA, et une tâche lancée pendant l'arrêt attend sa fin et redémarre le runtime. 0.4.18 : nouvelle commande « Poser une question sur la dernière image » dans la palette, le menu Outils et comme commande assignable dans les Gestes de commandes de NVDA (20 commandes) : après avoir décrit une image, posez des questions de suivi à son sujet (par exemple, la couleur d'un vêtement) sans tout décrire à nouveau. La question peut être tapée ou dictée dans la boîte de dialogue, qui montre aussi la description précédente ; les questions précédentes sur la même image gardent leur contexte. L'image et sa description restent uniquement en mémoire, jamais sur le disque ; une nouvelle description les remplace, arrêter les modèles ne les efface pas, fermer NVDA oui. 0.4.17 : correction des annonces de fin coupées : après une dictée (et une réécriture, ou une insertion depuis l'historique/les résultats) le message d'insertion et le texte prononcé attendent désormais que la touche synthétique de collage soit passée, car elle interrompait la voix de NVDA au milieu de l'annonce ; annuler la voix en flux ne fait plus taire toute la voix de NVDA quand rien n'a été prononcé en flux, les annonces dupliquées d'annulation/d'erreur qui se coupaient ont été supprimées, et le résultat de la description est prononcé après que la fenêtre de résultat a reçu le focus. 0.4.16 : nouvelle commande « Traduire le dernier texte prononcé » dans la palette, le menu Outils et comme commande assignable dans les Gestes de commandes de NVDA (19 commandes) : elle traduit la dernière chose dite par NVDA, entre les langues source et cible de traduction des paramètres. Seul le dernier texte utile est conservé, uniquement en mémoire et jamais sur le disque, capturé via le point d'extension pre_speech de NVDA lui-même ; la voix d'AccessCription (résultats et annonces) et la navigation dans la palette n'entrent jamais dans la capture, il ne se traduit donc jamais lui-même. 0.4.15 : langues, pour clore l'ensemble : interface, aide, paramètres et prompts du modèle désormais en portugais (un seul locale « pt » couvrant le Brésil et le Portugal, au lieu de pt_BR seulement), anglais, espagnol, français, allemand et italien, suivant la langue de NVDA avec repli sensé vers l'anglais ; commandes de ponctuation dictées, préréglages de réécriture et étiquettes de contexte aussi localisés ; les anciens réglages enregistrés (langue pt_BR, prompts personnalisés dans prompts/pt_BR) continuent de fonctionner."
+		},
+		{
+			"language": "de",
+			"displayName": "AccessCription",
+			"description": "Beschreibe Bildschirme und Bilder, diktiere per Sprache, übersetze, schreibe Texte um und stelle Fragen zu Inhalten, mit lokaler KI zuerst auf deinem Computer und optionalen Online-Modellen.",
+			"changelog": "1.6.3: Im Verlaufsfenster sagt das Suchfeld jetzt seine Beschriftung Verlauf durchsuchen mit Tab an, wie die anderen Felder. 1.6.2: Die Hilfe ist jetzt eine Liste, ein Thema pro Element mit dem vollständigen Text, mit den Pfeiltasten zu lesen, über Tastenkombination, Menü, Hilfe-Schaltfläche und F1 in der Palette; das Neuigkeiten-Fenster, auch das automatische nach einem Update, ist auf dieselbe Weise eine Liste; im Verlauf-Fenster haben Suche, Elementliste und Vorschau Beschriftungen, die NVDA ansagt. 1.6.1: Hilfe- und Verlauf-Befehle repariert: Die Hilfe friert NVDA beim Öffnen nicht mehr ein, und der Verlauf antwortet wieder, statt still zu scheitern, wenn er in einer alten Konfiguration aus war; das Kontrollkästchen Verlauf auf diesem Computer speichern ist in den Einstellungen, Gruppe System, zurück. 1.6.0: Diktieren in Stille meldet jetzt „Kein Audio erkannt.“, statt still nichts einzufügen oder eine Transkription zu erfinden, beim Diktieren, Diktieren und Übersetzen und beim Diktieren der Bildfrage; leise echte Sprache wird weiterhin transkribiert. Bildschirm, Fenster oder Fokus mit eingeschaltetem NVDA-Bildschirmvorhang zu beschreiben funktioniert jetzt: Der Vorhang wird nur für die Aufnahme gehoben und sofort danach im genauen vorherigen Zustand (vorübergehend oder dauerhaft) wiederhergestellt, ohne Einstellung zu ändern; Zwischenablage- und Dateibeschreibung bleiben unverändert. Kann der Vorhang nicht sicher gehoben werden, warnt AccessCription klar, statt einen schwarzen Bildschirm zu beschreiben. 1.5.0: Wenn der Online-Anbieter überlastet ist oder die Verbindung abbricht, wird der Online-Aufruf jetzt wiederholt, bevor auf das lokale Modell zurückgefallen wird: In den Einstellungen, Gruppe Online-Modelle, wählt das Feld Online-Versuche bei vorübergehendem Fehler, wie oft wiederholt wird (0 bis 5, Standard 2), mit 5 Sekunden Wartezeit dazwischen. Das gilt für Beschreibung und Fragen (Gemini), Diktat, Bereinigung und Umschreiben (Groq) und Online-Übersetzung. Ein abgelehnter Schlüssel, das Nutzungslimit und ein nicht verfügbares Modell werden nie wiederholt, und das Stoppen der Modelle bricht auch während des Wartens ab. 1.4.1: im Fenster Frage zum letzten Bild stellen ist die erste Beschreibung jetzt der erste Eintrag in der Verlaufsliste, mit dem vollständigen Text zum Nachlesen mit den Pfeiltasten vor den Fragen und Antworten, und Unterhaltung kopieren kopiert die Beschreibung mit. 1.4.0: Der Verlauf im Fenster „Frage zum letzten Bild stellen“ ist jetzt eine Liste: Jede Frage und jede Antwort ist ein Eintrag mit dem vollständigen Text, mit den Pfeiltasten lesbar, ohne Eingabe drücken zu müssen, und die Schaltfläche „Unterhaltung kopieren“ kopiert alles. Das Diktat-Vokabular enthält bereits eine kurze Anfangsliste von Eigennamen (ditado, AccessCription, NVDA, Laís, Freight Fate und andere); bearbeiten in den Einstellungen, Gruppe Diktat, durch Kommas getrennt, bereits Eingegebenes bleibt erhalten. 1.3.1: Beim Fragen zum letzten Bild öffnet sich mit Eingabe kein zusätzliches Fenster mehr: NVDA sagt nur „Frage wird gestellt…“ und die Antwort landet im Verlauf desselben Fensters, ohne Ergebnisfenster darüber und ohne Fokussprung. 1.3.0: Das Fenster „Frage zum letzten Bild stellen“ bleibt jetzt geöffnet: Eingabe sendet die Frage und die Antwort wird in den vorübergehenden Frage-und-Antwort-Verlauf im Fenster selbst aufgenommen, mit geleertem Feld für die nächste Frage, um Fragen nacheinander zu stellen und nachzulesen; nur Esc oder die Schaltfläche Schließen schließt es. Fehler erscheinen im Verlauf und werden gesprochen, ohne zu schließen, und die Frage bleibt für einen neuen Versuch erhalten. Funktioniert online über Gemini und lokal. 1.2.1: Online-Beschreibung über Gemini korrigiert: Google hat das bisherige feste Modell (Gemini 2.5 Flash) für neue Nutzer eingestellt, daher nutzt AccessCription jetzt das aktuelle von Google empfohlene Modell (Gemini 3.5 Flash Lite) und versucht, falls auch dieses im Konto nicht verfügbar ist, automatisch ein anderes Gemini-Modell und meldet das, bevor es auf das lokale Modell zurückfällt. 1.2.0: Beschreibung und Fragen zum Bild über Gemini funktionieren: Mit eingeschalteten Online-Modellen und Online (Gemini) für Beschreibung und Fragen laufen Bildschirm-/Bildbeschreibung und Fragen zum letzten Bild über Gemini (festes Modell Gemini 2.5 Flash, gespeicherter Schlüssel, derselbe bearbeitbare Prompt und dieselbe Sprache), mit automatischer Rückkehr zum lokalen Vision-Modell und gesprochener Warnung bei Fehler, Kontingent oder ohne Verbindung. Das Groq-Textmodell für Bereinigung und Umschreiben ist jetzt ein festes Modell, das funktioniert (qwen/qwen3.8-27b), mit automatischer Reserve, und weder es noch das Gemini-Modell werden noch in den Einstellungen gewählt, damit niemand ein Modell wählt, das sein Konto nicht erreicht. 1.1.0: Einfrieren beim Öffnen des Umschreibmodus-Dialogs behoben: Er öffnet sich jetzt, nachdem der Befehl zurückkehrt, wie die Palette und der Bildfrage-Dialog, mit jedem Schritt im Protokoll und gesprochenen Fehlern statt hängendem NVDA. 1.0.9: Der Stil ist vom Diktat zum Umschreiben gewandert: Die Diktatbereinigung korrigiert jetzt nur noch (aus, nur Zeichensetzung oder vollständig), mit einem starken Groq-Textmodell als Standard, schwachen Modellen außerhalb der Liste, migriertem gespeichertem schwachem Modell und entfernten Vorspännen oder Kontextmarkierungen in der Antwort. Umschreiben öffnet jetzt zuerst ein Modusfenster: korrigieren, formell, locker, zusammengefasst, ausführlich, technisch, entspannt oder freie Anweisung, und schreibt wie bisher direkt an Ort und Stelle um, online über Groq oder lokal, mit Rückfall auf das lokale Modell und gesprochener Warnung. 1.0.8: Korrekturrunde für das Diktat: Die Online-Bereinigung über Groq nutzt jetzt standardmäßig ein im kostenlosen Konto verfügbares Modell (Llama 3.1 8B Instant), die Einstellungen listen die Bereinigungsmodelle, die dein Schlüssel erreicht, und ein nicht verfügbares Modell wird mit dem Ersatzmodell erneut versucht, statt still auf lokal zurückzufallen; diktierte E-Mails, Websites und Telefonnummern werden vorsichtiger repariert (kein www an E-Mails oder Telefonnummern, kein www.https://, Festnetz und +55 formatiert); das automatische lokale Modell wählt das beste installierte Modell (Whisper Small vor Base), und das Online-Diktat wird nie durch ein fehlendes lokales Modell blockiert; Warnungen zu Rückfall und Abbruch werden nach dem Einfügen des diktierten Textes gesprochen, ohne von der Einfügetaste abgeschnitten zu werden; lange Diktate werden in Teilen unter Whispers 30-Sekunden-Fenster transkribiert, an stillen Stellen geschnitten, mit geprüften Segmentzeiten, damit eine abgeschnittene Transkription erneut versucht und gemeldet wird, statt still geliefert zu werden. 1.0.7: Bereinigung und Stil des Diktats über Groq: Mit eingeschalteten Online-Modellen und Online (Groq) für die Diktatbereinigung wird der diktierte Text von einem Groq-Textmodell korrigiert (standardmäßig Llama 3.3 70B), mit demselben Schlüssel wie das Diktat, und Zeichensetzung sowie klar falsch transkribierte Wörter werden aus dem Zusammenhang in Ordnung gebracht. In den Diktateinstellungen lässt sich der Schreibstil wählen: wie gesprochen, locker, formell, technisch oder entspannt; einen Stil zu wählen schaltet die Online-Bereinigung bereits ein. Wenn Groq fehlschlägt, kehrt die Bereinigung zum lokalen Modell zurück, oder zur minimal geordneten Transkription, mit gesprochener Warnung und ohne das Diktat zu verlieren. 1.0.6: Diktierte E-Mails und Webseiten kommen jetzt zusammenhängend und in Kleinschreibung heraus: Sage „max punkt muster at gmail punkt com“ oder diktiere die Adresse am Stück, und AccessCription erkennt das Muster, fügt die Teile zusammen und setzt das @ vor einen bekannten Anbieter. Das gilt auch für www-Seiten und in Gruppen diktierte Handynummern; normale Sätze mit dem Wort Punkt ändern sich nicht. 1.0.5: stärkere Diktat-Zeichensetzung: das Stilbeispiel, das Whisper leitet, ist jetzt länger und abwechslungsreicher (Kommas, Punkte, eine Frage und ein Ausruf, in der Diktatsprache), damit lange Diktate über Groq, und auch das lokale Diktat, die Zeichensetzung seltener vergessen. Kommt eine lange Transkription trotzdem ganz ohne Zeichensetzung zurück, wendet ein minimales lokales Sicherheitsnetz nur den Anfangsbuchstaben groß und den Schlusspunkt an, ohne Kommas in der Mitte zu erfinden, auch bei ausgeschalteter Diktatbereinigung; das Vorkommen wird im Debug-Protokoll vermerkt, um seine Häufigkeit zu messen. 1.0.4: Korrektur der Diktat-Zeichensetzung: Whisper erhält jetzt einen kurzen, korrekt gesetzten Beispielsatz mit Großschreibung in der Diktatsprache als Anfangsprompt, zusammen mit deinem Wortschatz, damit das Online-Diktat über Groq (und auch das lokale) selbst bei ausgeschalteter Bereinigung mit Satzzeichen und Großbuchstaben zurückkommt. Wiederholt das Modell das Beispiel bei stillem oder sehr kurzem Audio, wird das Echo entfernt, bevor der Text geliefert wird. 1.0.3: Online-Diktat über Groq: Mit eingeschalteten Online-Modellen und Online (Groq) für das Diktat in den Einstellungen werden Aufnahmen von Groqs Whisper transkribiert (Whisper Large v3 als Standard), unter Beachtung von Diktatsprache und Wortschatz; Diktieren und Übersetzen und das Diktieren der Bildfrage nutzen es ebenfalls, die Diktatbereinigung bleibt vorerst lokal. Wenn Groq fehlschlägt (Schlüssel abgelehnt, Nutzungslimit, kein Internet, Aufnahme zu lang), sagt AccessCription warum und transkribiert mit dem lokalen Modell, ohne die Aufnahme zu verlieren. 1.0.2: Das Anwenden der Einstellungen kann NVDA nicht mehr einfrieren oder zum Absturz bringen: Jeder Speicherschritt ist abgesichert und wird protokolliert, die verschlüsselten Schlüssel und der Beschreibungsprompt werden im Hintergrund geschrieben, und ein Fehler zeigt eine klare Warnung statt den Dialog zu zerstören. Gespeicherte Schlüssel aus alten Versionen, die hier nicht entschlüsselt werden können, bleiben unverändert erhalten, statt beim Speichern still gelöscht zu werden, und eine unlesbare Schlüsseldatei wird beiseitegelegt statt überschrieben. 1.0.1: Gemini-Schlüsseltest für die neuen Google-AI-Studio-Schlüssel mit AQ.-Anfang korrigiert (das alte AIza-Format funktioniert weiterhin); beide authentifizieren sich über den x-goog-api-key-Header. Eine Kontingent- oder Nutzungsgrenzen-Antwort (HTTP 429) hat jetzt ihre eigene klare Meldung statt eines allgemeinen Netzwerkfehlers. 1.0.0: erste stabile Version, mit optionalen Online-Modellen, standardmäßig aus: ein Hauptschalter und die Wahl lokal oder online je Funktion (Diktat über Groq, Übersetzung über Microsoft Translator ohne Schlüssel, Beschreibung, Fragen, Umschreiben und Diktatbereinigung über Gemini). Die Online-Übersetzung funktioniert bereits durchgehend bei Auswahl, Zwischenablage, zuletzt gesprochenem Text und Diktieren und Übersetzen, mit automatischem Rückfall auf das lokale Modell und gesprochener Warnung ohne Internet oder bei Fehlern. Die Einstellungen bringen bereits die Gemini- und Groq-Modelle, DPAPI-verschlüsselte Schlüsselfelder und eine Schaltfläche zum Testen des Schlüssels; die Ausführung von Gemini und Groq kommt in den nächsten Etappen. Mit ausgeschalteten Online-Modellen bleibt alles auf diesem Computer. 0.4.21: Neuigkeiten-Fenster: Bei jedem Update zeigt AccessCription, was sich geändert hat, mit der freundlichen Geschichte der letzten Versionen (0.4.3 bis 0.4.21), neueste zuerst. Jederzeit erneut lesbar über die Palette, das Menü Werkzeuge, die Eingabegesten oder die Schaltfläche „Neuigkeiten lesen“ in den Einstellungen; abschaltbar in den Einstellungen (Gruppe System, „Neuigkeiten bei Updates anzeigen“) oder im Fenster selbst. Es öffnet sich nicht blockierend, ein paar Sekunden nach dem NVDA-Start, einmal pro Version. 0.4.20: Eine Aufgabe nach der anderen: Während eine Beschreibung, Übersetzung, Umschreibung, Frage oder ein Diktat arbeitet, werden andere Aufgabenbefehle sofort mit einer gesprochenen Meldung abgelehnt, die die bereits laufende Aufgabe nennt, statt eine zweite Anfrage auf demselben lokalen Server in die Warteschlange zu stellen oder die laufende abzubrechen, was sich wie ein Einfrieren anfühlen konnte. Das Stoppen der Modelle bricht die aktive Aufgabe weiterhin ab; Hilfe, Einstellungen, Palette und Verlauf bleiben verfügbar. 0.4.19: Einfrieren beim Stoppen der Modelle behoben: Die Ansage, dass die Modelle gestoppt und der Speicher freigegeben wurde, kam nie an (eine überschattete Variable übergab der UI-Warteschlange einen Text statt der Sprachfunktion), sodass der Befehl gehangen wirkte und erneut gedrückt wurde, und jeder Druck konnte NVDA hinter der Runtime-Sperre einfrieren, die während des Beendens der Server gehalten wurde. Stoppen meldet sich jetzt sofort, beendet außerhalb des NVDA-Threads ohne die Sperre zu halten, wiederholtes Drücken sagt nur, dass bereits gestoppt wird, die Stopp-Schaltfläche im Modellfenster und das Anwenden der Einstellungen warten ebenfalls nicht mehr im NVDA-Thread, und eine während des Stoppens gestartete Aufgabe wartet dessen Ende ab und startet die Runtime neu. 0.4.18: neuer Befehl „Frage zum letzten Bild stellen“ in der Palette, im Menü „Werkzeuge“ und als zuweisbarer NVDA-Tastenbefehl (20 Befehle): Stelle nach dem Beschreiben eines Bildes Folgefragen dazu (zum Beispiel zur Farbe eines Kleidungsstücks), ohne alles erneut zu beschreiben. Die Frage kann im Dialog getippt oder diktiert werden, der auch die vorherige Beschreibung zeigt; frühere Fragen zum selben Bild behalten ihren Kontext. Bild und Beschreibung bleiben nur im Arbeitsspeicher, nie auf der Festplatte; eine neue Beschreibung ersetzt sie, das Stoppen der Modelle löscht sie nicht, das Schließen von NVDA schon. 0.4.17: Abgeschnittene Abschlussansagen behoben: Nach dem Diktieren (und Umschreiben oder Einfügen aus Verlauf/Ergebnissen) warten die „Eingefügt“-Ansage und der gesprochene Text jetzt, bis der synthetische Einfüge-Tastenschlag angekommen ist, weil er die NVDA-Sprache mitten in der Ansage unterbrach; das Abbrechen gestreamter Sprache bringt nicht mehr die gesamte NVDA-Sprache zum Schweigen, wenn nichts gestreamt wurde, doppelte Abbruch-/Fehleransagen, die einander abschnitten, wurden entfernt, und das Beschreibungsergebnis wird gesprochen, nachdem das Ergebnisfenster den Fokus erhalten hat. 0.4.16: neuer Befehl „Letzten gesprochenen Text übersetzen“ in der Palette, im Menü „Werkzeuge“ und als zuweisbarer NVDA-Tastenbefehl (19 Befehle): übersetzt das Letzte, was NVDA gesagt hat, zwischen Quell- und Zielsprache der Übersetzung in den Einstellungen. Nur der letzte nützliche Text wird behalten, nur im Arbeitsspeicher und nie auf der Festplatte, erfasst über NVDAs eigenen Erweiterungspunkt pre_speech; die eigene Sprache von AccessCription (Ergebnisse und Ansagen) und die Navigation in der Palette gelangen nie in die Erfassung, sodass es sich nie selbst übersetzt. 0.4.15: Sprachen, der Satz ist komplett: Oberfläche, Hilfe, Einstellungen und Modell-Prompts jetzt auf Portugiesisch (ein einziges Locale „pt\" für Brasilien und Portugal statt nur pt_BR), Englisch, Spanisch, Französisch, Deutsch und Italienisch, der NVDA-Sprache folgend mit sinnvollem Rückfall auf Englisch; gesprochene Satzzeichen-Befehle, Umschreib-Voreinstellungen und Kontextbeschriftungen ebenfalls lokalisiert; alte gespeicherte Einstellungen (Sprache pt_BR, eigene Prompts unter prompts/pt_BR) funktionieren weiter."
+		},
+		{
+			"language": "pt",
+			"displayName": "AccessCription",
+			"description": "Descreva telas e imagens, dite por voz, traduza, reescreva textos e faça perguntas sobre conteúdo, com IA local primeiro no seu computador e modelos online opcionais.",
+			"changelog": "1.6.3: na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico com Tab, como os outros campos. 1.6.2: a ajuda virou uma lista, um assunto por item com o texto completo, para ler com as setas, pelo atalho, pelo menu, pelo botão Ajuda e pelo F1 da paleta; a janela de novidades, inclusive a automática ao atualizar, virou lista do mesmo jeito; na janela de histórico, busca, lista de itens e prévia ganharam rótulos anunciados pelo NVDA. 1.6.1: Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser. 1.6.0: ditar em silêncio agora avisa \"Nenhum áudio detectado.\", em vez de não inserir nada em silêncio ou inventar uma transcrição, no ditado, no ditar e traduzir e ao ditar a pergunta sobre a imagem; fala baixinho de verdade continua transcrevendo. Descrever a tela, uma janela ou o foco com a cortina de tela do NVDA ligada agora funciona: a cortina é desligada só para a captura e religada imediatamente depois, no estado exato anterior (temporária ou permanente), sem configuração para mexer; descrição da área de transferência e de arquivo não muda. Se não der para desligar a cortina com segurança, o AccessCription avisa claramente em vez de descrever uma tela preta. 1.5.0: quando o provedor online está sobrecarregado ou a conexão cai, a chamada online agora é repetida antes de voltar para o modelo local: em Configurações, grupo Modelos online, o campo Tentativas online em erro temporário escolhe quantas vezes repetir (de 0 a 5, padrão 2), esperando 5 segundos entre cada uma. Vale para descrição e perguntas (Gemini), ditado, limpeza e reescrita (Groq) e tradução online. Chave recusada, limite de uso e modelo indisponível não são repetidos, e parar os modelos cancela também durante a espera. 1.4.1: na janela de Perguntar sobre a última imagem, a descrição inicial agora é o primeiro item da lista do histórico, com o texto completo para reler com as setas antes das perguntas e respostas, e o botão Copiar conversa copia a descrição junto. 1.4.0: o histórico da janela de Perguntar sobre a última imagem virou uma lista: cada pergunta e cada resposta é um item com o texto completo, para ler com as setas sem precisar dar Enter, e o botão Copiar conversa copia tudo. O vocabulário do ditado já vem com uma listinha inicial de nomes próprios (ditado, AccessCription, NVDA, Laís, Freight Fate e outros); edite nas configurações, grupo Ditado, separado por vírgula, e o que já estava digitado continua. 1.3.1: ao perguntar sobre a última imagem, nenhuma janela extra abre mais ao dar Enter: o NVDA apenas diz \"Perguntando…\" e a resposta entra no histórico da própria janela, sem janela de resultado por cima e sem o foco pular. 1.3.0: a janela de Perguntar sobre a última imagem agora continua aberta: Enter envia a pergunta e a resposta entra no histórico temporário de perguntas e respostas dentro da própria janela, com o campo limpo para a próxima pergunta, para perguntar uma atrás da outra e reler; só Esc ou o botão Fechar fecha. Erros aparecem no histórico e são falados sem fechar, mantendo a pergunta para tentar de novo. Vale online pela Gemini e local. 1.2.1: corrigida a descrição online pela Gemini: o Google aposentou o modelo fixo anterior (Gemini 2.5 Flash) para usuários novos, então o AccessCription agora usa o modelo atual indicado pelo Google (Gemini 3.5 Flash Lite) e, se ele também não estiver disponível na conta, tenta outro modelo da Gemini automaticamente e avisa, antes de voltar para o modelo local. 1.2.0: descrição e perguntas sobre a imagem pela Gemini funcionando: com os modelos online ligados e Online (Gemini) escolhido para descrição e perguntas, a descrição de tela/imagem e as perguntas sobre a última imagem rodam pela Gemini (modelo fixo Gemini 2.5 Flash, chave guardada, mesmo prompt editável e mesmo idioma), voltando sozinho para o modelo local de visão com aviso falado em erro, cota ou sem conexão. O modelo de texto do Groq para limpeza e reescrita agora é um padrão fixo que funciona (qwen/qwen3.8-27b), com reserva automática, e nem ele nem o modelo da Gemini são mais escolhidos nas configurações, para ninguém escolher modelo que a conta não alcança. 1.1.0: corrigido o congelamento ao abrir a janela de modos de reescrita: ela agora abre depois que o comando retorna, como a paleta e a pergunta sobre imagem, com cada passo no log e erro falado em vez de travar o NVDA. 1.0.9: o estilo saiu do ditado e foi para a reescrita: a limpeza do ditado agora só corrige (sem limpeza, somente pontuação ou completa), com modelo de texto forte do Groq por padrão, modelos fracos fora da lista, modelo fraco salvo migrado e preâmbulo conversador ou marcações de contexto removidos da resposta. Reescrever agora abre antes uma janela de modos: corrigir, formal, casual, resumida, detalhada, técnica, descontraída ou instrução livre, reescrevendo direto no lugar como antes, online pelo Groq ou local, com volta ao modelo local e aviso falado. 1.0.8: rodada de correções do ditado: a limpeza online pelo Groq agora usa por padrão um modelo disponível na conta gratuita (Llama 3.1 8B Instant), as configurações listam os modelos de limpeza que a sua chave alcança e um modelo indisponível é tentado de novo com o modelo alternativo em vez de cair em silêncio para o local; e-mails, sites e telefones ditados são reparados com mais cuidado (sem www colado em e-mail ou telefone, sem www.https://, telefone fixo e +55 formatados); o modelo local automático escolhe o melhor modelo instalado (Whisper Small antes do Base) e o ditado online nunca é bloqueado por modelo local ausente; avisos de volta ao local e de corte são falados depois que o texto ditado é inserido, sem a tecla de colar cortá-los; ditados longos são transcritos em pedaços abaixo da janela de 30 segundos do Whisper, cortados nos momentos de silêncio, com os tempos dos segmentos conferidos para uma transcrição truncada ser tentada de novo e avisada em vez de entregue em silêncio. 1.0.7: limpeza e estilo do ditado pelo Groq: ligando os modelos online e escolhendo Online (Groq) para a limpeza do ditado, o texto ditado é corrigido por um modelo de texto do Groq (Llama 3.3 70B por padrão), com a mesma chave do ditado, arrumando pontuação e palavras claramente transcritas erradas pelo contexto. Nas configurações do ditado dá para escolher o estilo da escrita: como falado, casual, formal, técnico ou descontraído; escolher um estilo já liga a limpeza online. Se o Groq falhar, a limpeza volta para o modelo local, ou para a transcrição com arrumação mínima, com aviso falado e sem perder o ditado. 1.0.6: E-mails e sites ditados agora saem juntinhos e em minúsculas: fale \"tadeu ponto junior arroba gmail ponto com\" ou dite o endereço corrido, que o AccessCription reconhece o padrão, junta os pedaços e coloca o arroba antes do provedor conhecido. Vale também para sites com www e telefones celulares ditados em grupos; frases normais com a palavra ponto não mudam. 1.0.5: pontuação do ditado reforçada: o exemplo de estilo que orienta o Whisper ficou mais longo e variado (vírgulas, pontos, uma pergunta e uma exclamação, no idioma do ditado), para ditados longos pelo Groq, e o local também, esquecerem menos a pontuação. Se mesmo assim uma transcrição longa voltar sem pontuação nenhuma, uma rede de segurança local mínima aplica só a maiúscula inicial e o ponto final, sem inventar vírgulas no meio, mesmo com a limpeza do ditado desligada; a ocorrência é registrada no log em debug para medir a frequência. 1.0.4: correção da pontuação do ditado: o Whisper agora recebe uma frase de exemplo curta, pontuada e com maiúsculas, no idioma do ditado, como prompt inicial, junto com o seu vocabulário, para o ditado online pelo Groq (e o local também) voltar com pontuação e maiúsculas mesmo com a limpeza desligada. Se o modelo repetir o exemplo em áudio silencioso ou muito curto, o eco é removido antes de entregar o texto. 1.0.3: ditado online pelo Groq: com os modelos online ligados e Online (Groq) escolhido para o ditado nas configurações, as gravações são transcritas pelo Whisper do Groq (Whisper Large v3 por padrão), respeitando o idioma do ditado e o vocabulário; ditar e traduzir e ditar a pergunta sobre a imagem também usam, e a limpeza do ditado continua local por enquanto. Se o Groq falhar (chave recusada, limite de uso, sem internet, gravação longa demais), o AccessCription avisa o motivo e transcreve com o modelo local, sem perder a gravação. 1.0.2: aplicar as configurações não pode mais travar nem derrubar o NVDA: cada etapa do salvamento é protegida e registrada no log, as chaves criptografadas e o prompt de descrição são gravados em segundo plano, e uma falha mostra um aviso claro em vez de quebrar o diálogo. Chaves guardadas de versões antigas que não descriptografam aqui são preservadas como estão, em vez de apagadas em silêncio ao salvar, e um arquivo de chaves ilegível é guardado ao lado em vez de sobrescrito. 1.0.1: correção do teste de chave da Gemini para as chaves novas do Google AI Studio, que começam com AQ. (o formato antigo AIza continua funcionando); as duas autenticam pelo cabeçalho x-goog-api-key. Resposta de cota ou limite de uso (HTTP 429) agora tem mensagem própria e clara, em vez de erro genérico de rede. 1.0.0: primeira versão estável, com modelos online opcionais, desligados por padrão: um interruptor geral e a escolha local ou online por função (ditado pelo Groq, tradução pelo Microsoft Translator sem chave, descrição, perguntas, reescrita e limpeza do ditado pela Gemini). A tradução online já funciona de ponta a ponta em traduzir seleção, área de transferência, último texto falado e ditar e traduzir, voltando sozinha para o modelo local com aviso falado sem internet ou com erro. As configurações já trazem os modelos da Gemini e do Groq, campos de chave criptografados com DPAPI e botão de testar a chave; a execução da Gemini e do Groq chega nas próximas etapas. Com os modelos online desligados, tudo continua neste computador. 0.4.21: janela de novidades: a cada atualização, o AccessCription mostra o que mudou, com o histórico amigável das versões recentes (0.4.3 a 0.4.21), da mais recente para a mais antiga. Dá para reler quando quiser pela paleta, pelo menu Ferramentas, pelo gestor de gestos ou pelo botão \"Ler as novidades\" nas configurações, e desligar nas configurações (grupo Sistema, \"Mostrar novidades ao atualizar\") ou na própria janela. Ela abre sem bloquear, alguns segundos depois que o NVDA inicia, uma vez por versão. 0.4.20: uma tarefa por vez: enquanto uma descrição, tradução, reescrita, pergunta ou ditado trabalha, outros comandos de tarefa são recusados na hora com aviso falado nomeando a tarefa já em andamento, em vez de enfileirar um segundo pedido no mesmo servidor local ou cancelar a que está rodando, o que podia parecer travamento. Parar os modelos continua cancelando a tarefa ativa; ajuda, configurações, paleta e histórico continuam disponíveis. 0.4.19: correção da travada ao parar os modelos: o anúncio \"Modelos parados e memória liberada\" nunca chegava (uma variável sombreada entregava um texto à fila da interface em vez da função de fala), então o comando parecia travado e era apertado de novo, e cada aperto podia travar o NVDA atrás da trava do runtime segurada enquanto os servidores encerravam. Parar agora avisa na hora, encerra fora da thread do NVDA sem segurar a trava, apertos repetidos só avisam que já está parando, o botão de parar na janela de modelos e aplicar configurações também não esperam mais na thread do NVDA, e uma tarefa iniciada durante a parada espera ela terminar e reacende o runtime. 0.4.18: novo comando \"Perguntar sobre a última imagem\" na paleta, no menu Ferramentas e como comando atribuível no gestor de gestos do NVDA (20 comandos): depois de descrever uma imagem, faça perguntas de acompanhamento sobre ela (por exemplo, a cor de uma roupa) sem descrever tudo de novo. A pergunta pode ser digitada ou ditada no diálogo, que também mostra a descrição anterior; perguntas anteriores sobre a mesma imagem mantêm o contexto. A imagem e a descrição ficam só na memória, nunca em disco; uma nova descrição substitui, parar os modelos não apaga e fechar o NVDA apaga. 0.4.17: correção dos anúncios de conclusão cortados: depois de ditar (e de reescrever, ou inserir do histórico/resultados) a mensagem de inserido e o texto falado agora esperam a tecla sintética de colar pousar, porque ela interrompia a fala do NVDA no meio do anúncio; cancelar a fala em fluxo não silencia mais toda a fala do NVDA quando nada foi falado em fluxo, anúncios duplicados de cancelamento/erro que se cortavam foram removidos, e o resultado da descrição é falado depois que a janela de resultado recebe o foco. 0.4.16: novo comando \"Traduzir o último texto falado\" na paleta, no menu Ferramentas e como comando atribuível no gestor de gestos do NVDA (19 comandos): traduz a última coisa que o NVDA falou, entre os idiomas de origem e destino da tradução nas configurações. Só o último texto útil fica guardado, só na memória e nunca em disco, capturado pelo ponto de extensão pre_speech do próprio NVDA; a fala do próprio AccessCription (resultados e anúncios) e a navegação na paleta nunca entram na captura, então ele nunca traduz a si mesmo. 0.4.15: idiomas, fechando o conjunto: interface, ajuda, configurações e prompts do modelo agora em português (um único locale \"pt\" cobrindo Brasil e Portugal, em vez de só pt_BR), inglês, espanhol, francês, alemão e italiano, seguindo o idioma do NVDA com volta sensata para o inglês; comandos de pontuação falados, predefinições de reescrita e rótulos de contexto também localizados; configurações antigas salvas (idioma pt_BR, prompts personalizados em prompts/pt_BR) continuam funcionando. 0.4.14: removido o comando separado \"Cancelar a tarefa atual\" (criado na 0.4.12): na prática ele fazia a mesma coisa que \"Parar os modelos e liberar memória\", então ficou só este, na paleta e no gestor de gestos (18 comandos de novo). Parar os modelos cancela qualquer tarefa ou gravação em andamento e interrompe a inferência de verdade, liberando o processador em segundos; o próximo uso reacende os modelos sozinho. 0.4.13: cancelar agora cancela de verdade: para o servidor local llama/whisper que está no meio da inferência, liberando o processador em segundos em vez de deixá-lo acima de 90% até a resposta terminar; a próxima tarefa reacende o servidor sozinha, servidor ocioso e aquecido nunca é parado pelo cancelamento, e a mensagem falada avisa que o modelo está parando para liberar o processador. 0.4.12: bipe de progresso enquanto uma tarefa trabalha (tom curto e discreto a cada 2 segundos, primeiro bipe só depois de 2 segundos para tarefas rápidas não biparem, nunca durante a gravação do ditado; configuração \"Bipar enquanto trabalha\" no grupo Resultados, ligada por padrão) e novo comando \"Cancelar a tarefa atual\" na paleta e como comando atribuível no gestor de gestos do NVDA, cancelando a tarefa ou a gravação em andamento com confirmação falada. 0.4.11: novo comando \"Parar os modelos e liberar memória\" na paleta e como comando atribuível no gestor de gestos do NVDA: cancela qualquer tarefa em andamento, fecha os servidores locais llama/whisper, avisa o resultado falado e o próximo uso reacende o runtime sozinho. 0.4.10: correção do \"traduzir seleção\" dizendo que nada estava selecionado: a seleção agora é procurada no foco, no modo de navegação (incluindo ancestrais), no objeto do navegador e na posição de revisão, com o caminho registrado no log em debug; reescrita e descrição usam a mesma procura. Removido o anúncio falado redundante \"Tradução pronta\" depois do resultado falado. 0.4.9: correção de resultado silencioso quando falar resultados está marcado mas a fala em fluxo está desligada numa configuração antiga salva: descrever (e todas as outras tarefas) agora fala o resultado completo no fim, a fala em fluxo continua frase a frase sem repetir, e cada entrega vai para o log (falar/fluxo/mostrar/copiar e caracteres falados). 0.4.8: descrever a área de transferência agora reconhece também arquivo de imagem copiado no Explorador (Ctrl+C no arquivo da foto), não só imagem copiada; arquivo que não é imagem e texto copiado são anunciados com clareza; a janela de resultado agora respeita a configuração \"Mostrar janela com o resultado\" na descrição, na tradução e nos erros (não aparece mais quando desmarcada). 0.4.7: regra mais forte do idioma de destino na tradução, para o modelo pequeno parar de responder no idioma de origem ou das instruções; a descrição registra no log o escopo pedido e o resolvido e avisa com clareza quando a área de transferência não tem imagem; novo grupo Resultados nas configurações (falar, mostrar janela com o resultado, copiar o resultado para a área de transferência; se falar e mostrar estiverem desligados, o resultado é copiado); reescrever agora substitui a seleção direto, com volta para a área de transferência se não der. 0.4.6: correção do ditado com tradução (a etapa de tradução agora usa sempre o modelo de texto, mesmo com modelo automático); todos os comandos da paleta existem como comandos atribuíveis no gestor de gestos do NVDA, incluindo descrever automático, descrever o objeto do navegador, gerenciar modelos e ajuda. 0.4.5: escolha de processamento (Automático = processador, somente processador, ou placa de vídeo com volta automática para o processador; o motor Vulkan virou download opcional para placas dedicadas); comboboxes de modelo listam só modelos instalados mais Automático; o botão de teste agora se chama Testar modelos agora; tradução local com o modelo existente: ditar e traduzir (idioma de destino nas configurações, origem automática) e traduzir seleção ou área de transferência (origem com Automático e destino nas configurações). 0.4.4: uma única categoria de configurações (controles avançados viraram grupos internos); imagens da área de transferência/fotos são reduzidas a 1024px para descrever mais rápido, capturas de tela/janela mantêm 1568px; prompt de descrição padrão mais enxuto (o nível de detalhe é controlado pelo prompt editável); runtime llama.cpp Vulkan opcional com volta automática para CPU quando não há GPU utilizável. 0.4.3: configurações bem mais simples: a categoria principal tem só modelos de ditado e descrição, prompt de descrição editável, idioma e modo do ditado, gerenciar modelos e falar resultados; ajustes técnicos (threads da CPU automáticas, contexto, desligamento ocioso de 10 minutos, tempos limite) ficam embutidos no código; a categoria avançada enxuta mantém limpeza do ditado, vocabulário e nível do log. 0.4.2: o modelo de ditado é escolhido nas configurações básicas (com o estado de instalação) e, com o log em debug, o texto cru e o texto limpo são registrados. 0.4.1: o áudio do ditado é descrito ao Windows como PCM completo, sempre limpo para 16 kHz mono, gravações baixas são amplificadas e o nível da gravação vai para o log. 0.4.0: primeira versão só offline: removidos provedores de nuvem, chaves de API, modo privacidade e alternativa; configurações mais simples, divididas em categorias básica e avançada; controles das configurações com rótulos; o ditado tenta outros formatos de microfone; avisos não congelam mais o NVDA. 0.3.0: runtime local gerenciado com llama.cpp e whisper.cpp; download de modelos verificado e retomável; ditado local como padrão; modelos locais de texto/visão e configurações do runtime. 0.2.0: ditado, reescrita e perguntas; histórico local cifrado; configurações de áudio/transcrição nos provedores; atualizações na paleta, no menu e nas configurações. 0.1.0: primeira versão de desenvolvimento com a ação Descrever."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+				"_type": "file",
+				"bundle_info": {
+					"extensions": {
+						"css": 1,
+						"ini": 6,
+						"md": 42,
+						"mo": 6,
+						"po": 6,
+						"py": 63
+					},
+					"file_types": {
+						"unknown": 124
+					},
+					"highest_datetime": "2026-12-17 06:18:22",
+					"lowest_datetime": "2026-12-16 03:43:26",
+					"num_children": 124,
+					"type": "ZIP",
+					"uncompressed_size": 2197377
+				},
+				"contenthash": "203cde6b89c232a62f1555ef8b539124",
+				"filecondis": {
+					"dhash": "000000000e0f0600",
+					"raw_md5": "40a424802a1882385a89232aa2d6bfe9"
+				},
+				"first_submission_date": 1797492447,
+				"last_analysis_date": 1797492447,
+				"last_analysis_results": {
+					"ALYac": {
+						"category": "undetected",
+						"engine_name": "ALYac",
+						"engine_update": "20261217",
+						"engine_version": "2.0.0.10",
+						"method": "blacklist",
+						"result": null
+					},
+					"APEX": {
+						"category": "type-unsupported",
+						"engine_name": "APEX",
+						"engine_update": "20261216",
+						"engine_version": "6.855",
+						"method": "blacklist",
+						"result": null
+					},
+					"AVG": {
+						"category": "undetected",
+						"engine_name": "AVG",
+						"engine_update": "20261216",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Acronis": {
+						"category": "undetected",
+						"engine_name": "Acronis",
+						"engine_update": "20240328",
+						"engine_version": "1.2.0.121",
+						"method": "blacklist",
+						"result": null
+					},
+					"AhnLab-V3": {
+						"category": "undetected",
+						"engine_name": "AhnLab-V3",
+						"engine_update": "20261217",
+						"engine_version": "3.31.0.10740",
+						"method": "blacklist",
+						"result": null
+					},
+					"Antiy-AVL": {
+						"category": "undetected",
+						"engine_name": "Antiy-AVL",
+						"engine_update": "20261217",
+						"engine_version": "3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Arcabit": {
+						"category": "undetected",
+						"engine_name": "Arcabit",
+						"engine_update": "20261217",
+						"engine_version": "2025.0.0.23",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast": {
+						"category": "undetected",
+						"engine_name": "Avast",
+						"engine_update": "20261216",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast-Mobile": {
+						"category": "undetected",
+						"engine_name": "Avast-Mobile",
+						"engine_update": "20261216",
+						"engine_version": "261216-06",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avira": {
+						"category": "undetected",
+						"engine_name": "Avira",
+						"engine_update": "20261217",
+						"engine_version": "8.3.3.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefender": {
+						"category": "undetected",
+						"engine_name": "BitDefender",
+						"engine_update": "20261217",
+						"engine_version": "7.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefenderFalx": {
+						"category": "type-unsupported",
+						"engine_name": "BitDefenderFalx",
+						"engine_update": "20261022",
+						"engine_version": "2.0.936",
+						"method": "blacklist",
+						"result": null
+					},
+					"CAT-QuickHeal": {
+						"category": "undetected",
+						"engine_name": "CAT-QuickHeal",
+						"engine_update": "20261216",
+						"engine_version": "22.00",
+						"method": "blacklist",
+						"result": null
+					},
+					"CMC": {
+						"category": "undetected",
+						"engine_name": "CMC",
+						"engine_update": "20261216",
+						"engine_version": "2.4.2022.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"CTX": {
+						"category": "undetected",
+						"engine_name": "CTX",
+						"engine_update": "20261217",
+						"engine_version": "2026.10.27.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"ClamAV": {
+						"category": "undetected",
+						"engine_name": "ClamAV",
+						"engine_update": "20261217",
+						"engine_version": "1.5.5.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"CrowdStrike": {
+						"category": "undetected",
+						"engine_name": "CrowdStrike",
+						"engine_update": "20251219",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cylance": {
+						"category": "type-unsupported",
+						"engine_name": "Cylance",
+						"engine_update": "20261209",
+						"engine_version": "3.0.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cynet": {
+						"category": "undetected",
+						"engine_name": "Cynet",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.4",
+						"method": "blacklist",
+						"result": null
+					},
+					"DeepInstinct": {
+						"category": "type-unsupported",
+						"engine_name": "DeepInstinct",
+						"engine_update": "20261213",
+						"engine_version": "5.0.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"DrWeb": {
+						"category": "undetected",
+						"engine_name": "DrWeb",
+						"engine_update": "20261217",
+						"engine_version": "7.0.77.11251",
+						"method": "blacklist",
+						"result": null
+					},
+					"ESET-NOD32": {
+						"category": "undetected",
+						"engine_name": "ESET-NOD32",
+						"engine_update": "20261217",
+						"engine_version": "18.2.18.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Elastic": {
+						"category": "type-unsupported",
+						"engine_name": "Elastic",
+						"engine_update": "20261215",
+						"engine_version": "4.0.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Emsisoft": {
+						"category": "undetected",
+						"engine_name": "Emsisoft",
+						"engine_update": "20261217",
+						"engine_version": "2024.8.0.61147",
+						"method": "blacklist",
+						"result": null
+					},
+					"F-Secure": {
+						"category": "undetected",
+						"engine_name": "F-Secure",
+						"engine_update": "20261217",
+						"engine_version": "18.10.1547.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Fortinet": {
+						"category": "undetected",
+						"engine_name": "Fortinet",
+						"engine_update": "20261217",
+						"engine_version": "7.0.48.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"GData": {
+						"category": "undetected",
+						"engine_name": "GData",
+						"engine_update": "20261217",
+						"engine_version": "GD:27.47092AVA:64.32343",
+						"method": "blacklist",
+						"result": null
+					},
+					"Google": {
+						"category": "undetected",
+						"engine_name": "Google",
+						"engine_update": "20261217",
+						"engine_version": "1797483642",
+						"method": "blacklist",
+						"result": null
+					},
+					"Gridinsoft": {
+						"category": "undetected",
+						"engine_name": "Gridinsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.0.264.174",
+						"method": "blacklist",
+						"result": null
+					},
+					"Ikarus": {
+						"category": "undetected",
+						"engine_name": "Ikarus",
+						"engine_update": "20261216",
+						"engine_version": "6.5.4.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Jiangmin": {
+						"category": "undetected",
+						"engine_name": "Jiangmin",
+						"engine_update": "20261216",
+						"engine_version": "16.0.100",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7AntiVirus": {
+						"category": "undetected",
+						"engine_name": "K7AntiVirus",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61805",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7GW": {
+						"category": "undetected",
+						"engine_name": "K7GW",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61807",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kaspersky": {
+						"category": "undetected",
+						"engine_name": "Kaspersky",
+						"engine_update": "20261217",
+						"engine_version": "22.0.1.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kingsoft": {
+						"category": "undetected",
+						"engine_name": "Kingsoft",
+						"engine_update": "20261216",
+						"engine_version": "None",
+						"method": "blacklist",
+						"result": null
+					},
+					"Lionic": {
+						"category": "undetected",
+						"engine_name": "Lionic",
+						"engine_update": "20261217",
+						"engine_version": "8.16",
+						"method": "blacklist",
+						"result": null
+					},
+					"Malwarebytes": {
+						"category": "undetected",
+						"engine_name": "Malwarebytes",
+						"engine_update": "20261217",
+						"engine_version": "3.1.0.303",
+						"method": "blacklist",
+						"result": null
+					},
+					"MaxSecure": {
+						"category": "undetected",
+						"engine_name": "MaxSecure",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"McAfeeD": {
+						"category": "undetected",
+						"engine_name": "McAfeeD",
+						"engine_update": "20261217",
+						"engine_version": "1.2.0.17082",
+						"method": "blacklist",
+						"result": null
+					},
+					"MicroWorld-eScan": {
+						"category": "undetected",
+						"engine_name": "MicroWorld-eScan",
+						"engine_update": "20261217",
+						"engine_version": "14.0.409.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Microsoft": {
+						"category": "undetected",
+						"engine_name": "Microsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.26110",
+						"method": "blacklist",
+						"result": null
+					},
+					"NANO-Antivirus": {
+						"category": "undetected",
+						"engine_name": "NANO-Antivirus",
+						"engine_update": "20261217",
+						"engine_version": "1.0.170.26895",
+						"method": "blacklist",
+						"result": null
+					},
+					"Paloalto": {
+						"category": "type-unsupported",
+						"engine_name": "Paloalto",
+						"engine_update": "20261217",
+						"engine_version": "0.9.0.1003",
+						"method": "blacklist",
+						"result": null
+					},
+					"Panda": {
+						"category": "undetected",
+						"engine_name": "Panda",
+						"engine_update": "20261216",
+						"engine_version": "4.6.4.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Rising": {
+						"category": "undetected",
+						"engine_name": "Rising",
+						"engine_update": "20261217",
+						"engine_version": "25.0.0.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"SUPERAntiSpyware": {
+						"category": "undetected",
+						"engine_name": "SUPERAntiSpyware",
+						"engine_update": "20261217",
+						"engine_version": "5.6.0.1032",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sangfor": {
+						"category": "undetected",
+						"engine_name": "Sangfor",
+						"engine_update": "20261214",
+						"engine_version": "2.22.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SentinelOne": {
+						"category": "undetected",
+						"engine_name": "SentinelOne",
+						"engine_update": "20260924",
+						"engine_version": "7.8.0.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Skyhigh": {
+						"category": "undetected",
+						"engine_name": "Skyhigh",
+						"engine_update": "20261216",
+						"engine_version": "v2021.2.0+4045",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sophos": {
+						"category": "undetected",
+						"engine_name": "Sophos",
+						"engine_update": "20261217",
+						"engine_version": "3.7.2.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Symantec": {
+						"category": "undetected",
+						"engine_name": "Symantec",
+						"engine_update": "20261217",
+						"engine_version": "1.22.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SymantecMobileInsight": {
+						"category": "type-unsupported",
+						"engine_name": "SymantecMobileInsight",
+						"engine_update": "20260123",
+						"engine_version": "2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TACHYON": {
+						"category": "undetected",
+						"engine_name": "TACHYON",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tamiza": {
+						"category": "undetected",
+						"engine_name": "Tamiza",
+						"engine_update": "20261216",
+						"engine_version": "0.36.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tencent": {
+						"category": "undetected",
+						"engine_name": "Tencent",
+						"engine_update": "20261217",
+						"engine_version": "1.0.0.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trapmine": {
+						"category": "type-unsupported",
+						"engine_name": "Trapmine",
+						"engine_update": "20261208",
+						"engine_version": "4.0.19.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrellixENS": {
+						"category": "undetected",
+						"engine_name": "TrellixENS",
+						"engine_update": "20261216",
+						"engine_version": "6.0.6.653",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro": {
+						"category": "undetected",
+						"engine_name": "TrendMicro",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro-HouseCall": {
+						"category": "undetected",
+						"engine_name": "TrendMicro-HouseCall",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trustlook": {
+						"category": "undetected",
+						"engine_name": "Trustlook",
+						"engine_update": "20261217",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VBA32": {
+						"category": "undetected",
+						"engine_name": "VBA32",
+						"engine_update": "20261217",
+						"engine_version": "5.8.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VIPRE": {
+						"category": "undetected",
+						"engine_name": "VIPRE",
+						"engine_update": "20261216",
+						"engine_version": "6.0.0.35",
+						"method": "blacklist",
+						"result": null
+					},
+					"Varist": {
+						"category": "undetected",
+						"engine_name": "Varist",
+						"engine_update": "20261217",
+						"engine_version": "6.6.1.3",
+						"method": "blacklist",
+						"result": null
+					},
+					"ViRobot": {
+						"category": "undetected",
+						"engine_name": "ViRobot",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"VirIT": {
+						"category": "undetected",
+						"engine_name": "VirIT",
+						"engine_update": "20261216",
+						"engine_version": "9.5.1360",
+						"method": "blacklist",
+						"result": null
+					},
+					"Webroot": {
+						"category": "undetected",
+						"engine_name": "Webroot",
+						"engine_update": "20250227",
+						"engine_version": "1.9.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"Xcitium": {
+						"category": "undetected",
+						"engine_name": "Xcitium",
+						"engine_update": "20261217",
+						"engine_version": "39185",
+						"method": "blacklist",
+						"result": null
+					},
+					"Yandex": {
+						"category": "undetected",
+						"engine_name": "Yandex",
+						"engine_update": "20261217",
+						"engine_version": "5.5.2.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zillya": {
+						"category": "undetected",
+						"engine_name": "Zillya",
+						"engine_update": "20261216",
+						"engine_version": "2.0.0.5755",
+						"method": "blacklist",
+						"result": null
+					},
+					"ZoneAlarm": {
+						"category": "undetected",
+						"engine_name": "ZoneAlarm",
+						"engine_update": "20261216",
+						"engine_version": "6.29-121127822",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zoner": {
+						"category": "undetected",
+						"engine_name": "Zoner",
+						"engine_update": "20261217",
+						"engine_version": "2.2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"alibabacloud": {
+						"category": "undetected",
+						"engine_name": "alibabacloud",
+						"engine_update": "20250321",
+						"engine_version": "2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"huorong": {
+						"category": "undetected",
+						"engine_name": "huorong",
+						"engine_update": "20261216",
+						"engine_version": "99e3bbf:99e3bbf:2fcfcef:2fcfcef",
+						"method": "blacklist",
+						"result": null
+					}
+				},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 8,
+					"undetected": 65
+				},
+				"last_modification_date": 1797492521,
+				"last_submission_date": 1797492447,
+				"magic": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+				"magika": "XPI",
+				"md5": "42721f10e30eb38da2c063765e86eccd",
+				"meaningful_name": "addon.nvda-addon",
+				"names": [
+					"addon.nvda-addon"
+				],
+				"reputation": 0,
+				"sha1": "9f4dc1b994fd8abfade2f1ddcc80b8a73e3b6da3",
+				"sha256": "e4c81fa93806814bd41693f742608fbcd62b2420b7df70f49d7b392c8f937afa",
+				"size": 637924,
+				"ssdeep": "12288:F6dPFmkpYRGshS1y6ufeVr2MiSvsXT7ppNlc3J6VVkHD+3OsMW9t:FKjpsw1QGhHlUXJpN+J6kHD0dt",
+				"tags": [
+					"zip"
+				],
+				"times_submitted": 1,
+				"tlsh": "T178D42323DD2CA80EEEC69238C824DD9D72EC9746D068C16B715DD0A4DB5BFF88B75488",
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"trid": [
+					{
+						"file_type": "ZIP compressed archive",
+						"probability": 100
+					}
+				],
+				"type_description": "ZIP",
+				"type_extension": "zip",
+				"type_tag": "zip",
+				"type_tags": [
+					"compressed",
+					"zip"
+				],
+				"unique_sources": 1,
+				"vhash": "ad2a5506c7cf13150f9906c4d9982bbb"
+			}
+		]
+	}
+}
