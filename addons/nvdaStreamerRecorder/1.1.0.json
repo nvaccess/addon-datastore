@@ -1,0 +1,80 @@
+{
+	"addonId": "nvdaStreamerRecorder",
+	"displayName": "NVDA Streamer Video Recorder - Founded by Nguyen Van Khang",
+	"URL": "https://github.com/klmlt2008khang-hash/nvdaStreamerRecorder/releases/download/v1.1.0/nvdaStreamerRecorder-1.1.0.nvda-addon",
+	"description": "Professional screen and Streamer Webcam PiP video recording solution for NVDA with kernel-level NVDA speech exclusion (NVDA+V). Founded by Nguyen Van Khang — Support: k90421173@gmail.com.",
+	"sha256": "61823e0ab76732c4b4b585cdf6dd254ce98c795605905e8e8eb4d004b0139050",
+	"addonVersionName": "1.1.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 1,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2023,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 1
+	},
+	"channel": "stable",
+	"publisher": "Nguyễn Văn Khang",
+	"sourceURL": "https://github.com/klmlt2008khang-hash/nvdaStreamerRecorder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/klmlt2008khang-hash/nvdaStreamerRecorder",
+	"changelog": "- Version 1.1.0: Full FFmpeg 9.1+ DirectShow physical webcam detection (`[in#0]` parser + physical PnP camera priority + warmup framing analyzer), fixed Windows WASAPI Process Loopback `AUDCLNT_E_INVALID_STREAM_FLAG` (`0x88890021`) so 100% of PC/video stereo audio records cleanly with 0% NVDA speech, and added real-time WASAPI per-PID session peak + `speech.pre_speech` tracking for all synths (including Google TTS).\n- Version 1.0.5: Added official support email (k90421173@gmail.com) and certified Red Founder Seal in Help & Documentation.\n- Version 1.0.4: Official Edition founded by Nguyen Van Khang.\n- Version 1.0.3: Full FFmpeg 8/9+ compatibility and instant audio pipe priming.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798154719000,
+	"translations": [
+		{
+			"language": "vi",
+			"displayName": "NVDA Streamer Video Recorder — Sáng lập bởi Nguyễn Văn Khang",
+			"description": "Giải pháp quay video màn hình và góc Webcam Streamer chuyên nghiệp dành cho người dùng NVDA, tích hợp công nghệ tách sạch tiếng đọc màn hình khỏi bản ghi (NVDA+V). Do Nguyễn Văn Khang sáng lập và định hướng phát triển."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/61823e0ab76732c4b4b585cdf6dd254ce98c795605905e8e8eb4d004b0139050",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "61823e0ab76732c4b4b585cdf6dd254ce98c795605905e8e8eb4d004b0139050",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0020181c1d140000",
+					"raw_md5": "651e1cae558040e4549aa7d0f0f6d806"
+				},
+				"first_submission_date": 1798154724,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798154725,
+				"last_submission_date": 1798154724,
+				"md5": "8a5741f6c73833a421e2da723597ea8f",
+				"names": [],
+				"reputation": 0,
+				"sha1": "b37efa4a2dbd6e62592573445cf983bc2dca7990",
+				"sha256": "61823e0ab76732c4b4b585cdf6dd254ce98c795605905e8e8eb4d004b0139050",
+				"size": 62180,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
