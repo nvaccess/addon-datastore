@@ -1,0 +1,31 @@
+{
+	"addonId": "razerSynapseAccess",
+	"displayName": "Razer Synapse Access",
+	"URL": "https://github.com/teddyborislavova1999-hue/razerSynapseAccess/releases/download/v0.5.1/RazerSynapseAccess-0.5.1.nvda-addon",
+	"description": "Makes Razer Synapse 4 easier to use with NVDA: starts Synapse in focus mode, keeps sliders in focus mode, lets you label unnamed controls, finds unlabeled controls, and saves an accessibility inventory of the Synapse window. Command layer: NVDA+Shift+R inside Synapse, then H for help.",
+	"sha256": "6b2ed5e7b31e5b957a8f5db9efdd06b16528190e95e024212bdf43643805eff2",
+	"addonVersionName": "0.5.1",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 5,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 2,
+		"patch": 0
+	},
+	"channel": "beta",
+	"publisher": "Teddy",
+	"sourceURL": "https://github.com/teddyborislavova1999-hue/razerSynapseAccess",
+	"license": "GPL v2",
+	"changelog": "0.5.1: corrected the last tested NVDA version metadata. 0.5.0: Bulgarian and Turkish interface and documentation translations. 0.4.0: automatic labels for Synapse icon buttons, toggle switches, sliders and dropdowns (reverse engineered from Synapse code); Alt+5/Alt+6 move through all controls including ones Tab cannot reach; Alt+7 presses or toggles. 0.3.0: sliders and spin buttons in Synapse can be changed with arrows, Page Up/Down, Home/End; value is read back and announced, with Chromium fallbacks when Synapse ignores keys. 0.2.3: Alt+1 to Alt+4 for labeling and unnamed-control navigation inside Synapse. 0.2.2: battery shortcut moved to NVDA+Alt+Shift+B. 0.2.1: direct shortcuts for every command. Battery status from anywhere (NVDA+Control+Shift+B), read from Synapse 4 own tray log. Battery diagnostics report. 0.1.0: focus mode handling, custom labels, unnamed control finder, inventory.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798088285000,
+	"translations": []
+}
