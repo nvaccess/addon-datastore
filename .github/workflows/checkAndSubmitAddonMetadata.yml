@@ -416,8 +416,8 @@ jobs:
       - name: Confirm NV Access approval
         run: echo "Manual approval performed from NV Access review group"
   passesManualReview:
-    needs: [requireSecurityManualApproval, requireSubmitterManualApproval, requireSubmitterManualApproval2, requireNvAccessManualApproval, commitScanResults, createPullRequest]
-    if: ${{ always() && (needs.createPullRequest.result == 'success') && (needs.commitScanResults.result == 'success' || needs.commitScanResults.result == 'skipped') && (needs.requireSecurityManualApproval.result == 'success' || needs.requireSecurityManualApproval.result == 'skipped') && (needs.requireSubmitterManualApproval.result == 'success' || needs.requireSubmitterManualApproval.result == 'skipped') && (needs.requireSubmitterManualApproval2.result == 'success' || needs.requireSubmitterManualApproval2.result == 'skipped') && (needs.requireNvAccessManualApproval.result == 'success' || needs.requireNvAccessManualApproval.result == 'skipped') }}
+    needs: [requireSecurityManualApproval, requireSubmitterManualApproval, requireNvAccessManualApproval, commitScanResults, createPullRequest]
+    if: ${{ always() && (needs.createPullRequest.result == 'success') && (needs.commitScanResults.result == 'success' || needs.commitScanResults.result == 'skipped') && (needs.requireSecurityManualApproval.result == 'success' || needs.requireSecurityManualApproval.result == 'skipped') && (needs.requireSubmitterManualApproval.result == 'success' || needs.requireSubmitterManualApproval.result == 'skipped') && (needs.requireNvAccessManualApproval.result == 'success' || needs.requireNvAccessManualApproval.result == 'skipped') }}
     runs-on: ubuntu-latest
     steps:
       - name: Confirm manual review passed
