@@ -1,0 +1,39 @@
+{
+	"addonId": "espeakAdvanced",
+	"displayName": "eSpeak NG Advanced",
+	"URL": "https://github.com/animeshahilya/espeak-ng/releases/download/nvda-1.3.1/espeakAdvanced-1.3.1.nvda-addon",
+	"description": "The eSpeak NG Advanced fork as an NVDA voice: the engine and voice data of the eSpeak NG Advanced Android app, with its pronunciation fixes for Indian languages and its newer upstream eSpeak NG fixes.\nOn 64-bit NVDA it can also read chosen languages with its own natural voices, downloaded from its settings.\nIt works like NVDA's built-in eSpeak NG, which stays available beside it, unchanged.",
+	"sha256": "311c16b506256ef916fb5dba8f2e93215c6b98a53fcdebb63985179e0b913e43",
+	"addonVersionName": "1.3.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 3,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "animeshahilya",
+	"sourceURL": "https://github.com/animeshahilya/espeak-ng",
+	"license": "GPL v3",
+	"homepage": "https://github.com/animeshahilya/espeak-ng/tree/android/nvda-addon",
+	"changelog": "NVDA's Speech settings open again while eSpeak NG Advanced is on. In versions 1.2.0 and 1.3.0 the page failed, and NVDA's settings could then not be opened or saved.\nNatural voices you already have now really update by themselves. You can turn this off in the natural voices settings.\nThe natural voices settings are in three groups and easier to follow, and deleting a voice asks first.\nNVDA no longer freezes when you use the natural voices settings during a download, and a download that fails no longer deletes the voice you had.\nSpeech no longer waits while another voice loads.\nNatural voices no longer cut off, garble or click in some sentences.\nRead Hinglish and Pause before phrases now also work in 32-bit NVDA.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-3.0.html",
+	"submissionTime": 1798092741000,
+	"translations": [
+		{
+			"language": "hi",
+			"displayName": "eSpeak NG Advanced",
+			"description": "eSpeak NG Advanced, NVDA की एक आवाज़ के रूप में: eSpeak NG Advanced Android ऐप का इंजन और डेटा, भारतीय भाषाओं के उच्चारण में सुधार और नए eSpeak NG के सुधारों के साथ।\n64-बिट NVDA पर यह चुनी हुई भाषाएँ अपनी नेचुरल आवाज़ों में भी पढ़ सकता है, जो इसकी सेटिंग से डाउनलोड होती हैं।\nयह NVDA के अपने eSpeak NG की तरह काम करता है, जो बिना बदले इसके साथ उपलब्ध रहता है।",
+			"changelog": "NVDA's Speech settings open again while eSpeak NG Advanced is on. In versions 1.2.0 and 1.3.0 the page failed, and NVDA's settings could then not be opened or saved.\nNatural voices you already have now really update by themselves. You can turn this off in the natural voices settings.\nThe natural voices settings are in three groups and easier to follow, and deleting a voice asks first.\nNVDA no longer freezes when you use the natural voices settings during a download, and a download that fails no longer deletes the voice you had.\nSpeech no longer waits while another voice loads.\nNatural voices no longer cut off, garble or click in some sentences.\nRead Hinglish and Pause before phrases now also work in 32-bit NVDA."
+		}
+	]
+}
