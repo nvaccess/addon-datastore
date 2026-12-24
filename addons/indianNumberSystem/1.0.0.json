@@ -1,0 +1,32 @@
+{
+	"addonId": "indianNumberSystem",
+	"displayName": "Indian Number System",
+	"URL": "https://github.com/rameshpatil7721/indianNumberSystem-NVDA-Addon/releases/download/v1.0.0/indianNumberSystem-1.0.0.nvda-addon",
+	"description": "This add-on helps NVDA read numbers in Indian number formats and makes phone numbers, OTPs and other number-based information easier to understand. It provides four reading modes:\n\nSmart Indian: Keeps NVDA's normal reading for numbers with up to 5 digits. Numbers with 6 to 12 digits are read using Indian grouping such as Lakh and Crore. Numbers longer than 12 digits are read digit by digit. It can also identify phone numbers and other identifiers.\nContext-aware reading: When enabled, words such as OTP, PIN, mobile or account number near a number help the add-on read that number digit by digit. You can edit the list of context words in settings.\nExcel reading: When enabled, the add-on checks the column heading in Excel. If the heading contains a word such as Mobile or Contact, the number in that column is read digit by digit.\nFull Indian: Reads numbers with 6 to 20 digits using Indian units, from Thousand, Lakh and Crore to Arab, Kharab, Neel, Padma, Shankh and Mahashankh. Numbers longer than 20 digits are read digit by digit.\nDigit / Identifier: Reads numbers digit by digit. Useful for phone numbers, OTPs, PINs and other identifiers.\nNVDA Default: Uses NVDA's original number reading without add-on conversion.\n\nUse the add-on settings to choose a mode and configure the available context, alphanumeric and Excel header options. You can change the reading mode using the shortcut listed under NVDA Input Gestures. The default shortcut is NVDA+Ctrl+Shift+F.",
+	"sha256": "868dbf887c52f18498862f679d51b61a67fd5388a9dac68e05161c5e4d6085ab",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Ramesh Patil <rameshpatil.rp019@gmail.com>",
+	"sourceURL": "https://github.com/rameshpatil7721/indianNumberSystem-NVDA-Addon",
+	"license": "GPL v2",
+	"homepage": "https://github.com/rameshpatil7721/indianNumberSystem-NVDA-Addon",
+	"changelog": "Initial release of Indian Number System NVDA add-on. Includes Smart Indian, Full Indian, Digit / Identifier and NVDA Default reading modes, with context-aware and Excel column heading support.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798091524000,
+	"translations": []
+}
