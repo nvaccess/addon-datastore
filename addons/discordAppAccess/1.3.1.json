@@ -1,0 +1,843 @@
+{
+	"addonId": "discordAppAccess",
+	"displayName": "Discord App Access",
+	"URL": "https://github.com/Naxedim/DiscordAppAccess/releases/download/v1.3.1/discordAppAccess-1.3.1.nvda-addon",
+	"description": "Makes both Discord desktop apps easier to use with NVDA, in every Discord language: the new app written in Rust (Phoenix) and the older app.\n- New app (Phoenix): browse mode, as on a web page and in the older app: the arrows read the window, quick navigation keys work (H for each message, D for regions, B, K, E, F...), NVDA+F7 lists the elements, Enter activates, Shift with the arrows selects text.\n- New app: the page follows Discord without delay, when you switch channels and when new messages arrive.\n- New app: the inbox, settings, Soundboard and screen share are dialogs with the same headings and regions as Discord in a web browser.\n- New app: microphone and sound are switches (X key), as in the older app; Ctrl+Shift+M and Ctrl+Shift+D say what changed. Applications key: the menu of the element you are on; the arrows no longer get stuck on menu checkboxes.\n- New app: spelling with the Windows spell checker, in your language (this app does not report errors to NVDA): a sound when you type a misspelled word, NVDA+alt+f lists the errors of the field, and the Applications key on a misspelled word offers corrections.\n- Older app: context menus (Applications key on a person, a channel or a message): each option is read in full, and an option that opens a submenu is announced as such.\n- Older app: user volume in a menu: left and right arrows adjust it, up and down arrows move to the other options.\n- Older app: if Discord drops the focus on the page while a menu is open, the focus goes back to the last option (NVDA+alt+m does it by hand).\n- Older app: the server list switches to focus mode by itself: one server per line.\n- Both apps: the camera, screen share and activity buttons say what they do.\n- NVDA+alt+r: writes a report on the current element, to help fix a problem.\n- Once a day, looks for a new version on GitHub and asks: install now, tomorrow or in 7 days (not when installed from the Add-on Store).\n- Works alongside the Discord Message Hotkeys add-on.",
+	"sha256": "26bd082ed27477006064902a8838ee3eb9a83009ccc3c7661afbe666b8dee03a",
+	"addonVersionName": "1.3.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 3,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Naxedim",
+	"sourceURL": "https://github.com/Naxedim/DiscordAppAccess",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Naxedim/DiscordAppAccess",
+	"licenseURL": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+	"submissionTime": 1797286689000,
+	"translations": [
+		{
+			"language": "es",
+			"displayName": "Discord App Access",
+			"description": "Hace que las dos aplicaciones de escritorio de Discord sean más fáciles de usar con NVDA, en todos los idiomas de Discord: la nueva, escrita en Rust (Phoenix), y la antigua.\n- Aplicación nueva (Phoenix): modo exploración, como en una página web y en la aplicación antigua: las flechas leen la ventana, funcionan las teclas de navegación rápida (H para cada mensaje, D para las regiones, B, K, E, F...), NVDA+F7 enumera los elementos, Intro activa, Mayús con las flechas selecciona texto.\n- Aplicación nueva: la página sigue a Discord sin esperar, al cambiar de canal y cuando llegan mensajes nuevos.\n- Aplicación nueva: la bandeja de entrada, los ajustes, la Soundboard y compartir pantalla son cuadros de diálogo con los mismos títulos y regiones que Discord en un navegador web.\n- Aplicación nueva: el micrófono y el sonido son interruptores (tecla X), como en la antigua; Ctrl+Mayús+M y Ctrl+Mayús+D dicen lo que ha cambiado. Tecla Aplicaciones: el menú del elemento en el que estás; las flechas ya no se quedan atascadas en las casillas de los menús.\n- Aplicación nueva: ortografía con el corrector de Windows, en tu idioma (esta aplicación no comunica los errores a NVDA): un sonido cuando escribes una palabra mal escrita, NVDA+alt+f enumera los errores del campo, y la tecla Aplicaciones sobre una palabra mal escrita ofrece correcciones.\n- Aplicación antigua: menús contextuales (tecla Aplicaciones sobre una persona, un canal o un mensaje): cada opción se lee completa, y una opción que abre un submenú se anuncia como tal.\n- Aplicación antigua: volumen de un usuario en un menú: las flechas izquierda y derecha lo ajustan, arriba y abajo pasan a las demás opciones.\n- Aplicación antigua: si Discord deja el foco en la página mientras un menú está abierto, el foco vuelve a la última opción (NVDA+alt+m lo hace a mano).\n- Aplicación antigua: la lista de servidores pasa sola a modo foco: un servidor por línea.\n- Las dos aplicaciones: los botones de cámara, compartir pantalla y actividad dicen lo que hacen.\n- NVDA+alt+r: escribe un informe sobre el elemento actual, para ayudar a corregir un problema.\n- Una vez al día, busca una nueva versión en GitHub y pregunta: instalar ahora, mañana o en 7 días (no si se instaló desde la Tienda de complementos).\n- Funciona junto con el complemento Discord Message Hotkeys."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "Discord App Access",
+			"description": "让 Discord 的两个桌面应用都更易于配合 NVDA 使用，支持 Discord 的所有语言：用 Rust 编写的新应用 (Phoenix) 和旧应用。\n- 新应用 (Phoenix)：浏览模式，与网页和旧应用相同：方向键朗读窗口，快速导航键可用（H 跳到每条消息，D 跳到区域，B、K、E、F 等），NVDA+F7 列出元素，Enter 激活，Shift 加方向键选择文本。\n- 新应用：切换频道和收到新消息时，页面会立即跟随 Discord。\n- 新应用：收件箱、设置、Soundboard 和屏幕共享都是对话框，标题和区域与网页浏览器中的 Discord 相同。\n- 新应用：麦克风和声音与旧应用一样是开关（X 键）；Ctrl+Shift+M 和 Ctrl+Shift+D 会说明发生了什么变化。应用程序键：所在元素的菜单；方向键不再卡在菜单的复选框上。\n- 新应用：使用 Windows 拼写检查器检查您所用语言的拼写（此应用不会向 NVDA 报告错误）：输入拼错的单词时会有提示音，NVDA+alt+f 列出输入框中的错误，在拼错的单词上按应用程序键会提供更正建议。\n- 旧应用：上下文菜单（在用户、频道或消息上按应用程序键）：完整朗读每个选项，打开子菜单的选项会报告为子菜单。\n- 旧应用：菜单中的用户音量：左右方向键调节音量，上下方向键移到其他选项。\n- 旧应用：如果菜单打开时 Discord 把焦点丢到页面上，焦点会回到最后一个选项（也可用 NVDA+alt+m 手动返回）。\n- 旧应用：服务器列表会自动切换到焦点模式：每行一个服务器。\n- 两个应用：摄像头、屏幕共享和活动按钮会说明自己的作用。\n- NVDA+alt+r：写入当前元素的报告，帮助修复问题。\n- 每天在 GitHub 上检查一次新版本并询问：立即安装、明天或 7 天后（从插件商店安装时不检查）。\n- 可与 Discord Message Hotkeys 插件同时使用。"
+		},
+		{
+			"language": "ja",
+			"displayName": "Discord App Access",
+			"description": "NVDA で Discord の 2 つのデスクトップアプリを使いやすくします。Discord のすべての言語で動作します。Rust で書かれた新しいアプリ (Phoenix) と、従来のアプリの両方に対応します。\n- 新しいアプリ (Phoenix): Web ページや従来のアプリと同じブラウズモード: 矢印キーでウィンドウを読み、クイックナビゲーションキーが使えます (H でメッセージごと、D でリージョン、B、K、E、F など)。NVDA+F7 で要素を一覧表示し、Enter で実行し、Shift と矢印キーでテキストを選択します。\n- 新しいアプリ: ページは、チャンネルを切り替えたときや新しいメッセージが届いたときに、遅れずに Discord に追従します。\n- 新しいアプリ: 受信トレイ、設定、Soundboard、画面共有は、Web ブラウザーの Discord と同じ見出しとリージョンを持つダイアログです。\n- 新しいアプリ: マイクと音声は従来のアプリと同じくスイッチ (X キー) で、Ctrl+Shift+M と Ctrl+Shift+D で変更内容を読み上げます。アプリケーションキー: いま選んでいる要素のメニュー。矢印キーがメニューのチェックボックスで止まることはなくなりました。\n- 新しいアプリ: Windows のスペルチェックによるスペル確認、お使いの言語で (このアプリは誤りを NVDA に通知しません): 綴りの誤った単語を入力すると音が鳴り、NVDA+alt+f で入力欄の誤りを一覧表示し、綴りの誤った単語の上でアプリケーションキーを押すと修正候補を表示します。\n- 従来のアプリ: コンテキストメニュー (人、チャンネル、メッセージの上でアプリケーションキー): 各項目を最後まで読み上げ、サブメニューを開く項目はサブメニューとして伝えます。\n- 従来のアプリ: メニュー内のユーザー音量: 左右の矢印で調整し、上下の矢印でほかの項目に移動します。\n- 従来のアプリ: メニューが開いたまま Discord がフォーカスをページに落とした場合、フォーカスは最後の項目に戻ります (NVDA+alt+m で手動でも戻せます)。\n- 従来のアプリ: サーバー一覧では自動的にフォーカスモードになり、1 行に 1 つのサーバーが表示されます。\n- 両方のアプリ: カメラ、画面共有、アクティビティのボタンが何をするかを読み上げます。\n- NVDA+alt+r: 問題の修正に役立つよう、現在の要素のレポートを書き込みます。\n- 1 日に 1 回 GitHub で新しいバージョンを確認し、今すぐインストール、明日、7 日後のどれにするかを尋ねます (アドオンストアからインストールした場合は除く)。\n- Discord Message Hotkeys アドオンと一緒に動作します。"
+		},
+		{
+			"language": "ro",
+			"displayName": "Discord App Access",
+			"description": "Face ambele aplicații desktop Discord mai ușor de folosit cu NVDA, în toate limbile Discord: cea nouă, scrisă în Rust (Phoenix), și cea veche.\n- Aplicația nouă (Phoenix): modul de navigare, ca pe o pagină web și în aplicația veche: săgețile citesc fereastra, tastele de navigare rapidă funcționează (H pentru fiecare mesaj, D pentru regiuni, B, K, E, F...), NVDA+F7 listează elementele, Enter activează, Shift cu săgețile selectează textul.\n- Aplicația nouă: pagina urmărește Discord fără întârziere, la schimbarea canalului și la sosirea mesajelor noi.\n- Aplicația nouă: căsuța de primire, setările, Soundboard și partajarea ecranului sunt casete de dialog cu aceleași titluri și regiuni ca Discord într-un browser web.\n- Aplicația nouă: microfonul și sunetul sunt comutatoare (tasta X), ca în aplicația veche; Ctrl+Shift+M și Ctrl+Shift+D spun ce s-a schimbat. Tasta Aplicații: meniul elementului pe care vă aflați; săgețile nu mai rămân blocate pe casetele de selectare din meniuri.\n- Aplicația nouă: ortografie cu verificatorul ortografic Windows, în limba dvs. (această aplicație nu raportează greșelile către NVDA): un sunet când tastați un cuvânt greșit, NVDA+alt+f listează greșelile câmpului, iar tasta Aplicații pe un cuvânt greșit oferă corecturi.\n- Aplicația veche: meniuri contextuale (tasta Aplicații pe o persoană, un canal sau un mesaj): fiecare opțiune este citită complet, iar o opțiune care deschide un submeniu este anunțată ca atare.\n- Aplicația veche: volumul unui utilizator într-un meniu: săgețile stânga și dreapta îl reglează, sus și jos trec la celelalte opțiuni.\n- Aplicația veche: dacă Discord lasă focusul pe pagină cât timp un meniu este deschis, focusul revine la ultima opțiune (NVDA+alt+m face asta manual).\n- Aplicația veche: lista de servere trece singură în modul focus: un server pe linie.\n- Ambele aplicații: butoanele de cameră, partajare ecran și activitate spun ce fac.\n- NVDA+alt+r: scrie un raport despre elementul curent, pentru a ajuta la corectarea unei probleme.\n- O dată pe zi caută o versiune nouă pe GitHub și întreabă: instalează acum, mâine sau peste 7 zile (nu când a fost instalat din Magazinul de suplimente).\n- Funcționează împreună cu suplimentul Discord Message Hotkeys."
+		},
+		{
+			"language": "id",
+			"displayName": "Discord App Access",
+			"description": "Membuat kedua aplikasi desktop Discord lebih mudah digunakan dengan NVDA, dalam semua bahasa Discord: aplikasi baru yang ditulis dengan Rust (Phoenix) dan aplikasi lama.\n- Aplikasi baru (Phoenix): mode penjelajahan, seperti di halaman web dan di aplikasi lama: panah membaca jendela, tombol navigasi cepat berfungsi (H untuk setiap pesan, D untuk wilayah, B, K, E, F...), NVDA+F7 mendaftar elemen, Enter mengaktifkan, Shift dengan panah memilih teks.\n- Aplikasi baru: halaman mengikuti Discord tanpa jeda, saat berpindah saluran dan saat pesan baru masuk.\n- Aplikasi baru: kotak masuk, pengaturan, Soundboard, dan berbagi layar adalah dialog dengan judul dan wilayah yang sama seperti Discord di peramban web.\n- Aplikasi baru: mikrofon dan suara adalah sakelar (tombol X), seperti di aplikasi lama; Ctrl+Shift+M dan Ctrl+Shift+D menyebutkan apa yang berubah. Tombol Aplikasi: menu elemen tempat Anda berada; panah tidak lagi tersangkut di kotak centang menu.\n- Aplikasi baru: ejaan dengan pemeriksa ejaan Windows, dalam bahasa Anda (aplikasi ini tidak melaporkan kesalahan ke NVDA): terdengar suara saat Anda mengetik kata yang salah eja, NVDA+alt+f mendaftar kesalahan di kolom, dan tombol Aplikasi pada kata yang salah eja menawarkan perbaikan.\n- Aplikasi lama: menu konteks (tombol Aplikasi pada orang, saluran, atau pesan): setiap opsi dibaca lengkap, dan opsi yang membuka submenu diumumkan sebagai submenu.\n- Aplikasi lama: volume pengguna di menu: panah kiri dan kanan mengaturnya, panah atas dan bawah berpindah ke opsi lain.\n- Aplikasi lama: jika Discord menjatuhkan fokus ke halaman saat menu terbuka, fokus kembali ke opsi terakhir (NVDA+alt+m melakukannya secara manual).\n- Aplikasi lama: daftar server beralih sendiri ke mode fokus: satu server per baris.\n- Kedua aplikasi: tombol kamera, berbagi layar, dan aktivitas menyebutkan fungsinya.\n- NVDA+alt+r: menulis laporan tentang elemen saat ini, untuk membantu memperbaiki masalah.\n- Sekali sehari mencari versi baru di GitHub dan bertanya: pasang sekarang, besok, atau dalam 7 hari (tidak jika dipasang dari Toko Add-on).\n- Bekerja bersama add-on Discord Message Hotkeys."
+		},
+		{
+			"language": "it",
+			"displayName": "Discord App Access",
+			"description": "Rende entrambe le app desktop di Discord più facili da usare con NVDA, in tutte le lingue di Discord: la nuova, scritta in Rust (Phoenix), e quella vecchia.\n- App nuova (Phoenix): modalità navigazione, come in una pagina web e nell'app vecchia: le frecce leggono la finestra, i tasti di navigazione rapida funzionano (H per ogni messaggio, D per le regioni, B, K, E, F...), NVDA+F7 elenca gli elementi, Invio attiva, Maiusc con le frecce seleziona il testo.\n- App nuova: la pagina segue Discord senza attese, quando si cambia canale e quando arrivano nuovi messaggi.\n- App nuova: la posta in arrivo, le impostazioni, la Soundboard e la condivisione dello schermo sono finestre di dialogo con gli stessi titoli e le stesse regioni di Discord in un browser web.\n- App nuova: microfono e audio sono interruttori (tasto X), come nell'app vecchia; Ctrl+Maiusc+M e Ctrl+Maiusc+D dicono cosa è cambiato. Tasto Applicazioni: il menu dell'elemento su cui ci si trova; le frecce non restano più bloccate sulle caselle dei menu.\n- App nuova: ortografia con il controllo ortografico di Windows, nella tua lingua (questa app non segnala gli errori a NVDA): un suono quando scrivi una parola sbagliata, NVDA+alt+f elenca gli errori del campo, e il tasto Applicazioni su una parola sbagliata propone le correzioni.\n- App vecchia: menu contestuali (tasto Applicazioni su una persona, un canale o un messaggio): ogni opzione viene letta per intero, e un'opzione che apre un sottomenu viene annunciata come tale.\n- App vecchia: volume di un utente in un menu: le frecce sinistra e destra lo regolano, su e giù passano alle altre opzioni.\n- App vecchia: se Discord lascia il focus sulla pagina mentre un menu è aperto, il focus torna all'ultima opzione (NVDA+alt+m lo fa a mano).\n- App vecchia: L'elenco dei server passa da solo alla modalità focus: un server per riga.\n- Entrambe le app: I pulsanti fotocamera, condivisione schermo e attività dicono cosa fanno.\n- NVDA+alt+r: scrive un rapporto sull'elemento corrente, per aiutare a correggere un problema.\n- Una volta al giorno cerca una nuova versione su GitHub e chiede: installa ora, domani o tra 7 giorni (non se installato dallo Store dei componenti aggiuntivi).\n- Funziona insieme al componente aggiuntivo Discord Message Hotkeys."
+		},
+		{
+			"language": "th",
+			"displayName": "Discord App Access",
+			"description": "ทำให้แอป Discord บนเดสก์ท็อปทั้งสองแอปใช้งานกับ NVDA ได้ง่ายขึ้น ในทุกภาษาของ Discord: แอปใหม่ที่เขียนด้วย Rust (Phoenix) และแอปเก่า\n- แอปใหม่ (Phoenix): โหมดเรียกดู เหมือนในหน้าเว็บและในแอปเก่า: ลูกศรอ่านหน้าต่าง ปุ่มนำทางด่วนใช้งานได้ (H สำหรับแต่ละข้อความ, D สำหรับภูมิภาค, B, K, E, F...) NVDA+F7 แสดงรายการองค์ประกอบ Enter เปิดใช้งาน และ Shift กับลูกศรเลือกข้อความ\n- แอปใหม่: หน้าจะติดตาม Discord โดยไม่ล่าช้า เมื่อเปลี่ยนช่องและเมื่อมีข้อความใหม่เข้ามา\n- แอปใหม่: กล่องจดหมายเข้า การตั้งค่า Soundboard และการแชร์หน้าจอเป็นกล่องโต้ตอบที่มีหัวเรื่องและภูมิภาคเหมือนกับ Discord ในเว็บเบราว์เซอร์\n- แอปใหม่: ไมโครโฟนและเสียงเป็นสวิตช์ (ปุ่ม X) เหมือนในแอปเก่า Ctrl+Shift+M และ Ctrl+Shift+D บอกว่าอะไรเปลี่ยนไป ปุ่มแอปพลิเคชัน: เมนูขององค์ประกอบที่คุณอยู่ ลูกศรจะไม่ติดอยู่ที่ช่องทำเครื่องหมายในเมนูอีกต่อไป\n- แอปใหม่: การสะกดด้วยตัวตรวจการสะกดของ Windows ในภาษาของคุณ (แอปนี้ไม่รายงานข้อผิดพลาดให้ NVDA): มีเสียงเมื่อคุณพิมพ์คำที่สะกดผิด NVDA+alt+f แสดงรายการข้อผิดพลาดของช่อง และปุ่มแอปพลิเคชันบนคำที่สะกดผิดจะเสนอการแก้ไข\n- แอปเก่า: เมนูบริบท (ปุ่มแอปพลิเคชันบนบุคคล ช่อง หรือข้อความ): อ่านแต่ละตัวเลือกครบถ้วน และตัวเลือกที่เปิดเมนูย่อยจะแจ้งว่าเป็นเมนูย่อย\n- แอปเก่า: ระดับเสียงของผู้ใช้ในเมนู: ลูกศรซ้ายและขวาใช้ปรับ ลูกศรขึ้นและลงใช้ไปยังตัวเลือกอื่น\n- แอปเก่า: หาก Discord ทิ้งโฟกัสไว้ที่หน้าเว็บขณะที่เมนูยังเปิดอยู่ โฟกัสจะกลับไปที่ตัวเลือกล่าสุด (NVDA+alt+m ทำได้ด้วยตนเอง)\n- แอปเก่า: รายการเซิร์ฟเวอร์จะเปลี่ยนเป็นโหมดโฟกัสเอง: หนึ่งเซิร์ฟเวอร์ต่อหนึ่งบรรทัด\n- ทั้งสองแอป: ปุ่มกล้อง แชร์หน้าจอ และกิจกรรม จะบอกว่าทำอะไร\n- NVDA+alt+r: เขียนรายงานเกี่ยวกับองค์ประกอบปัจจุบัน เพื่อช่วยแก้ปัญหา\n- วันละครั้ง จะตรวจหารุ่นใหม่บน GitHub และถามว่า ติดตั้งทันที พรุ่งนี้ หรืออีก 7 วัน (ยกเว้นเมื่อติดตั้งจากร้านค้าส่วนเสริม)\n- ทำงานร่วมกับส่วนเสริม Discord Message Hotkeys ได้"
+		},
+		{
+			"language": "da",
+			"displayName": "Discord App Access",
+			"description": "Gør begge Discords skrivebordsapps lettere at bruge med NVDA, på alle Discords sprog: den nye, skrevet i Rust (Phoenix), og den ældre.\n- Ny app (Phoenix): gennemsynstilstand, som på en webside og i den ældre app: pilene læser vinduet, de hurtige navigationstaster virker (H for hver besked, D for områder, B, K, E, F...), NVDA+F7 viser elementerne på en liste, Enter aktiverer, Skift med pilene markerer tekst.\n- Ny app: siden følger Discord uden forsinkelse, når du skifter kanal, og når nye beskeder kommer.\n- Ny app: indbakken, indstillingerne, Soundboard og skærmdeling er dialogbokse med de samme overskrifter og områder som Discord i en webbrowser.\n- Ny app: mikrofon og lyd er kontakter (tasten X), som i den ældre app; Ctrl+Skift+M og Ctrl+Skift+D siger, hvad der er ændret. Programtasten: menuen for det element, du står på; pilene hænger ikke længere fast på afkrydsningsfelterne i menuerne.\n- Ny app: stavning med Windows' stavekontrol, på dit sprog (denne app melder ikke fejl til NVDA): en lyd, når du skriver et forkert stavet ord, NVDA+alt+f viser feltets fejl på en liste, og Programtasten på et forkert stavet ord tilbyder rettelser.\n- Ældre app: genvejsmenuer (Programtasten på en person, en kanal eller en besked): hver indstilling læses helt, og en indstilling, der åbner en undermenu, annonceres som sådan.\n- Ældre app: brugerlydstyrke i en menu: venstre og højre pil justerer den, op og ned pil går til de andre indstillinger.\n- Ældre app: hvis Discord taber fokus på siden, mens en menu er åben, går fokus tilbage til den sidste indstilling (NVDA+alt+m gør det manuelt).\n- Ældre app: serverlisten skifter selv til fokustilstand: én server pr. linje.\n- Begge apps: knapperne til kamera, skærmdeling og aktivitet siger, hvad de gør.\n- NVDA+alt+r: skriver en rapport om det aktuelle element for at hjælpe med at rette et problem.\n- Søger en gang om dagen efter en ny version på GitHub og spørger: installer nu, i morgen eller om 7 dage (ikke når tilføjelsen er installeret fra tilføjelsesbutikken).\n- Virker sammen med tilføjelsen Discord Message Hotkeys."
+		},
+		{
+			"language": "bg",
+			"displayName": "Discord App Access",
+			"description": "Улеснява използването на двете настолни приложения на Discord с NVDA, на всички езици на Discord: новото, написано на Rust (Phoenix), и старото.\n- Ново приложение (Phoenix): режим на преглед, както в уеб страница и в старото приложение: стрелките четат прозореца, клавишите за бърза навигация работят (H за всяко съобщение, D за регионите, B, K, E, F...), NVDA+F7 изброява елементите, Enter активира, Shift със стрелките избира текст.\n- Ново приложение: страницата следва Discord без забавяне, при смяна на канала и при пристигане на нови съобщения.\n- Ново приложение: входящите, настройките, Soundboard и споделянето на екрана са диалогови прозорци със същите заглавия и региони като Discord в уеб браузър.\n- Ново приложение: микрофонът и звукът са превключватели (клавиш X), както в старото приложение; Ctrl+Shift+M и Ctrl+Shift+D казват какво се е променило. Клавиш Приложения: менюто на елемента, на който се намирате; стрелките вече не заседават върху квадратчетата в менютата.\n- Ново приложение: правопис с проверката на правописа на Windows, на вашия език (това приложение не съобщава грешките на NVDA): звук, когато въведете дума с грешка, NVDA+alt+f изброява грешките в полето, а клавишът Приложения върху дума с грешка предлага поправки.\n- Старо приложение: контекстни менюта (клавиш Приложения върху човек, канал или съобщение): всяка опция се прочита изцяло, а опция, която отваря подменю, се обявява като такава.\n- Старо приложение: сила на звука на потребител в меню: стрелките наляво и надясно я настройват, нагоре и надолу преминават към другите опции.\n- Старо приложение: ако Discord изпусне фокуса върху страницата, докато меню е отворено, фокусът се връща на последната опция (NVDA+alt+m го прави ръчно).\n- Старо приложение: списъкът със сървъри сам минава в режим на фокус: един сървър на ред.\n- И двете приложения: бутоните за камера, споделяне на екрана и активност казват какво правят.\n- NVDA+alt+r: записва отчет за текущия елемент, за да помогне за отстраняване на проблем.\n- Веднъж на ден търси нова версия в GitHub и пита: инсталиране сега, утре или след 7 дни (не и при инсталиране от магазина за добавки).\n- Работи заедно с добавката Discord Message Hotkeys."
+		},
+		{
+			"language": "hr",
+			"displayName": "Discord App Access",
+			"description": "Olakšava korištenje obiju Discordovih aplikacija za računalo uz NVDA, na svim jezicima Discorda: nove, napisane u Rustu (Phoenix), i starije.\n- Nova aplikacija (Phoenix): način pregledavanja, kao na web-stranici i u starijoj aplikaciji: strelice čitaju prozor, tipke za brzu navigaciju rade (H za svaku poruku, D za regije, B, K, E, F...), NVDA+F7 navodi elemente, Enter aktivira, Shift sa strelicama označava tekst.\n- Nova aplikacija: stranica prati Discord bez odgode, pri promjeni kanala i kad stignu nove poruke.\n- Nova aplikacija: pristigla pošta, postavke, Soundboard i dijeljenje zaslona dijaloški su okviri s istim naslovima i regijama kao Discord u web-pregledniku.\n- Nova aplikacija: mikrofon i zvuk su prekidači (tipka X), kao u starijoj aplikaciji; Ctrl+Shift+M i Ctrl+Shift+D govore što se promijenilo. Tipka Aplikacije: izbornik elementa na kojem se nalazite; strelice se više ne zaglavljuju na potvrdnim okvirima u izbornicima.\n- Nova aplikacija: pravopis uz Windowsovu provjeru pravopisa, na vašem jeziku (ova aplikacija ne prijavljuje pogreške NVDA-u): zvuk kad upišete pogrešno napisanu riječ, NVDA+alt+f navodi pogreške polja, a tipka Aplikacije na pogrešno napisanoj riječi nudi ispravke.\n- Starija aplikacija: kontekstni izbornici (tipka Aplikacije na osobi, kanalu ili poruci): svaka se opcija čita u cijelosti, a opcija koja otvara podizbornik najavljuje se kao takva.\n- Starija aplikacija: glasnoća korisnika u izborniku: strelice lijevo i desno je podešavaju, gore i dolje prelaze na druge opcije.\n- Starija aplikacija: ako Discord ispusti fokus na stranicu dok je izbornik otvoren, fokus se vraća na posljednju opciju (NVDA+alt+m to radi ručno).\n- Starija aplikacija: popis poslužitelja sam prelazi u način fokusa: jedan poslužitelj po retku.\n- Obje aplikacije: gumbi za kameru, dijeljenje zaslona i aktivnost govore što rade.\n- NVDA+alt+r: zapisuje izvještaj o trenutnom elementu, kako bi pomogao ispraviti problem.\n- Jednom dnevno traži novu verziju na GitHubu i pita: instaliraj sada, sutra ili za 7 dana (ne kada je instaliran iz Trgovine dodataka).\n- Radi zajedno s dodatkom Discord Message Hotkeys."
+		},
+		{
+			"language": "nb_NO",
+			"displayName": "Discord App Access",
+			"description": "Gjør begge Discords skrivebordsapper enklere å bruke med NVDA, på alle Discords språk: den nye, skrevet i Rust (Phoenix), og den eldre.\n- Ny app (Phoenix): lesemodus, som på en nettside og i den eldre appen: pilene leser vinduet, hurtignavigasjonstastene fungerer (H for hver melding, D for områder, B, K, E, F...), NVDA+F7 viser elementene i en liste, Enter aktiverer, Skift med pilene merker tekst.\n- Ny app: siden følger Discord uten forsinkelse, når du bytter kanal og når nye meldinger kommer.\n- Ny app: innboksen, innstillingene, Soundboard og skjermdeling er dialogbokser med de samme overskriftene og områdene som Discord i en nettleser.\n- Ny app: mikrofon og lyd er brytere (tasten X), som i den eldre appen; Ctrl+Skift+M og Ctrl+Skift+D sier hva som er endret. Programtasten: menyen til elementet du står på; pilene setter seg ikke lenger fast på avmerkingsboksene i menyene.\n- Ny app: staving med Windows' stavekontroll, på ditt språk (denne appen melder ikke feil til NVDA): en lyd når du skriver et feilstavet ord, NVDA+alt+f viser feltets feil i en liste, og Programtasten på et feilstavet ord tilbyr rettinger.\n- Eldre app: hurtigmenyer (Programtasten på en person, en kanal eller en melding): hvert valg leses i sin helhet, og et valg som åpner en undermeny annonseres som det.\n- Eldre app: brukervolum i en meny: venstre og høyre pil justerer det, opp og ned pil går til de andre valgene.\n- Eldre app: hvis Discord slipper fokus på siden mens en meny er åpen, går fokus tilbake til det siste valget (NVDA+alt+m gjør det for hånd).\n- Eldre app: serverlisten går selv over i fokusmodus: én server per linje.\n- Begge appene: knappene for kamera, skjermdeling og aktivitet sier hva de gjør.\n- NVDA+alt+r: skriver en rapport om gjeldende element, for å hjelpe til med å rette et problem.\n- Ser én gang om dagen etter en ny versjon på GitHub og spør: installer nå, i morgen eller om 7 dager (ikke når tillegget er installert fra tilleggsbutikken).\n- Fungerer sammen med tillegget Discord Message Hotkeys."
+		},
+		{
+			"language": "vi",
+			"displayName": "Discord App Access",
+			"description": "Giúp cả hai ứng dụng Discord trên máy tính dễ dùng hơn với NVDA, ở mọi ngôn ngữ của Discord: ứng dụng mới viết bằng Rust (Phoenix) và ứng dụng cũ.\n- Ứng dụng mới (Phoenix): chế độ duyệt, như trên trang web và trong ứng dụng cũ: các mũi tên đọc cửa sổ, các phím điều hướng nhanh hoạt động (H cho từng tin nhắn, D cho các vùng, B, K, E, F...), NVDA+F7 liệt kê các phần tử, Enter kích hoạt, Shift cùng các mũi tên chọn văn bản.\n- Ứng dụng mới: trang theo kịp Discord không chậm trễ, khi bạn đổi kênh và khi có tin nhắn mới.\n- Ứng dụng mới: hộp thư đến, cài đặt, Soundboard và chia sẻ màn hình là các hộp thoại có cùng tiêu đề và vùng như Discord trong trình duyệt web.\n- Ứng dụng mới: micro và âm thanh là các công tắc (phím X), như trong ứng dụng cũ; Ctrl+Shift+M và Ctrl+Shift+D cho biết điều gì đã thay đổi. Phím Ứng dụng: menu của phần tử bạn đang đứng; các mũi tên không còn bị kẹt ở các hộp kiểm trong menu.\n- Ứng dụng mới: chính tả bằng trình kiểm tra chính tả của Windows, theo ngôn ngữ của bạn (ứng dụng này không báo lỗi cho NVDA): có âm thanh khi bạn gõ một từ sai chính tả, NVDA+alt+f liệt kê các lỗi của ô, và phím Ứng dụng trên một từ sai chính tả sẽ đề xuất cách sửa.\n- Ứng dụng cũ: menu ngữ cảnh (phím Ứng dụng trên một người, một kênh hoặc một tin nhắn): mỗi tùy chọn được đọc đầy đủ, và tùy chọn mở menu con được thông báo là menu con.\n- Ứng dụng cũ: âm lượng người dùng trong menu: mũi tên trái và phải điều chỉnh, mũi tên lên và xuống chuyển sang các tùy chọn khác.\n- Ứng dụng cũ: nếu Discord thả tiêu điểm vào trang khi menu đang mở, tiêu điểm sẽ quay lại tùy chọn cuối cùng (NVDA+alt+m làm việc này thủ công).\n- Ứng dụng cũ: danh sách máy chủ tự chuyển sang chế độ tương tác: mỗi dòng một máy chủ.\n- Cả hai ứng dụng: các nút camera, chia sẻ màn hình và hoạt động cho biết chúng làm gì.\n- NVDA+alt+r: ghi báo cáo về phần tử hiện tại, để giúp sửa lỗi.\n- Mỗi ngày một lần, tìm phiên bản mới trên GitHub và hỏi: cài ngay, ngày mai hoặc sau 7 ngày (không áp dụng khi cài từ Cửa hàng add-on).\n- Hoạt động cùng với add-on Discord Message Hotkeys."
+		},
+		{
+			"language": "nl",
+			"displayName": "Discord App Access",
+			"description": "Maakt beide Discord-desktopapps gemakkelijker te gebruiken met NVDA, in elke taal van Discord: de nieuwe app, geschreven in Rust (Phoenix), en de oudere app.\n- Nieuwe app (Phoenix): browsemodus, zoals op een webpagina en in de oudere app: de pijltjestoetsen lezen het venster, de snelnavigatietoetsen werken (H voor elk bericht, D voor regio's, B, K, E, F...), NVDA+F7 toont de elementen in een lijst, Enter activeert, Shift met de pijltjestoetsen selecteert tekst.\n- Nieuwe app: de pagina volgt Discord zonder vertraging, bij het wisselen van kanaal en wanneer er nieuwe berichten binnenkomen.\n- Nieuwe app: het postvak, de instellingen, de Soundboard en scherm delen zijn dialoogvensters met dezelfde koppen en regio's als Discord in een webbrowser.\n- Nieuwe app: microfoon en geluid zijn schakelaars (toets X), zoals in de oudere app; Ctrl+Shift+M en Ctrl+Shift+D zeggen wat er veranderd is. Toepassingstoets: het menu van het element waarop u staat; de pijltjestoetsen blijven niet meer hangen op selectievakjes in menu's.\n- Nieuwe app: spelling met de spellingcontrole van Windows, in uw taal (deze app meldt fouten niet aan NVDA): een geluid wanneer u een verkeerd gespeld woord typt, NVDA+alt+f toont de fouten van het veld in een lijst, en de Toepassingstoets op een verkeerd gespeld woord biedt correcties aan.\n- Oudere app: contextmenu's (Toepassingstoets op een persoon, een kanaal of een bericht): elke optie wordt volledig voorgelezen, en een optie die een submenu opent wordt als zodanig gemeld.\n- Oudere app: gebruikersvolume in een menu: pijl links en rechts stellen het in, pijl omhoog en omlaag gaan naar de andere opties.\n- Oudere app: als Discord de focus op de pagina laat vallen terwijl een menu open is, gaat de focus terug naar de laatste optie (NVDA+alt+m doet dit met de hand).\n- Oudere app: de serverlijst schakelt zelf over naar focusmodus: één server per regel.\n- Beide apps: de knoppen voor camera, scherm delen en activiteit zeggen wat ze doen.\n- NVDA+alt+r: schrijft een rapport over het huidige element, om een probleem te helpen oplossen.\n- Zoekt eenmaal per dag op GitHub naar een nieuwe versie en vraagt: nu installeren, morgen of over 7 dagen (niet bij installatie via de Add-on Store).\n- Werkt samen met de add-on Discord Message Hotkeys."
+		},
+		{
+			"language": "fr",
+			"displayName": "Discord App Access",
+			"description": "Rend les deux applications Discord pour ordinateur plus faciles à utiliser avec NVDA, dans toutes les langues de Discord : la nouvelle, écrite en Rust (Phoenix), et l'ancienne.\n- Nouvelle application (Phoenix) : mode navigation, comme sur une page web et dans l'ancienne application : les flèches lisent la fenêtre, les touches de navigation rapide marchent (H pour chaque message, D pour les régions, B, K, E, F...), NVDA+F7 liste les éléments, Entrée active, Maj avec les flèches sélectionne du texte.\n- Nouvelle application : la page suit Discord sans attendre, au changement de salon et à l'arrivée de nouveaux messages.\n- Nouvelle application : la boîte de réception, les paramètres, la Soundboard et le partage d'écran sont des boîtes de dialogue avec les mêmes titres et régions que Discord dans un navigateur web.\n- Nouvelle application : micro et son sont des interrupteurs (touche X), comme dans l'ancienne ; Ctrl+Maj+M et Ctrl+Maj+D disent ce qui a changé. Touche Applications : le menu de l'élément où l'on se trouve ; les flèches ne restent plus bloquées sur les cases des menus.\n- Nouvelle application : orthographe avec le correcteur de Windows, dans votre langue (cette application ne signale pas les fautes à NVDA) : un son quand vous tapez un mot faux, NVDA+alt+f énumère les fautes de la zone, et la touche Applications sur un mot faux propose les corrections.\n- Ancienne application : menus contextuels (touche Applications sur une personne, un salon ou un message) : chaque option est lue en entier, et une option qui ouvre un sous-menu est annoncée comme telle.\n- Ancienne application : volume d'un utilisateur dans un menu : gauche et droite le règlent, haut et bas passent aux autres options.\n- Ancienne application : si Discord lâche le focus sur la page alors qu'un menu est ouvert, le focus revient sur la dernière option (NVDA+alt+m le fait à la main).\n- Ancienne application : la liste des serveurs passe d'elle-même en mode formulaire : un serveur par ligne.\n- Les deux applications : les boutons caméra, partage d'écran et activité disent ce qu'ils font.\n- NVDA+alt+r : écrit un rapport sur l'élément en cours, pour aider à corriger un problème.\n- Une fois par jour, cherche une nouvelle version sur GitHub et demande : installer maintenant, demain ou dans 7 jours (pas si l'extension vient de l'Add-on Store).\n- Fonctionne avec l'extension Discord Message Hotkeys."
+		},
+		{
+			"language": "uk",
+			"displayName": "Discord App Access",
+			"description": "Полегшує роботу з обома настільними програмами Discord у NVDA, будь-якою мовою Discord: новою, написаною на Rust (Phoenix), і старою.\n- Нова програма (Phoenix): режим перегляду, як на вебсторінці та в старій програмі: стрілки читають вікно, працюють клавіші швидкої навігації (H для кожного повідомлення, D для областей, B, K, E, F...), NVDA+F7 показує список елементів, Enter активує, Shift зі стрілками виділяє текст.\n- Нова програма: сторінка йде за Discord без затримки, при зміні каналу та коли надходять нові повідомлення.\n- Нова програма: вхідні, налаштування, Soundboard і демонстрація екрана є діалогами з тими самими заголовками та областями, що й Discord у вебпереглядачі.\n- Нова програма: мікрофон і звук є перемикачами (клавіша X), як у старій програмі; Ctrl+Shift+M і Ctrl+Shift+D повідомляють, що змінилося. Клавіша Програми: меню елемента, на якому ви перебуваєте; стрілки більше не застрягають на прапорцях у меню.\n- Нова програма: перевірка правопису засобами Windows, вашою мовою (ця програма не повідомляє про помилки NVDA): звук, коли ви вводите слово з помилкою, NVDA+alt+f перелічує помилки поля, а клавіша Програми на слові з помилкою пропонує виправлення.\n- Стара програма: контекстні меню (клавіша Програми на людині, каналі чи повідомленні): кожен пункт читається повністю, а пункт, що відкриває підменю, оголошується як підменю.\n- Стара програма: гучність користувача в меню: стрілки вліво і вправо її змінюють, вгору і вниз переходять до інших пунктів.\n- Стара програма: якщо Discord скидає фокус на сторінку, поки меню відкрите, фокус повертається на останній пункт (NVDA+alt+m робить це вручну).\n- Стара програма: список серверів сам переходить у режим редагування: один сервер на рядок.\n- Обидві програми: кнопки камери, демонстрації екрана й активності кажуть, що вони роблять.\n- NVDA+alt+r: записує звіт про поточний елемент, щоб допомогти виправити проблему.\n- Раз на день шукає нову версію на GitHub і питає: встановити зараз, завтра чи через 7 днів (не при встановленні з крамниці додатків).\n- Працює разом із додатком Discord Message Hotkeys."
+		},
+		{
+			"language": "ru",
+			"displayName": "Discord App Access",
+			"description": "Упрощает работу с обоими настольными приложениями Discord в NVDA, на любом языке Discord: новым, написанным на Rust (Phoenix), и старым.\n- Новое приложение (Phoenix): режим просмотра, как на веб-странице и в старом приложении: стрелки читают окно, работают клавиши быстрой навигации (H для каждого сообщения, D для областей, B, K, E, F...), NVDA+F7 выводит список элементов, Enter активирует, Shift со стрелками выделяет текст.\n- Новое приложение: страница следует за Discord без задержки, при смене канала и при поступлении новых сообщений.\n- Новое приложение: входящие, настройки, Soundboard и демонстрация экрана являются диалогами с теми же заголовками и областями, что и Discord в веб-браузере.\n- Новое приложение: микрофон и звук являются переключателями (клавиша X), как в старом приложении; Ctrl+Shift+M и Ctrl+Shift+D сообщают, что изменилось. Клавиша Приложения: меню элемента, на котором вы находитесь; стрелки больше не застревают на флажках в меню.\n- Новое приложение: проверка орфографии средствами Windows, на вашем языке (это приложение не сообщает об ошибках NVDA): звук при вводе слова с ошибкой, NVDA+alt+f перечисляет ошибки поля, а клавиша Приложения на слове с ошибкой предлагает исправления.\n- Старое приложение: контекстные меню (клавиша Приложения на человеке, канале или сообщении): каждый пункт читается полностью, а пункт, открывающий подменю, объявляется как подменю.\n- Старое приложение: громкость пользователя в меню: стрелки влево и вправо её меняют, вверх и вниз переходят к другим пунктам.\n- Старое приложение: если Discord сбрасывает фокус на страницу, пока меню открыто, фокус возвращается на последний пункт (NVDA+alt+m делает это вручную).\n- Старое приложение: список серверов сам переключается в режим редактирования: один сервер на строку.\n- Оба приложения: кнопки камеры, демонстрации экрана и активности говорят, что они делают.\n- NVDA+alt+r: записывает отчёт о текущем элементе, чтобы помочь исправить проблему.\n- Раз в день ищет новую версию на GitHub и спрашивает: установить сейчас, завтра или через 7 дней (не при установке из магазина дополнений).\n- Работает вместе с дополнением Discord Message Hotkeys."
+		},
+		{
+			"language": "hi",
+			"displayName": "Discord App Access",
+			"description": "NVDA के साथ Discord के दोनों डेस्कटॉप ऐप को उपयोग में आसान बनाता है, Discord की हर भाषा में: Rust में लिखा नया ऐप (Phoenix) और पुराना ऐप।\n- नया ऐप (Phoenix): ब्राउज़ मोड, जैसे वेब पेज पर और पुराने ऐप में: तीर विंडो को पढ़ते हैं, त्वरित नेविगेशन कुंजियाँ काम करती हैं (हर संदेश के लिए H, क्षेत्रों के लिए D, B, K, E, F...), NVDA+F7 तत्वों की सूची दिखाता है, Enter सक्रिय करता है, तीरों के साथ Shift पाठ चुनता है।\n- नया ऐप: चैनल बदलने पर और नए संदेश आने पर, पेज बिना देरी के Discord के साथ चलता है।\n- नया ऐप: इनबॉक्स, सेटिंग, Soundboard और स्क्रीन साझा करना ऐसे संवाद हैं जिनके शीर्षक और क्षेत्र वेब ब्राउज़र में Discord जैसे ही हैं।\n- नया ऐप: माइक्रोफ़ोन और ध्वनि पुराने ऐप की तरह स्विच हैं (X कुंजी); Ctrl+Shift+M और Ctrl+Shift+D बताते हैं कि क्या बदला। एप्लिकेशन कुंजी: जिस तत्व पर आप हैं उसका मेनू; तीर अब मेनू के चेकबॉक्स पर अटकते नहीं।\n- नया ऐप: Windows वर्तनी जाँचक से आपकी भाषा में वर्तनी की जाँच (यह ऐप त्रुटियाँ NVDA को नहीं बताता): गलत वर्तनी वाला शब्द टाइप करने पर एक ध्वनि, NVDA+alt+f फ़ील्ड की त्रुटियों की सूची बनाता है, और गलत वर्तनी वाले शब्द पर एप्लिकेशन कुंजी सुधार सुझाती है।\n- पुराना ऐप: संदर्भ मेनू (किसी व्यक्ति, चैनल या संदेश पर एप्लिकेशन कुंजी): हर विकल्प पूरा पढ़ा जाता है, और उप-मेनू खोलने वाला विकल्प उप-मेनू के रूप में बताया जाता है।\n- पुराना ऐप: मेनू में उपयोगकर्ता की आवाज़: बाएँ और दाएँ तीर उसे बदलते हैं, ऊपर और नीचे तीर दूसरे विकल्पों पर जाते हैं।\n- पुराना ऐप: अगर मेनू खुला रहते Discord फ़ोकस को पेज पर छोड़ देता है, तो फ़ोकस अंतिम विकल्प पर लौट आता है (NVDA+alt+m यह हाथ से करता है)।\n- पुराना ऐप: सर्वर सूची अपने आप फ़ोकस मोड में चली जाती है: हर पंक्ति में एक सर्वर।\n- दोनों ऐप: कैमरा, स्क्रीन साझा करने और गतिविधि के बटन बताते हैं कि वे क्या करते हैं।\n- NVDA+alt+r: किसी समस्या को ठीक करने में मदद के लिए वर्तमान तत्व की रिपोर्ट लिखता है।\n- दिन में एक बार GitHub पर नया संस्करण खोजता है और पूछता है: अभी स्थापित करें, कल या 7 दिन बाद (ऐड-ऑन स्टोर से स्थापित होने पर नहीं)।\n- Discord Message Hotkeys ऐड-ऑन के साथ काम करता है।"
+		},
+		{
+			"language": "pl",
+			"displayName": "Discord App Access",
+			"description": "Ułatwia korzystanie z obu aplikacji Discord na komputerze z NVDA, w każdym języku Discorda: nowej, napisanej w Rust (Phoenix), i starszej.\n- Nowa aplikacja (Phoenix): tryb przeglądania, jak na stronie internetowej i w starszej aplikacji: strzałki czytają okno, działają klawisze szybkiej nawigacji (H dla każdej wiadomości, D dla regionów, B, K, E, F...), NVDA+F7 wyświetla listę elementów, Enter aktywuje, Shift ze strzałkami zaznacza tekst.\n- Nowa aplikacja: strona nadąża za Discordem bez opóźnienia, przy zmianie kanału i gdy przychodzą nowe wiadomości.\n- Nowa aplikacja: skrzynka odbiorcza, ustawienia, Soundboard i udostępnianie ekranu są oknami dialogowymi z tymi samymi nagłówkami i regionami co Discord w przeglądarce internetowej.\n- Nowa aplikacja: mikrofon i dźwięk są przełącznikami (klawisz X), jak w starszej aplikacji; Ctrl+Shift+M i Ctrl+Shift+D mówią, co się zmieniło. Klawisz Aplikacje: menu elementu, na którym jesteś; strzałki nie zacinają się już na polach wyboru w menu.\n- Nowa aplikacja: pisownia z użyciem sprawdzania pisowni systemu Windows, w Twoim języku (ta aplikacja nie zgłasza błędów NVDA): dźwięk, gdy wpisujesz błędnie napisane słowo, NVDA+alt+f wyświetla listę błędów pola, a klawisz Aplikacje na błędnym słowie podpowiada poprawki.\n- Starsza aplikacja: menu kontekstowe (klawisz Aplikacje na osobie, kanale lub wiadomości): każda opcja jest czytana w całości, a opcja otwierająca podmenu jest tak oznajmiana.\n- Starsza aplikacja: głośność użytkownika w menu: strzałki w lewo i w prawo ją zmieniają, w górę i w dół przechodzą do innych opcji.\n- Starsza aplikacja: jeśli Discord upuści fokus na stronę, gdy menu jest otwarte, fokus wraca do ostatniej opcji (NVDA+alt+m robi to ręcznie).\n- Starsza aplikacja: lista serwerów sama przełącza się w tryb formularza: jeden serwer w wierszu.\n- Obie aplikacje: przyciski kamery, udostępniania ekranu i aktywności mówią, co robią.\n- NVDA+alt+r: zapisuje raport o bieżącym elemencie, aby pomóc naprawić problem.\n- Raz dziennie sprawdza nową wersję na GitHub i pyta: zainstaluj teraz, jutro lub za 7 dni (nie gdy zainstalowano ze Sklepu z dodatkami).\n- Działa razem z dodatkiem Discord Message Hotkeys."
+		},
+		{
+			"language": "fi",
+			"displayName": "Discord App Access",
+			"description": "Helpottaa kummankin Discordin työpöytäsovelluksen käyttöä NVDA:lla, kaikilla Discordin kielillä: uuden, Rustilla kirjoitetun sovelluksen (Phoenix) ja vanhan.\n- Uusi sovellus (Phoenix): selaustila, kuten verkkosivulla ja vanhassa sovelluksessa: nuolet lukevat ikkunaa, pikanavigointinäppäimet toimivat (H jokaiselle viestille, D alueille, B, K, E, F...), NVDA+F7 luettelee elementit, Enter aktivoi, Vaihto nuolten kanssa valitsee tekstiä.\n- Uusi sovellus: sivu seuraa Discordia viiveettä, kanavaa vaihdettaessa ja uusien viestien saapuessa.\n- Uusi sovellus: saapuneet, asetukset, Soundboard ja näytön jako ovat valintaikkunoita, joissa on samat otsikot ja alueet kuin Discordissa verkkoselaimessa.\n- Uusi sovellus: mikrofoni ja ääni ovat kytkimiä (X-näppäin), kuten vanhassa sovelluksessa; Ctrl+Vaihto+M ja Ctrl+Vaihto+D kertovat, mikä muuttui. Sovellusnäppäin: sen elementin valikko, jonka kohdalla olet; nuolet eivät enää jää jumiin valikoiden valintaruutuihin.\n- Uusi sovellus: oikoluku Windowsin oikolukuohjelmalla, omalla kielelläsi (tämä sovellus ei ilmoita virheitä NVDA:lle): ääni, kun kirjoitat väärin kirjoitetun sanan, NVDA+alt+f luettelee kentän virheet, ja Sovellusnäppäin väärin kirjoitetun sanan kohdalla ehdottaa korjauksia.\n- Vanha sovellus: pikavalikot (Sovellusnäppäin henkilön, kanavan tai viestin kohdalla): jokainen vaihtoehto luetaan kokonaan, ja alivalikon avaava vaihtoehto ilmoitetaan alivalikkona.\n- Vanha sovellus: käyttäjän äänenvoimakkuus valikossa: vasen ja oikea nuoli säätävät sitä, ylä- ja alanuoli siirtyvät muihin vaihtoehtoihin.\n- Vanha sovellus: jos Discord pudottaa kohdistuksen sivulle valikon ollessa auki, kohdistus palaa viimeiseen vaihtoehtoon (NVDA+alt+m tekee sen käsin).\n- Vanha sovellus: palvelinluettelo siirtyy itsestään vuorovaikutustilaan: yksi palvelin riviä kohti.\n- Molemmat sovellukset: kameran, näytön jaon ja aktiviteetin painikkeet kertovat, mitä ne tekevät.\n- NVDA+alt+r: kirjoittaa raportin nykyisestä elementistä ongelman korjaamisen avuksi.\n- Etsii kerran päivässä uutta versiota GitHubista ja kysyy: asenna nyt, huomenna vai 7 päivän päästä (ei, jos asennettu lisäosakaupasta).\n- Toimii yhdessä Discord Message Hotkeys -lisäosan kanssa."
+		},
+		{
+			"language": "de",
+			"displayName": "Discord App Access",
+			"description": "Macht beide Discord-Desktop-Apps mit NVDA leichter bedienbar, in jeder Sprache von Discord: die neue, in Rust geschriebene App (Phoenix) und die ältere App.\n- Neue App (Phoenix): Lesemodus, wie auf einer Webseite und in der älteren App: die Pfeiltasten lesen das Fenster, die Schnellnavigationstasten funktionieren (H für jede Nachricht, D für Bereiche, B, K, E, F ...), NVDA+F7 listet die Elemente auf, Eingabe aktiviert, Umschalt mit den Pfeiltasten markiert Text.\n- Neue App: Die Seite folgt Discord ohne Verzögerung, beim Wechsel des Kanals und wenn neue Nachrichten eintreffen.\n- Neue App: Posteingang, Einstellungen, Soundboard und Bildschirmübertragung sind Dialoge mit denselben Überschriften und Bereichen wie Discord in einem Webbrowser.\n- Neue App: Mikrofon und Ton sind Schalter (Taste X), wie in der älteren App; Strg+Umschalt+M und Strg+Umschalt+D sagen, was sich geändert hat. Kontextmenütaste: das Menü des Elements, auf dem man steht; die Pfeiltasten bleiben nicht mehr an Menü-Kontrollkästchen hängen.\n- Neue App: Rechtschreibprüfung mit der Windows-Rechtschreibprüfung, in Ihrer Sprache (diese App meldet Fehler nicht an NVDA): ein Ton, wenn Sie ein falsch geschriebenes Wort tippen, NVDA+alt+f listet die Fehler des Feldes auf, und die Kontextmenütaste auf einem falsch geschriebenen Wort bietet Korrekturen an.\n- Ältere App: Kontextmenüs (Kontextmenütaste auf einer Person, einem Kanal oder einer Nachricht): jede Option wird vollständig vorgelesen, und eine Option, die ein Untermenü öffnet, wird als solche angesagt.\n- Ältere App: Benutzerlautstärke in einem Menü: Pfeil links und rechts stellen sie ein, Pfeil hoch und runter wechseln zu den anderen Optionen.\n- Ältere App: Wenn Discord den Fokus auf die Seite fallen lässt, während ein Menü offen ist, kehrt der Fokus zur letzten Option zurück (NVDA+Alt+M tut dies von Hand).\n- Ältere App: Die Serverliste wechselt von selbst in den Fokusmodus: ein Server pro Zeile.\n- Beide Apps: Die Schaltflächen für Kamera, Bildschirmübertragung und Aktivität sagen, was sie tun.\n- NVDA+Alt+R: schreibt einen Bericht über das aktuelle Element, um ein Problem beheben zu helfen.\n- Sucht einmal am Tag auf GitHub nach einer neuen Version und fragt: jetzt installieren, morgen oder in 7 Tagen (nicht bei Installation aus dem Add-on-Store).\n- Funktioniert zusammen mit der Erweiterung Discord Message Hotkeys."
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "Discord App Access",
+			"description": "Torna os dois aplicativos de desktop do Discord mais fáceis de usar com o NVDA, em todos os idiomas do Discord: o novo, escrito em Rust (Phoenix), e o antigo.\n- Aplicativo novo (Phoenix): modo de navegação, como em uma página da web e no aplicativo antigo: as setas leem a janela, as teclas de navegação rápida funcionam (H para cada mensagem, D para as regiões, B, K, E, F...), NVDA+F7 lista os elementos, Enter ativa, Shift com as setas seleciona texto.\n- Aplicativo novo: a página acompanha o Discord sem demora, ao trocar de canal e quando chegam novas mensagens.\n- Aplicativo novo: a caixa de entrada, as configurações, o Soundboard e o compartilhamento de tela são caixas de diálogo com os mesmos títulos e regiões que o Discord em um navegador da web.\n- Aplicativo novo: o microfone e o som são interruptores (tecla X), como no antigo; Ctrl+Shift+M e Ctrl+Shift+D dizem o que mudou. Tecla Aplicações: o menu do elemento em que você está; as setas não ficam mais presas nas caixas de seleção dos menus.\n- Aplicativo novo: ortografia com o corretor ortográfico do Windows, no seu idioma (este aplicativo não informa os erros ao NVDA): um som quando você digita uma palavra errada, NVDA+alt+f lista os erros do campo, e a tecla Aplicações sobre uma palavra errada oferece correções.\n- Aplicativo antigo: menus de contexto (tecla Aplicações sobre uma pessoa, um canal ou uma mensagem): cada opção é lida por completo, e uma opção que abre um submenu é anunciada como tal.\n- Aplicativo antigo: volume de um usuário em um menu: as setas esquerda e direita o ajustam, para cima e para baixo passam às outras opções.\n- Aplicativo antigo: se o Discord largar o foco na página enquanto um menu está aberto, o foco volta à última opção (NVDA+alt+m faz isso manualmente).\n- Aplicativo antigo: A lista de servidores passa sozinha para o modo de foco: um servidor por linha.\n- Os dois aplicativos: os botões de câmera, compartilhamento de tela e atividade dizem o que fazem.\n- NVDA+alt+r: grava um relatório sobre o elemento atual, para ajudar a corrigir um problema.\n- Uma vez por dia, procura uma nova versão no GitHub e pergunta: instalar agora, amanhã ou em 7 dias (não quando instalado pela Loja de complementos).\n- Funciona junto com o complemento Discord Message Hotkeys."
+		},
+		{
+			"language": "sv",
+			"displayName": "Discord App Access",
+			"description": "Gör båda Discords skrivbordsappar lättare att använda med NVDA, på alla Discords språk: den nya, skriven i Rust (Phoenix), och den äldre.\n- Nya appen (Phoenix): bläddringsläge, som på en webbsida och i den äldre appen: pilarna läser fönstret, snabbnavigeringstangenterna fungerar (H för varje meddelande, D för regioner, B, K, E, F...), NVDA+F7 listar elementen, Retur aktiverar, Skift med pilarna markerar text.\n- Nya appen: sidan följer Discord utan fördröjning, när du byter kanal och när nya meddelanden kommer.\n- Nya appen: inkorgen, inställningarna, Soundboard och skärmdelning är dialogrutor med samma rubriker och regioner som Discord i en webbläsare.\n- Nya appen: mikrofon och ljud är omkopplare (tangent X), som i den äldre appen; Ctrl+Skift+M och Ctrl+Skift+D säger vad som ändrats. Programtangenten: menyn för elementet du står på; pilarna fastnar inte längre på kryssrutorna i menyerna.\n- Nya appen: stavning med Windows stavningskontroll, på ditt språk (den här appen rapporterar inte fel till NVDA): ett ljud när du skriver ett felstavat ord, NVDA+alt+f listar fältets fel, och Programtangenten på ett felstavat ord erbjuder rättelser.\n- Äldre appen: snabbmenyer (Programtangenten på en person, en kanal eller ett meddelande): varje alternativ läses i sin helhet, och ett alternativ som öppnar en undermeny meddelas som sådant.\n- Äldre appen: användarvolym i en meny: vänster- och högerpil justerar den, upp- och nedpil går till de andra alternativen.\n- Äldre appen: om Discord släpper fokus på sidan medan en meny är öppen, går fokus tillbaka till det senaste alternativet (NVDA+alt+m gör det för hand).\n- Äldre appen: serverlistan går själv över till fokusläge: en server per rad.\n- Båda apparna: knapparna för kamera, skärmdelning och aktivitet säger vad de gör.\n- NVDA+alt+r: skriver en rapport om det aktuella elementet, för att hjälpa till att rätta ett problem.\n- Söker en gång om dagen efter en ny version på GitHub och frågar: installera nu, i morgon eller om 7 dagar (inte när tillägget installerats från tilläggsbutiken).\n- Fungerar tillsammans med tillägget Discord Message Hotkeys."
+		},
+		{
+			"language": "tr",
+			"displayName": "Discord App Access",
+			"description": "Her iki Discord masaüstü uygulamasını NVDA ile, Discord'un tüm dillerinde daha kolay kullanılır hale getirir: Rust ile yazılmış yeni uygulama (Phoenix) ve eski uygulama.\n- Yeni uygulama (Phoenix): bir web sayfasında ve eski uygulamada olduğu gibi tarama kipi: oklar pencereyi okur, hızlı gezinme tuşları çalışır (her mesaj için H, bölgeler için D, B, K, E, F...), NVDA+F7 öğeleri listeler, Enter etkinleştirir, Shift ile oklar metni seçer.\n- Yeni uygulama: sayfa, kanal değiştirdiğinizde ve yeni mesajlar geldiğinde Discord'u gecikmeden izler.\n- Yeni uygulama: gelen kutusu, ayarlar, Soundboard ve ekran paylaşımı, bir web tarayıcısındaki Discord ile aynı başlıklara ve bölgelere sahip iletişim kutularıdır.\n- Yeni uygulama: mikrofon ve ses, eski uygulamadaki gibi anahtarlardır (X tuşu); Ctrl+Shift+M ve Ctrl+Shift+D neyin değiştiğini söyler. Uygulama tuşu: üzerinde bulunduğunuz öğenin menüsü; oklar artık menülerdeki onay kutularında takılmaz.\n- Yeni uygulama: Windows yazım denetleyicisiyle yazım denetimi, kendi dilinizde (bu uygulama hataları NVDA'ya bildirmez): yanlış yazılmış bir sözcük yazdığınızda bir ses, NVDA+alt+f alandaki hataları listeler ve yanlış yazılmış bir sözcükte Uygulama tuşu düzeltmeler önerir.\n- Eski uygulama: bağlam menüleri (bir kişi, kanal veya mesaj üzerinde Uygulama tuşu): her seçenek tam olarak okunur ve alt menü açan bir seçenek bu şekilde bildirilir.\n- Eski uygulama: bir menüdeki kullanıcı ses düzeyi: sol ve sağ ok ayarlar, yukarı ve aşağı ok diğer seçeneklere geçer.\n- Eski uygulama: bir menü açıkken Discord odağı sayfaya bırakırsa, odak son seçeneğe döner (NVDA+alt+m bunu elle yapar).\n- Eski uygulama: sunucu listesi kendiliğinden odak kipine geçer: her satırda bir sunucu.\n- Her iki uygulama: kamera, ekran paylaşımı ve etkinlik düğmeleri ne yaptıklarını söyler.\n- NVDA+alt+r: bir sorunu düzeltmeye yardım etmek için geçerli öğe hakkında rapor yazar.\n- Günde bir kez GitHub'da yeni sürüm arar ve sorar: şimdi yükle, yarın veya 7 gün sonra (Eklenti Mağazası'ndan yüklendiğinde değil).\n- Discord Message Hotkeys eklentisiyle birlikte çalışır."
+		},
+		{
+			"language": "hu",
+			"displayName": "Discord App Access",
+			"description": "Megkönnyíti mindkét Discord asztali alkalmazás használatát NVDA-val, a Discord minden nyelvén: az új, Rustban írt alkalmazásét (Phoenix) és a régiét.\n- Új alkalmazás (Phoenix): böngészési mód, mint egy weboldalon és a régi alkalmazásban: a nyilak olvassák az ablakot, a gyorsnavigációs billentyűk működnek (H minden üzenethez, D a régiókhoz, B, K, E, F...), az NVDA+F7 listázza az elemeket, az Enter aktivál, a Shift a nyilakkal szöveget jelöl ki.\n- Új alkalmazás: az oldal késlekedés nélkül követi a Discordot, csatornaváltáskor és új üzenetek érkezésekor.\n- Új alkalmazás: a beérkezett üzenetek, a beállítások, a Soundboard és a képernyőmegosztás párbeszédablakok, ugyanazokkal a címsorokkal és régiókkal, mint a Discord egy webböngészőben.\n- Új alkalmazás: a mikrofon és a hang kapcsolók (X billentyű), mint a régi alkalmazásban; a Ctrl+Shift+M és a Ctrl+Shift+D megmondja, mi változott. Alkalmazás billentyű: annak az elemnek a menüje, amelyiken áll; a nyilak már nem akadnak el a menük jelölőnégyzetein.\n- Új alkalmazás: helyesírás-ellenőrzés a Windows helyesírás-ellenőrzőjével, az Ön nyelvén (ez az alkalmazás nem jelzi a hibákat az NVDA-nak): hang, ha hibásan írt szót gépel, az NVDA+alt+f felsorolja a mező hibáit, a hibás szón az Alkalmazás billentyű pedig javításokat kínál.\n- Régi alkalmazás: helyi menük (Alkalmazás billentyű egy személyen, csatornán vagy üzeneten): minden menüpont teljesen felolvasásra kerül, az almenüt nyitó menüpont pedig almenüként jelenik meg.\n- Régi alkalmazás: felhasználó hangereje egy menüben: a bal és jobb nyíl állítja, a fel és le nyíl a többi menüpontra lép.\n- Régi alkalmazás: ha a Discord a lapra ejti a fókuszt, miközben egy menü nyitva van, a fókusz visszatér az utolsó menüpontra (NVDA+alt+m kézzel teszi ezt).\n- Régi alkalmazás: A szerverlista magától fókusz módba vált: soronként egy szerver.\n- Mindkét alkalmazás: A kamera, képernyőmegosztás és tevékenység gombok megmondják, mit csinálnak.\n- NVDA+alt+r: jelentést ír az aktuális elemről, hogy segítsen egy hiba javításában.\n- Naponta egyszer új verziót keres a GitHubon, és megkérdezi: telepítés most, holnap vagy 7 nap múlva (nem, ha a Kiegészítőboltból lett telepítve).\n- Együttműködik a Discord Message Hotkeys kiegészítővel."
+		},
+		{
+			"language": "cs",
+			"displayName": "Discord App Access",
+			"description": "Usnadňuje používání obou desktopových aplikací Discord s NVDA, ve všech jazycích Discordu: nové, napsané v Rustu (Phoenix), i staré.\n- Nová aplikace (Phoenix): režim prohlížení, jako na webové stránce a ve staré aplikaci: šipky čtou okno, fungují klávesy rychlé navigace (H pro každou zprávu, D pro oblasti, B, K, E, F...), NVDA+F7 vypíše prvky, Enter aktivuje, Shift se šipkami vybírá text.\n- Nová aplikace: stránka sleduje Discord bez zpoždění, při změně kanálu i při příchodu nových zpráv.\n- Nová aplikace: doručená pošta, nastavení, Soundboard a sdílení obrazovky jsou dialogová okna se stejnými nadpisy a oblastmi jako Discord ve webovém prohlížeči.\n- Nová aplikace: mikrofon a zvuk jsou přepínače (klávesa X), jako ve staré aplikaci; Ctrl+Shift+M a Ctrl+Shift+D řeknou, co se změnilo. Klávesa Aplikace: nabídka prvku, na kterém jste; šipky už neváznou na zaškrtávacích polích v nabídkách.\n- Nová aplikace: pravopis pomocí kontroly pravopisu systému Windows, ve vašem jazyce (tato aplikace chyby NVDA neohlašuje): zvuk, když napíšete slovo s chybou, NVDA+alt+f vypíše chyby pole a klávesa Aplikace na slově s chybou nabídne opravy.\n- Stará aplikace: místní nabídky (klávesa Aplikace na osobě, kanálu nebo zprávě): každá položka se přečte celá a položka, která otevírá podnabídku, je tak ohlášena.\n- Stará aplikace: hlasitost uživatele v nabídce: šipky vlevo a vpravo ji nastavují, nahoru a dolů přecházejí na další položky.\n- Stará aplikace: pokud Discord pustí fokus na stránku, zatímco je nabídka otevřená, fokus se vrátí na poslední položku (NVDA+alt+m to udělá ručně).\n- Stará aplikace: seznam serverů se sám přepne do režimu formuláře: jeden server na řádek.\n- Obě aplikace: tlačítka kamery, sdílení obrazovky a aktivity říkají, co dělají.\n- NVDA+alt+r: zapíše zprávu o aktuálním prvku, aby pomohla opravit problém.\n- Jednou denně hledá novou verzi na GitHubu a zeptá se: instalovat nyní, zítra nebo za 7 dní (ne při instalaci z Obchodu s doplňky).\n- Funguje společně s doplňkem Discord Message Hotkeys."
+		},
+		{
+			"language": "lt",
+			"displayName": "Discord App Access",
+			"description": "Palengvina abiejų Discord kompiuterio programų naudojimą su NVDA, visomis Discord kalbomis: naujos, parašytos Rust (Phoenix), ir senesnės.\n- Nauja programa (Phoenix): naršymo veiksena, kaip tinklalapyje ir senesnėje programoje: rodyklės skaito langą, veikia greitosios naršymo klavišai (H kiekvienai žinutei, D sritims, B, K, E, F...), NVDA+F7 išvardija elementus, Enter suaktyvina, Shift su rodyklėmis pažymi tekstą.\n- Nauja programa: puslapis seka Discord be uždelsimo, keičiant kanalą ir gavus naujų žinučių.\n- Nauja programa: gautieji, nustatymai, Soundboard ir ekrano bendrinimas yra dialogo langai su tomis pačiomis antraštėmis ir sritimis kaip Discord interneto naršyklėje.\n- Nauja programa: mikrofonas ir garsas yra jungikliai (klavišas X), kaip senesnėje programoje; Ctrl+Shift+M ir Ctrl+Shift+D pasako, kas pasikeitė. Programų klavišas: elemento, kuriame esate, meniu; rodyklės nebstrigsta ties meniu žymės langeliais.\n- Nauja programa: rašyba su Windows rašybos tikrintuvu, jūsų kalba (ši programa apie klaidas NVDA nepraneša): garsas, kai įvedate neteisingai parašytą žodį, NVDA+alt+f išvardija lauko klaidas, o Programų klavišas ant neteisingai parašyto žodžio siūlo taisymus.\n- Senesnė programa: kontekstiniai meniu (Programų klavišas ant asmens, kanalo ar žinutės): kiekviena parinktis perskaitoma visa, o parinktis, atverianti pomeniu, taip ir pranešama.\n- Senesnė programa: naudotojo garsumas meniu: rodyklės kairėn ir dešinėn jį reguliuoja, aukštyn ir žemyn pereina prie kitų parinkčių.\n- Senesnė programa: jei Discord numeta židinį ant puslapio, kol meniu atvertas, židinys grįžta į paskutinę parinktį (NVDA+alt+m tai padaro rankiniu būdu).\n- Senesnė programa: serverių sąrašas pats persijungia į formų veikseną: vienas serveris eilutėje.\n- Abi programos: kameros, ekrano bendrinimo ir veiklos mygtukai pasako, ką jie daro.\n- NVDA+alt+r: įrašo ataskaitą apie dabartinį elementą, kad padėtų ištaisyti problemą.\n- Kartą per dieną ieško naujos versijos GitHub ir klausia: įdiegti dabar, rytoj ar po 7 dienų (ne, jei įdiegta iš priedų parduotuvės).\n- Veikia kartu su priedu Discord Message Hotkeys."
+		},
+		{
+			"language": "el",
+			"displayName": "Discord App Access",
+			"description": "Κάνει και τις δύο εφαρμογές υπολογιστή του Discord πιο εύχρηστες με το NVDA, σε όλες τις γλώσσες του Discord: τη νέα, γραμμένη σε Rust (Phoenix), και την παλιά.\n- Νέα εφαρμογή (Phoenix): λειτουργία περιήγησης, όπως σε μια ιστοσελίδα και στην παλιά εφαρμογή: τα βέλη διαβάζουν το παράθυρο, τα πλήκτρα γρήγορης πλοήγησης λειτουργούν (H για κάθε μήνυμα, D για τις περιοχές, B, K, E, F...), το NVDA+F7 απαριθμεί τα στοιχεία, το Enter ενεργοποιεί, το Shift με τα βέλη επιλέγει κείμενο.\n- Νέα εφαρμογή: η σελίδα ακολουθεί το Discord χωρίς καθυστέρηση, όταν αλλάζετε κανάλι και όταν φτάνουν νέα μηνύματα.\n- Νέα εφαρμογή: τα εισερχόμενα, οι ρυθμίσεις, το Soundboard και η κοινή χρήση οθόνης είναι παράθυρα διαλόγου με τις ίδιες επικεφαλίδες και περιοχές με το Discord σε ένα πρόγραμμα περιήγησης.\n- Νέα εφαρμογή: το μικρόφωνο και ο ήχος είναι διακόπτες (πλήκτρο X), όπως στην παλιά εφαρμογή· το Ctrl+Shift+M και το Ctrl+Shift+D λένε τι άλλαξε. Πλήκτρο Εφαρμογών: το μενού του στοιχείου όπου βρίσκεστε· τα βέλη δεν κολλούν πια στα πλαίσια ελέγχου των μενού.\n- Νέα εφαρμογή: ορθογραφία με τον ορθογραφικό έλεγχο των Windows, στη γλώσσα σας (αυτή η εφαρμογή δεν αναφέρει τα λάθη στο NVDA): ένας ήχος όταν πληκτρολογείτε μια λέξη με λάθος, το NVDA+alt+f απαριθμεί τα λάθη του πεδίου, και το πλήκτρο Εφαρμογών σε μια λέξη με λάθος προτείνει διορθώσεις.\n- Παλιά εφαρμογή: μενού περιβάλλοντος (πλήκτρο Εφαρμογών σε ένα άτομο, ένα κανάλι ή ένα μήνυμα): κάθε επιλογή διαβάζεται ολόκληρη, και μια επιλογή που ανοίγει υπομενού ανακοινώνεται ως τέτοια.\n- Παλιά εφαρμογή: ένταση χρήστη σε μενού: τα βέλη αριστερά και δεξιά τη ρυθμίζουν, πάνω και κάτω πηγαίνουν στις άλλες επιλογές.\n- Παλιά εφαρμογή: αν το Discord αφήσει την εστίαση στη σελίδα ενώ ένα μενού είναι ανοιχτό, η εστίαση επιστρέφει στην τελευταία επιλογή (το NVDA+alt+m το κάνει χειροκίνητα).\n- Παλιά εφαρμογή: Η λίστα διακομιστών περνά μόνη της σε λειτουργία εστίασης: ένας διακομιστής ανά γραμμή.\n- Και οι δύο εφαρμογές: τα κουμπιά κάμερας, κοινής χρήσης οθόνης και δραστηριότητας λένε τι κάνουν.\n- NVDA+alt+r: γράφει μια αναφορά για το τρέχον στοιχείο, για να βοηθήσει στη διόρθωση ενός προβλήματος.\n- Μία φορά την ημέρα ψάχνει για νέα έκδοση στο GitHub και ρωτά: εγκατάσταση τώρα, αύριο ή σε 7 ημέρες (όχι όταν εγκαταστάθηκε από το Κατάστημα πρόσθετων).\n- Λειτουργεί μαζί με το πρόσθετο Discord Message Hotkeys."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "Discord App Access",
+			"description": "讓 Discord 的兩個桌面應用程式都更容易搭配 NVDA 使用，支援 Discord 的所有語言：以 Rust 撰寫的新應用程式 (Phoenix) 和舊應用程式。\n- 新應用程式 (Phoenix)：瀏覽模式，與網頁和舊應用程式相同：方向鍵朗讀視窗，快速導覽鍵可用（H 跳到每則訊息，D 跳到區域，B、K、E、F 等），NVDA+F7 列出元素，Enter 啟動，Shift 加方向鍵選取文字。\n- 新應用程式：切換頻道和收到新訊息時，頁面會立即跟隨 Discord。\n- 新應用程式：收件匣、設定、Soundboard 和螢幕分享都是對話方塊，標題和區域與網頁瀏覽器中的 Discord 相同。\n- 新應用程式：麥克風和聲音與舊應用程式一樣是開關（X 鍵）；Ctrl+Shift+M 和 Ctrl+Shift+D 會說明發生了什麼變化。應用程式鍵：所在元素的功能表；方向鍵不再卡在功能表的核取方塊上。\n- 新應用程式：使用 Windows 拼字檢查程式檢查您所用語言的拼字（此應用程式不會向 NVDA 回報錯誤）：輸入拼錯的單字時會有提示音，NVDA+alt+f 列出輸入框中的錯誤，在拼錯的單字上按應用程式鍵會提供更正建議。\n- 舊應用程式：快顯功能表（在使用者、頻道或訊息上按應用程式鍵）：完整讀出每個選項，開啟子選單的選項會報讀為子選單。\n- 舊應用程式：功能表中的使用者音量：左右方向鍵調整音量，上下方向鍵移到其他選項。\n- 舊應用程式：如果功能表開啟時 Discord 把焦點丟到頁面上，焦點會回到最後一個選項（也可用 NVDA+alt+m 手動返回）。\n- 舊應用程式：伺服器清單會自動切換到焦點模式：每行一個伺服器。\n- 兩個應用程式：攝影機、螢幕分享和活動按鈕會說明自己的作用。\n- NVDA+alt+r：寫入目前元素的報告，協助修正問題。\n- 每天在 GitHub 上檢查一次新版本並詢問：立即安裝、明天或 7 天後（從附加元件商店安裝時不檢查）。\n- 可與 Discord Message Hotkeys 附加元件一起使用。"
+		},
+		{
+			"language": "ko",
+			"displayName": "Discord App Access",
+			"description": "NVDA로 Discord의 두 데스크톱 앱을 더 쉽게 사용할 수 있게 합니다. Discord의 모든 언어에서 작동하며, Rust로 작성된 새 앱 (Phoenix)과 이전 앱을 모두 지원합니다.\n- 새 앱 (Phoenix): 웹 페이지와 이전 앱처럼 브라우즈 모드: 화살표 키로 창을 읽고, 빠른 탐색 키가 작동합니다 (H는 메시지마다, D는 영역, B, K, E, F 등). NVDA+F7은 요소를 목록으로 보여 주고, Enter는 실행하며, Shift와 화살표 키는 텍스트를 선택합니다.\n- 새 앱: 채널을 바꿀 때와 새 메시지가 올 때, 페이지가 지연 없이 Discord를 따라갑니다.\n- 새 앱: 받은 편지함, 설정, Soundboard, 화면 공유는 웹 브라우저의 Discord와 같은 제목과 영역을 가진 대화 상자입니다.\n- 새 앱: 마이크와 소리는 이전 앱처럼 스위치 (X 키)이며, Ctrl+Shift+M과 Ctrl+Shift+D가 바뀐 내용을 알려 줍니다. 애플리케이션 키: 현재 위치한 요소의 메뉴. 화살표 키가 메뉴의 확인란에서 멈추는 일이 더 이상 없습니다.\n- 새 앱: Windows 맞춤법 검사기로 사용자의 언어에서 맞춤법 확인 (이 앱은 오류를 NVDA에 알리지 않습니다): 철자가 틀린 단어를 입력하면 소리가 나고, NVDA+alt+f는 입력란의 오류를 목록으로 보여 주며, 철자가 틀린 단어에서 애플리케이션 키를 누르면 수정 제안을 보여 줍니다.\n- 이전 앱: 컨텍스트 메뉴 (사람, 채널 또는 메시지에서 애플리케이션 키): 각 항목을 끝까지 읽고, 하위 메뉴를 여는 항목은 하위 메뉴로 알립니다.\n- 이전 앱: 메뉴의 사용자 볼륨: 왼쪽과 오른쪽 화살표로 조절하고, 위와 아래 화살표로 다른 항목으로 이동합니다.\n- 이전 앱: 메뉴가 열린 상태에서 Discord가 포커스를 페이지로 놓치면, 포커스가 마지막 항목으로 돌아갑니다 (NVDA+alt+m으로 직접 할 수도 있습니다).\n- 이전 앱: 서버 목록은 자동으로 포커스 모드로 바뀌어 한 줄에 서버 하나씩 표시됩니다.\n- 두 앱 모두: 카메라, 화면 공유, 활동 버튼이 무슨 일을 하는지 알려 줍니다.\n- NVDA+alt+r: 문제 해결에 도움이 되도록 현재 요소에 대한 보고서를 작성합니다.\n- 하루에 한 번 GitHub에서 새 버전을 확인하고 지금 설치, 내일, 7일 후 중에서 묻습니다 (추가 기능 스토어에서 설치한 경우 제외).\n- Discord Message Hotkeys 추가 기능과 함께 작동합니다."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/26bd082ed27477006064902a8838ee3eb9a83009ccc3c7661afbe666b8dee03a",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "26bd082ed27477006064902a8838ee3eb9a83009ccc3c7661afbe666b8dee03a",
+				"_type": "file",
+				"bundle_info": {
+					"extensions": {
+						"ini": 30,
+						"mo": 29,
+						"py": 8
+					},
+					"file_types": {
+						"unknown": 67
+					},
+					"highest_datetime": "2026-12-14 23:16:52",
+					"lowest_datetime": "2026-12-13 19:27:34",
+					"num_children": 67,
+					"type": "ZIP",
+					"uncompressed_size": 289101
+				},
+				"contenthash": "f7001feb6aa65b097e4525d28329e998",
+				"filecondis": {
+					"dhash": "0000181c1e1d0400",
+					"raw_md5": "75c868ae615e1d543f4987363239cda3"
+				},
+				"first_submission_date": 1797286693,
+				"last_analysis_date": 1797286693,
+				"last_analysis_results": {
+					"ALYac": {
+						"category": "undetected",
+						"engine_name": "ALYac",
+						"engine_update": "20261214",
+						"engine_version": "2.0.0.10",
+						"method": "blacklist",
+						"result": null
+					},
+					"APEX": {
+						"category": "type-unsupported",
+						"engine_name": "APEX",
+						"engine_update": "20261214",
+						"engine_version": "6.854",
+						"method": "blacklist",
+						"result": null
+					},
+					"AVG": {
+						"category": "undetected",
+						"engine_name": "AVG",
+						"engine_update": "20261214",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Acronis": {
+						"category": "undetected",
+						"engine_name": "Acronis",
+						"engine_update": "20240328",
+						"engine_version": "1.2.0.121",
+						"method": "blacklist",
+						"result": null
+					},
+					"AhnLab-V3": {
+						"category": "undetected",
+						"engine_name": "AhnLab-V3",
+						"engine_update": "20261214",
+						"engine_version": "3.31.0.10740",
+						"method": "blacklist",
+						"result": null
+					},
+					"Antiy-AVL": {
+						"category": "undetected",
+						"engine_name": "Antiy-AVL",
+						"engine_update": "20261214",
+						"engine_version": "3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Arcabit": {
+						"category": "undetected",
+						"engine_name": "Arcabit",
+						"engine_update": "20261214",
+						"engine_version": "2025.0.0.23",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast": {
+						"category": "undetected",
+						"engine_name": "Avast",
+						"engine_update": "20261214",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast-Mobile": {
+						"category": "undetected",
+						"engine_name": "Avast-Mobile",
+						"engine_update": "20261214",
+						"engine_version": "261214-02",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avira": {
+						"category": "undetected",
+						"engine_name": "Avira",
+						"engine_update": "20261214",
+						"engine_version": "8.3.3.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefender": {
+						"category": "undetected",
+						"engine_name": "BitDefender",
+						"engine_update": "20261214",
+						"engine_version": "7.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefenderFalx": {
+						"category": "type-unsupported",
+						"engine_name": "BitDefenderFalx",
+						"engine_update": "20261022",
+						"engine_version": "2.0.936",
+						"method": "blacklist",
+						"result": null
+					},
+					"CAT-QuickHeal": {
+						"category": "undetected",
+						"engine_name": "CAT-QuickHeal",
+						"engine_update": "20261213",
+						"engine_version": "22.00",
+						"method": "blacklist",
+						"result": null
+					},
+					"CMC": {
+						"category": "undetected",
+						"engine_name": "CMC",
+						"engine_update": "20261214",
+						"engine_version": "2.4.2022.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"CTX": {
+						"category": "undetected",
+						"engine_name": "CTX",
+						"engine_update": "20261214",
+						"engine_version": "2026.10.27.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"ClamAV": {
+						"category": "undetected",
+						"engine_name": "ClamAV",
+						"engine_update": "20261214",
+						"engine_version": "1.5.5.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"CrowdStrike": {
+						"category": "undetected",
+						"engine_name": "CrowdStrike",
+						"engine_update": "20230417",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cylance": {
+						"category": "type-unsupported",
+						"engine_name": "Cylance",
+						"engine_update": "20261209",
+						"engine_version": "3.0.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cynet": {
+						"category": "undetected",
+						"engine_name": "Cynet",
+						"engine_update": "20261214",
+						"engine_version": "4.0.3.4",
+						"method": "blacklist",
+						"result": null
+					},
+					"DeepInstinct": {
+						"category": "type-unsupported",
+						"engine_name": "DeepInstinct",
+						"engine_update": "20261213",
+						"engine_version": "5.0.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"DrWeb": {
+						"category": "undetected",
+						"engine_name": "DrWeb",
+						"engine_update": "20261214",
+						"engine_version": "7.0.77.11251",
+						"method": "blacklist",
+						"result": null
+					},
+					"ESET-NOD32": {
+						"category": "undetected",
+						"engine_name": "ESET-NOD32",
+						"engine_update": "20261214",
+						"engine_version": "18.2.18.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Elastic": {
+						"category": "type-unsupported",
+						"engine_name": "Elastic",
+						"engine_update": "20261210",
+						"engine_version": "4.0.306",
+						"method": "blacklist",
+						"result": null
+					},
+					"Emsisoft": {
+						"category": "undetected",
+						"engine_name": "Emsisoft",
+						"engine_update": "20261214",
+						"engine_version": "2024.8.0.61147",
+						"method": "blacklist",
+						"result": null
+					},
+					"F-Secure": {
+						"category": "undetected",
+						"engine_name": "F-Secure",
+						"engine_update": "20261214",
+						"engine_version": "18.10.1547.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Fortinet": {
+						"category": "undetected",
+						"engine_name": "Fortinet",
+						"engine_update": "20261214",
+						"engine_version": "7.0.48.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"GData": {
+						"category": "undetected",
+						"engine_name": "GData",
+						"engine_update": "20261214",
+						"engine_version": "GD:27.47064AVA:64.32336",
+						"method": "blacklist",
+						"result": null
+					},
+					"Google": {
+						"category": "undetected",
+						"engine_name": "Google",
+						"engine_update": "20261214",
+						"engine_version": "1797282053",
+						"method": "blacklist",
+						"result": null
+					},
+					"Gridinsoft": {
+						"category": "undetected",
+						"engine_name": "Gridinsoft",
+						"engine_update": "20261214",
+						"engine_version": "1.0.264.174",
+						"method": "blacklist",
+						"result": null
+					},
+					"Ikarus": {
+						"category": "undetected",
+						"engine_name": "Ikarus",
+						"engine_update": "20261214",
+						"engine_version": "6.5.4.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Jiangmin": {
+						"category": "undetected",
+						"engine_name": "Jiangmin",
+						"engine_update": "20261213",
+						"engine_version": "16.0.100",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7AntiVirus": {
+						"category": "undetected",
+						"engine_name": "K7AntiVirus",
+						"engine_update": "20261214",
+						"engine_version": "14.109.61778",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7GW": {
+						"category": "undetected",
+						"engine_name": "K7GW",
+						"engine_update": "20261214",
+						"engine_version": "14.109.61778",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kaspersky": {
+						"category": "undetected",
+						"engine_name": "Kaspersky",
+						"engine_update": "20261214",
+						"engine_version": "22.0.1.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kingsoft": {
+						"category": "undetected",
+						"engine_name": "Kingsoft",
+						"engine_update": "20261214",
+						"engine_version": "None",
+						"method": "blacklist",
+						"result": null
+					},
+					"Lionic": {
+						"category": "undetected",
+						"engine_name": "Lionic",
+						"engine_update": "20261214",
+						"engine_version": "8.16",
+						"method": "blacklist",
+						"result": null
+					},
+					"Malwarebytes": {
+						"category": "undetected",
+						"engine_name": "Malwarebytes",
+						"engine_update": "20261214",
+						"engine_version": "3.1.0.308",
+						"method": "blacklist",
+						"result": null
+					},
+					"MaxSecure": {
+						"category": "undetected",
+						"engine_name": "MaxSecure",
+						"engine_update": "20261214",
+						"engine_version": "4.0.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"McAfeeD": {
+						"category": "undetected",
+						"engine_name": "McAfeeD",
+						"engine_update": "20261214",
+						"engine_version": "1.2.0.17082",
+						"method": "blacklist",
+						"result": null
+					},
+					"MicroWorld-eScan": {
+						"category": "undetected",
+						"engine_name": "MicroWorld-eScan",
+						"engine_update": "20261214",
+						"engine_version": "14.0.409.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Microsoft": {
+						"category": "undetected",
+						"engine_name": "Microsoft",
+						"engine_update": "20261214",
+						"engine_version": "1.26110",
+						"method": "blacklist",
+						"result": null
+					},
+					"NANO-Antivirus": {
+						"category": "undetected",
+						"engine_name": "NANO-Antivirus",
+						"engine_update": "20261214",
+						"engine_version": "1.0.170.26895",
+						"method": "blacklist",
+						"result": null
+					},
+					"Paloalto": {
+						"category": "type-unsupported",
+						"engine_name": "Paloalto",
+						"engine_update": "20261214",
+						"engine_version": "0.9.0.1003",
+						"method": "blacklist",
+						"result": null
+					},
+					"Panda": {
+						"category": "undetected",
+						"engine_name": "Panda",
+						"engine_update": "20261214",
+						"engine_version": "4.6.4.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Rising": {
+						"category": "undetected",
+						"engine_name": "Rising",
+						"engine_update": "20261214",
+						"engine_version": "25.0.0.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"SUPERAntiSpyware": {
+						"category": "undetected",
+						"engine_name": "SUPERAntiSpyware",
+						"engine_update": "20261211",
+						"engine_version": "5.6.0.1032",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sangfor": {
+						"category": "undetected",
+						"engine_name": "Sangfor",
+						"engine_update": "20261214",
+						"engine_version": "2.22.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SentinelOne": {
+						"category": "undetected",
+						"engine_name": "SentinelOne",
+						"engine_update": "20260924",
+						"engine_version": "7.8.0.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Skyhigh": {
+						"category": "undetected",
+						"engine_name": "Skyhigh",
+						"engine_update": "20261214",
+						"engine_version": "v2021.2.0+4045",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sophos": {
+						"category": "undetected",
+						"engine_name": "Sophos",
+						"engine_update": "20261214",
+						"engine_version": "3.7.2.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Symantec": {
+						"category": "undetected",
+						"engine_name": "Symantec",
+						"engine_update": "20261214",
+						"engine_version": "1.22.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SymantecMobileInsight": {
+						"category": "type-unsupported",
+						"engine_name": "SymantecMobileInsight",
+						"engine_update": "20260123",
+						"engine_version": "2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TACHYON": {
+						"category": "undetected",
+						"engine_name": "TACHYON",
+						"engine_update": "20261214",
+						"engine_version": "2026-12-14.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tamiza": {
+						"category": "undetected",
+						"engine_name": "Tamiza",
+						"engine_update": "20261214",
+						"engine_version": "0.34.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tencent": {
+						"category": "undetected",
+						"engine_name": "Tencent",
+						"engine_update": "20261214",
+						"engine_version": "1.0.0.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trapmine": {
+						"category": "type-unsupported",
+						"engine_name": "Trapmine",
+						"engine_update": "20261208",
+						"engine_version": "4.0.19.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrellixENS": {
+						"category": "undetected",
+						"engine_name": "TrellixENS",
+						"engine_update": "20261214",
+						"engine_version": "6.0.6.653",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro": {
+						"category": "undetected",
+						"engine_name": "TrendMicro",
+						"engine_update": "20261214",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro-HouseCall": {
+						"category": "undetected",
+						"engine_name": "TrendMicro-HouseCall",
+						"engine_update": "20261214",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trustlook": {
+						"category": "failure",
+						"engine_name": "Trustlook",
+						"engine_update": "20261214",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VBA32": {
+						"category": "undetected",
+						"engine_name": "VBA32",
+						"engine_update": "20261214",
+						"engine_version": "5.8.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VIPRE": {
+						"category": "undetected",
+						"engine_name": "VIPRE",
+						"engine_update": "20261214",
+						"engine_version": "6.0.0.35",
+						"method": "blacklist",
+						"result": null
+					},
+					"Varist": {
+						"category": "undetected",
+						"engine_name": "Varist",
+						"engine_update": "20261214",
+						"engine_version": "6.6.1.3",
+						"method": "blacklist",
+						"result": null
+					},
+					"ViRobot": {
+						"category": "undetected",
+						"engine_name": "ViRobot",
+						"engine_update": "20261214",
+						"engine_version": "2026-12-15.00",
+						"method": "blacklist",
+						"result": null
+					},
+					"VirIT": {
+						"category": "undetected",
+						"engine_name": "VirIT",
+						"engine_update": "20261214",
+						"engine_version": "9.5.1358",
+						"method": "blacklist",
+						"result": null
+					},
+					"Webroot": {
+						"category": "undetected",
+						"engine_name": "Webroot",
+						"engine_update": "20250227",
+						"engine_version": "1.9.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"Xcitium": {
+						"category": "undetected",
+						"engine_name": "Xcitium",
+						"engine_update": "20261214",
+						"engine_version": "39178",
+						"method": "blacklist",
+						"result": null
+					},
+					"Yandex": {
+						"category": "undetected",
+						"engine_name": "Yandex",
+						"engine_update": "20261214",
+						"engine_version": "5.5.2.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zillya": {
+						"category": "undetected",
+						"engine_name": "Zillya",
+						"engine_update": "20261214",
+						"engine_version": "2.0.0.5753",
+						"method": "blacklist",
+						"result": null
+					},
+					"ZoneAlarm": {
+						"category": "undetected",
+						"engine_name": "ZoneAlarm",
+						"engine_update": "20261214",
+						"engine_version": "6.29-121127753",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zoner": {
+						"category": "undetected",
+						"engine_name": "Zoner",
+						"engine_update": "20261214",
+						"engine_version": "2.2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"alibabacloud": {
+						"category": "undetected",
+						"engine_name": "alibabacloud",
+						"engine_update": "20250321",
+						"engine_version": "2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"huorong": {
+						"category": "undetected",
+						"engine_name": "huorong",
+						"engine_update": "20261214",
+						"engine_version": "bbcbf1e:bbcbf1e:ec5ecb3:ec5ecb3",
+						"method": "blacklist",
+						"result": null
+					}
+				},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 1,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 8,
+					"undetected": 64
+				},
+				"last_modification_date": 1797286737,
+				"last_submission_date": 1797286693,
+				"magic": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+				"magika": "XPI",
+				"md5": "d26df7eb2a5e4f8e01ddb077ace8fdbb",
+				"meaningful_name": "addon.nvda-addon",
+				"names": [
+					"addon.nvda-addon"
+				],
+				"reputation": 0,
+				"sha1": "c1c5f4acf11e266872db982e9be4731fba114155",
+				"sha256": "26bd082ed27477006064902a8838ee3eb9a83009ccc3c7661afbe666b8dee03a",
+				"size": 126158,
+				"ssdeep": "3072:UduP2UFczIxfO8Jr+hD0BHF6kZbe7D+4cm4s6VqxK:PQ0U8MWBFlui4wGk",
+				"tags": [
+					"zip"
+				],
+				"times_submitted": 1,
+				"tlsh": "T123C3F1115D6A9843E087227FBB421C17E36E5215F04FD44D185A27C24FEA3AE2FBD68E",
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"trid": [
+					{
+						"file_type": "ZIP compressed archive",
+						"probability": 100
+					}
+				],
+				"type_description": "ZIP",
+				"type_extension": "zip",
+				"type_tag": "zip",
+				"type_tags": [
+					"compressed",
+					"zip"
+				],
+				"unique_sources": 1,
+				"vhash": "34bbd3b9dd31ef667f7dae1f6b8f2738"
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/13836"
+}
