@@ -1,0 +1,31 @@
+{
+	"addonId": "appleMusicSuggestLess",
+	"displayName": "Apple Music",
+	"URL": "https://github.com/serrebidev/AppleMusicNVDA/releases/download/v0.4.21/AppleMusic-0.4.21.nvda-addon",
+	"description": "Navigate sections with F6 and Shift+F6, open sidebar pages and Settings with Control+1 through Control+6, search with Control+S, use Home and End in track lists, and play the focused track with Enter. Control+Alt+Down suggests less and Control+Alt+Up favorites and Control+Alt+Shift+Up removes favorites. Control+Shift+E announces the elapsed playback time, Control+Shift+R the remaining time, and Control+Shift+T the total track duration. Author: serrebidev. GitHub: https://github.com/serrebidev/AppleMusicNVDA. Forgejo: https://git.serrebiradio.com/serrebi/AppleMusicNVDA. Projects: https://projects.serrebiradio.com. Telegram: https://t.me/SerrebiProjects. Full credits: CREDITS.md.",
+	"sha256": "e3af7aa444e730530cc19fa619f81fdd35b867ac62812fb70638c1cc8fb71bf2",
+	"addonVersionName": "0.4.21",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 4,
+		"patch": 21
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "serrebidev",
+	"sourceURL": "https://github.com/serrebidev/AppleMusicNVDA",
+	"license": "GPL v2",
+	"changelog": "- Favorite, Remove favorite and Suggest Less no longer fail or leave a menu\n  open when the mouse pointer happens to be over the menu. The \"Add to\n  Playlist\" submenu opened by itself there, hid the command and stayed open.\n- F6 reaches Main content at once on pages without a track list, such as\n  Radio, New and search results. It could take over three seconds without\n  saying anything.\n- Station banners on Radio and New that Apple Music only calls \"Listen Now\"\n  now start with the station name, for example \"Holiday Hits, Listen Now\". The\n  name comes from Apple Music's own data. If that has no match, you still hear\n  \"Listen Now\".\n- 185 automated tests pass. Opening pages, card names, Home, End, Enter to\n  play, favorites, playback times, volume and \"Currently playing\" were checked\n  with NVDA in Apple Music 1.1795 on version 0.4.20. The three changes above\n  were then run against Apple Music itself, not yet inside NVDA. Remove\n  favorite and Suggest Less were not run live, so that nobody's library was\n  changed. Braille was not checked.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798176093000,
+	"translations": []
+}
