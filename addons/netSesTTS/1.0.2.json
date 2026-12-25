@@ -1,0 +1,713 @@
+{
+	"addonId": "netSesTTS",
+	"displayName": "Net Ses TTS",
+	"URL": "https://github.com/omer95goktas/netSesTTS/releases/download/v1.0.2/netSesTTS-1.0.2.nvda-addon",
+	"description": "Turkish speech synthesizer add-on for NVDA powered by the native x86/x64 NetOkur synthesis engine for 9 classic Sestek Turkish voices (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan, and Ersin).\nVoices are not bundled inside the add-on package; download and manage them on demand via NVDA Menu -> Tools -> Net Ses TTS -> Voice Manager.\nIncludes a built-in Document Reader & WAV/MP3 Audio Converter and an independent live/personal Turkish pronunciation dictionary.\nDistributed free of charge for non-commercial accessibility use with Sestek voice permission (see SESTEK_LICENSE_NOTICE.md).",
+	"sha256": "16e49ad2586a931a9a0433ed99b774d6f0c3cd548e5e482a45d923d76b298b78",
+	"addonVersionName": "1.0.2",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/netSesTTS",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/netSesTTS",
+	"changelog": "Changes in 1.0.2:\n- Added an optional \"Volume boost\" toggle (similar to \"Rate boost\", disabled by default) to NVDA Speech Settings, the Synth Settings Ring, and the Document Reader & Audio Converter (applied to both live speech/playback and WAV/MP3 export). It applies a soft-limited +6.8 dB (2.2x) gain with a smooth ceiling on the 16-bit PCM audio stream to lift quieter voices such as Gül without hard clipping or crackling.\n- Added a \"Send Feedback...\" item (after a separator, disabled on secure screens) at the bottom of the NVDA Menu -> Tools -> Net Ses TTS submenu, opening a local accessible feedback page with links to the NVDA Add-on Store GitHub community discussion and email for reporting bugs, feature requests, and pronunciation issues.\n- Added a disableable Gül (16 kHz) acoustic fix for \"kipini\" and its dotted-i inflections (e.g. kipi, kipin, kipine, kipini, kipinde, kipinden, kipimiz, kipiniz) so the initial \"k\" is pronounced clearly instead of sounding like \"g\" (other voices and words such as kip, ekip, takip, and kıpır remain untouched).\n- Refined the unsuffixed \"gazete\" acoustic fix from \"ga zete\" to the more natural \"gaze te\" (preventing a slight \"ga sete\" artifact) and extended the disableable \"pardösü\", \"izliyorum\", and unsuffixed \"gazete\" fixes across Gül (16 kHz), Klasik Gül (16 kHz), and Gül Plus (16 kHz) in all modes including \"Read strictly literally\" (suffixed forms like \"gazeteler\" and Gül HD Premium remain untouched).\n- Kept Turkish-spelled \"NVDA\" (\"ne ve de a\") and \"OCR\" / \"ocr\" (\"o ce re\") as well as single-letter names \"w\" (\"dabılyu\"), \"q\" (\"kyu\"), and \"x\" (\"iks\") (including repeated letters such as ww/www and character-by-character reading) active across all voices and modes—even when the default dictionary is off or \"Read strictly literally\" is enabled—while still letting you disable or override any of them in Pronunciation Dictionary Manager (normal-mode unit rules such as \"100 w\" -> \"100 vat\" remain preserved).\n- In \"Read strictly literally\" mode only, separated a single Turkish consonant following an apostrophe after a vowel (and turned an immediately following hyphen/en-dash into a space), so forms like \"Hoca'm\" are spoken as \"Hoca m\" and \"lugati't-türk\" as \"lugati t türk\" instead of merging into one word (multi-letter suffixes like \"Ankara'da\", \"Türkiye'nin\", and \"NVDA'da\", consonant-preceded apostrophes like \"Ahmet'i\" and \"Ömer'i\", and normal mode remain untouched).",
+	"licenseURL": "https://github.com/omer95goktas/netSesTTS/blob/main/SESTEK_LICENSE_NOTICE.md",
+	"submissionTime": 1797532184000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Net Ses TTS",
+			"description": "9 klasik Sestek Türkçe sesini (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS > Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Yerleşik Belge Okuyucu ve WAV/MP3 ses dönüştürücü ile bağımsız canlı/kişisel Türkçe telaffuz sözlüğü içerir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
+			"changelog": "Sürüm 1.0.2 ile yaptığım yenilik ve düzeltmeler:\n- NVDA Konuşma Ayarları'na, Sentezleyici Ayar Halkası'na ve Belge Okuyucu ve Ses Dönüştürücü penceresine \"Hız artışı\" gibi isteğe bağlı (varsayılan kapalı) \"Ses kazancı\" seçeneğini ekledim. Açıldığında 16-bit PCM ses akışına yumuşak sınırlayıcılı +6,8 dB (2,2x) kazanç uygulayarak başta Gül olmak üzere daha kısık sesleri çatlama ve kırpma olmadan yükselttim (hem canlı konuşma/okumada hem WAV/MP3 dışa aktarmada geçerlidir).\n- NVDA Menüsü > Araçlar > Net Ses TTS alt menüsünün en altına (ayırıcı çizgiden sonra, güvenli ekranlarda kapalı) \"Geri Bildirim Gönder...\" öğesini ekledim; tıklandığında hata, özellik isteği ve telaffuz sorunlarını iletebileceğiniz NVDA Eklenti Mağazası GitHub topluluk sayfası ve e-posta bağlantılarını içeren yerel erişilebilir geri bildirim sayfası açılır.\n- Yalnızca Gül (16 kHz) sesinde \"kipini\" ve noktalı i içeren ekli biçimlerinin (kipi, kipin, kipine, kipini, kipinde, kipinden, kipimiz, kipiniz) baştaki \"k\" yerine \"g\" gibi duyulmasını önleyen, Telaffuz Sözlüğü'nden devre dışı bırakılabilir akustik düzeltmeyi ekledim (diğer sesler ile kip, ekip, takip, kıpır gibi kelimeler etkilenmez).\n- Ek almamış \"gazete\" düzeltmesini \"ga sete\" gibi duyulmaması için daha doğal olan \"gaze te\" biçimine güncelledim; ayrıca devre dışı bırakılabilir \"pardösü\", \"izliyorum\" ve ek almamış \"gazete\" akustik düzeltmelerini Gül (16 kHz) yanında Klasik Gül (16 kHz) ve Gül Plus (16 kHz) seslerinde de Tam ham okuma dahil tüm modlarda etkinleştirdim (gazeteler gibi ek almış biçimler ve bu kelimeleri zaten temiz okuyan Gül HD Premium etkilenmez).\n- \"NVDA\" / \"nvda\" (ne ve de a) ve \"OCR\" / \"ocr\" (o ce re) kısaltmaları ile \"w\" (dabılyu), \"q\" (kyu) ve \"x\" (iks) harf adlarının (ww/www tekrarları ve harf harf okuma dahil) yerleşik/canlı sözlük kapalıyken ve \"Tam ham okuma\" açıkken de tüm seslerde çalışmasını sağladım; isteyen kullanıcılar bu kayıtları Telaffuz Sözlüğü'nden tek tek devre dışı bırakabilir veya düzenleyebilir (normal modda 100 w -> 100 vat gibi birim kuralları korunur).\n- Yalnızca \"Tam ham okuma\" modunda, ünlü harften sonra gelen kesme işaretinin ardından tek bir ünsüz harf geldiğinde bu harfin birleştirilmeden ayrı okunmasını sağladım (hemen ardından tire varsa onu da boşluğa çevirdim): ör. \"Hoca'm\" -> \"Hoca m\", \"lugati't-türk\" -> \"lugati t türk\", \"Atabetü'l-Hakayık\" -> \"Atabetü l Hakayık\". Çok harfli ekler (Ankara'da, Türkiye'nin, NVDA'da), ünsüz sonrası kesmeler (Ahmet'i, Ömer'i) ve normal mod etkilenmez."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/16e49ad2586a931a9a0433ed99b774d6f0c3cd548e5e482a45d923d76b298b78",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "16e49ad2586a931a9a0433ed99b774d6f0c3cd548e5e482a45d923d76b298b78",
+				"_type": "file",
+				"bundle_info": {
+					"extensions": {
+						"dll": 2,
+						"html": 6,
+						"ini": 2,
+						"md": 1,
+						"mo": 1,
+						"py": 73,
+						"tsv": 2,
+						"typed": 1
+					},
+					"file_types": {
+						"HTML": 6,
+						"Portable Executable": 2,
+						"unknown": 81
+					},
+					"highest_datetime": "2026-12-17 20:51:26",
+					"lowest_datetime": "2026-11-19 03:31:28",
+					"num_children": 89,
+					"type": "ZIP",
+					"uncompressed_size": 5320502
+				},
+				"contenthash": "e0c7c4dc00901c305eef8ffdfcecc208",
+				"filecondis": {
+					"dhash": "0000000000070600",
+					"raw_md5": "b2c07d44bc8bd23b3ab17a7941645409"
+				},
+				"first_submission_date": 1797532189,
+				"last_analysis_date": 1797532189,
+				"last_analysis_results": {
+					"ALYac": {
+						"category": "undetected",
+						"engine_name": "ALYac",
+						"engine_update": "20261217",
+						"engine_version": "2.0.0.10",
+						"method": "blacklist",
+						"result": null
+					},
+					"APEX": {
+						"category": "type-unsupported",
+						"engine_name": "APEX",
+						"engine_update": "20261216",
+						"engine_version": "6.855",
+						"method": "blacklist",
+						"result": null
+					},
+					"AVG": {
+						"category": "undetected",
+						"engine_name": "AVG",
+						"engine_update": "20261217",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Acronis": {
+						"category": "undetected",
+						"engine_name": "Acronis",
+						"engine_update": "20240328",
+						"engine_version": "1.2.0.121",
+						"method": "blacklist",
+						"result": null
+					},
+					"AhnLab-V3": {
+						"category": "undetected",
+						"engine_name": "AhnLab-V3",
+						"engine_update": "20261217",
+						"engine_version": "3.31.0.10740",
+						"method": "blacklist",
+						"result": null
+					},
+					"Antiy-AVL": {
+						"category": "undetected",
+						"engine_name": "Antiy-AVL",
+						"engine_update": "20261217",
+						"engine_version": "3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Arcabit": {
+						"category": "undetected",
+						"engine_name": "Arcabit",
+						"engine_update": "20261217",
+						"engine_version": "2025.0.0.23",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast": {
+						"category": "undetected",
+						"engine_name": "Avast",
+						"engine_update": "20261217",
+						"engine_version": "23.9.8494.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avast-Mobile": {
+						"category": "undetected",
+						"engine_name": "Avast-Mobile",
+						"engine_update": "20261217",
+						"engine_version": "261217-00",
+						"method": "blacklist",
+						"result": null
+					},
+					"Avira": {
+						"category": "undetected",
+						"engine_name": "Avira",
+						"engine_update": "20261217",
+						"engine_version": "8.3.3.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefender": {
+						"category": "undetected",
+						"engine_name": "BitDefender",
+						"engine_update": "20261217",
+						"engine_version": "7.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"BitDefenderFalx": {
+						"category": "type-unsupported",
+						"engine_name": "BitDefenderFalx",
+						"engine_update": "20261022",
+						"engine_version": "2.0.936",
+						"method": "blacklist",
+						"result": null
+					},
+					"CAT-QuickHeal": {
+						"category": "undetected",
+						"engine_name": "CAT-QuickHeal",
+						"engine_update": "20261216",
+						"engine_version": "22.00",
+						"method": "blacklist",
+						"result": null
+					},
+					"CMC": {
+						"category": "undetected",
+						"engine_name": "CMC",
+						"engine_update": "20261217",
+						"engine_version": "2.4.2022.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"CTX": {
+						"category": "undetected",
+						"engine_name": "CTX",
+						"engine_update": "20261217",
+						"engine_version": "2026.10.27.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"ClamAV": {
+						"category": "undetected",
+						"engine_name": "ClamAV",
+						"engine_update": "20261217",
+						"engine_version": "1.5.5.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"CrowdStrike": {
+						"category": "undetected",
+						"engine_name": "CrowdStrike",
+						"engine_update": "20230417",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cylance": {
+						"category": "type-unsupported",
+						"engine_name": "Cylance",
+						"engine_update": "20261209",
+						"engine_version": "3.0.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Cynet": {
+						"category": "undetected",
+						"engine_name": "Cynet",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.4",
+						"method": "blacklist",
+						"result": null
+					},
+					"DeepInstinct": {
+						"category": "undetected",
+						"engine_name": "DeepInstinct",
+						"engine_update": "20261213",
+						"engine_version": "5.0.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"DrWeb": {
+						"category": "undetected",
+						"engine_name": "DrWeb",
+						"engine_update": "20261217",
+						"engine_version": "7.0.77.11251",
+						"method": "blacklist",
+						"result": null
+					},
+					"ESET-NOD32": {
+						"category": "undetected",
+						"engine_name": "ESET-NOD32",
+						"engine_update": "20261217",
+						"engine_version": "18.2.18.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Elastic": {
+						"category": "undetected",
+						"engine_name": "Elastic",
+						"engine_update": "20261217",
+						"engine_version": "4.0.308",
+						"method": "blacklist",
+						"result": null
+					},
+					"Emsisoft": {
+						"category": "undetected",
+						"engine_name": "Emsisoft",
+						"engine_update": "20261217",
+						"engine_version": "2024.8.0.61147",
+						"method": "blacklist",
+						"result": null
+					},
+					"F-Secure": {
+						"category": "undetected",
+						"engine_name": "F-Secure",
+						"engine_update": "20261217",
+						"engine_version": "18.10.1547.307",
+						"method": "blacklist",
+						"result": null
+					},
+					"Fortinet": {
+						"category": "undetected",
+						"engine_name": "Fortinet",
+						"engine_update": "20261217",
+						"engine_version": "7.0.48.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"GData": {
+						"category": "undetected",
+						"engine_name": "GData",
+						"engine_update": "20261217",
+						"engine_version": "GD:27.47098AVA:64.32344",
+						"method": "blacklist",
+						"result": null
+					},
+					"Google": {
+						"category": "undetected",
+						"engine_name": "Google",
+						"engine_update": "20261217",
+						"engine_version": "1797526854",
+						"method": "blacklist",
+						"result": null
+					},
+					"Gridinsoft": {
+						"category": "undetected",
+						"engine_name": "Gridinsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.0.264.174",
+						"method": "blacklist",
+						"result": null
+					},
+					"Ikarus": {
+						"category": "undetected",
+						"engine_name": "Ikarus",
+						"engine_update": "20261217",
+						"engine_version": "6.5.4.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Jiangmin": {
+						"category": "undetected",
+						"engine_name": "Jiangmin",
+						"engine_update": "20261216",
+						"engine_version": "16.0.100",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7AntiVirus": {
+						"category": "undetected",
+						"engine_name": "K7AntiVirus",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61816",
+						"method": "blacklist",
+						"result": null
+					},
+					"K7GW": {
+						"category": "undetected",
+						"engine_name": "K7GW",
+						"engine_update": "20261217",
+						"engine_version": "14.112.61814",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kaspersky": {
+						"category": "undetected",
+						"engine_name": "Kaspersky",
+						"engine_update": "20261217",
+						"engine_version": "22.0.1.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"Kingsoft": {
+						"category": "undetected",
+						"engine_name": "Kingsoft",
+						"engine_update": "20261217",
+						"engine_version": "None",
+						"method": "blacklist",
+						"result": null
+					},
+					"Lionic": {
+						"category": "undetected",
+						"engine_name": "Lionic",
+						"engine_update": "20261217",
+						"engine_version": "8.16",
+						"method": "blacklist",
+						"result": null
+					},
+					"Malwarebytes": {
+						"category": "undetected",
+						"engine_name": "Malwarebytes",
+						"engine_update": "20261217",
+						"engine_version": "3.1.0.303",
+						"method": "blacklist",
+						"result": null
+					},
+					"MaxSecure": {
+						"category": "undetected",
+						"engine_name": "MaxSecure",
+						"engine_update": "20261217",
+						"engine_version": "4.0.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"McAfeeD": {
+						"category": "undetected",
+						"engine_name": "McAfeeD",
+						"engine_update": "20261217",
+						"engine_version": "1.2.0.17082",
+						"method": "blacklist",
+						"result": null
+					},
+					"MicroWorld-eScan": {
+						"category": "undetected",
+						"engine_name": "MicroWorld-eScan",
+						"engine_update": "20261217",
+						"engine_version": "14.0.409.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"Microsoft": {
+						"category": "undetected",
+						"engine_name": "Microsoft",
+						"engine_update": "20261217",
+						"engine_version": "1.26110",
+						"method": "blacklist",
+						"result": null
+					},
+					"NANO-Antivirus": {
+						"category": "undetected",
+						"engine_name": "NANO-Antivirus",
+						"engine_update": "20261217",
+						"engine_version": "1.0.170.26895",
+						"method": "blacklist",
+						"result": null
+					},
+					"Paloalto": {
+						"category": "type-unsupported",
+						"engine_name": "Paloalto",
+						"engine_update": "20261217",
+						"engine_version": "0.9.0.1003",
+						"method": "blacklist",
+						"result": null
+					},
+					"Panda": {
+						"category": "undetected",
+						"engine_name": "Panda",
+						"engine_update": "20261217",
+						"engine_version": "4.6.4.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Rising": {
+						"category": "undetected",
+						"engine_name": "Rising",
+						"engine_update": "20261217",
+						"engine_version": "25.0.0.28",
+						"method": "blacklist",
+						"result": null
+					},
+					"SUPERAntiSpyware": {
+						"category": "undetected",
+						"engine_name": "SUPERAntiSpyware",
+						"engine_update": "20261217",
+						"engine_version": "5.6.0.1032",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sangfor": {
+						"category": "undetected",
+						"engine_name": "Sangfor",
+						"engine_update": "20261214",
+						"engine_version": "2.22.3.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SentinelOne": {
+						"category": "undetected",
+						"engine_name": "SentinelOne",
+						"engine_update": "20260924",
+						"engine_version": "7.8.0.2",
+						"method": "blacklist",
+						"result": null
+					},
+					"Skyhigh": {
+						"category": "undetected",
+						"engine_name": "Skyhigh",
+						"engine_update": "20261217",
+						"engine_version": "v2021.2.0+4045",
+						"method": "blacklist",
+						"result": null
+					},
+					"Sophos": {
+						"category": "undetected",
+						"engine_name": "Sophos",
+						"engine_update": "20261217",
+						"engine_version": "3.7.2.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Symantec": {
+						"category": "undetected",
+						"engine_name": "Symantec",
+						"engine_update": "20261217",
+						"engine_version": "1.22.0.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"SymantecMobileInsight": {
+						"category": "type-unsupported",
+						"engine_name": "SymantecMobileInsight",
+						"engine_update": "20260123",
+						"engine_version": "2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TACHYON": {
+						"category": "undetected",
+						"engine_name": "TACHYON",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.02",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tamiza": {
+						"category": "undetected",
+						"engine_name": "Tamiza",
+						"engine_update": "20261217",
+						"engine_version": "0.36.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Tencent": {
+						"category": "undetected",
+						"engine_name": "Tencent",
+						"engine_update": "20261217",
+						"engine_version": "1.0.0.1",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trapmine": {
+						"category": "type-unsupported",
+						"engine_name": "Trapmine",
+						"engine_update": "20261208",
+						"engine_version": "4.0.19.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrellixENS": {
+						"category": "undetected",
+						"engine_name": "TrellixENS",
+						"engine_update": "20261217",
+						"engine_version": "6.0.6.653",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro": {
+						"category": "undetected",
+						"engine_name": "TrendMicro",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"TrendMicro-HouseCall": {
+						"category": "undetected",
+						"engine_name": "TrendMicro-HouseCall",
+						"engine_update": "20261217",
+						"engine_version": "24.550.0.1002",
+						"method": "blacklist",
+						"result": null
+					},
+					"Trustlook": {
+						"category": "failure",
+						"engine_name": "Trustlook",
+						"engine_update": "20261217",
+						"engine_version": "1.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VBA32": {
+						"category": "undetected",
+						"engine_name": "VBA32",
+						"engine_update": "20261217",
+						"engine_version": "5.8.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"VIPRE": {
+						"category": "undetected",
+						"engine_name": "VIPRE",
+						"engine_update": "20261217",
+						"engine_version": "6.0.0.35",
+						"method": "blacklist",
+						"result": null
+					},
+					"Varist": {
+						"category": "undetected",
+						"engine_name": "Varist",
+						"engine_update": "20261217",
+						"engine_version": "6.6.1.3",
+						"method": "blacklist",
+						"result": null
+					},
+					"ViRobot": {
+						"category": "undetected",
+						"engine_name": "ViRobot",
+						"engine_update": "20261217",
+						"engine_version": "2026-12-17.04",
+						"method": "blacklist",
+						"result": null
+					},
+					"VirIT": {
+						"category": "undetected",
+						"engine_name": "VirIT",
+						"engine_update": "20261217",
+						"engine_version": "9.5.1361",
+						"method": "blacklist",
+						"result": null
+					},
+					"Webroot": {
+						"category": "undetected",
+						"engine_name": "Webroot",
+						"engine_update": "20250227",
+						"engine_version": "1.9.0.8",
+						"method": "blacklist",
+						"result": null
+					},
+					"Xcitium": {
+						"category": "undetected",
+						"engine_name": "Xcitium",
+						"engine_update": "20261217",
+						"engine_version": "39186",
+						"method": "blacklist",
+						"result": null
+					},
+					"Yandex": {
+						"category": "undetected",
+						"engine_name": "Yandex",
+						"engine_update": "20261217",
+						"engine_version": "5.5.2.24",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zillya": {
+						"category": "undetected",
+						"engine_name": "Zillya",
+						"engine_update": "20261217",
+						"engine_version": "2.0.0.5756",
+						"method": "blacklist",
+						"result": null
+					},
+					"ZoneAlarm": {
+						"category": "undetected",
+						"engine_name": "ZoneAlarm",
+						"engine_update": "20261216",
+						"engine_version": "6.29-121127822",
+						"method": "blacklist",
+						"result": null
+					},
+					"Zoner": {
+						"category": "undetected",
+						"engine_name": "Zoner",
+						"engine_update": "20261217",
+						"engine_version": "2.2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"alibabacloud": {
+						"category": "undetected",
+						"engine_name": "alibabacloud",
+						"engine_update": "20250321",
+						"engine_version": "2.2.0",
+						"method": "blacklist",
+						"result": null
+					},
+					"huorong": {
+						"category": "undetected",
+						"engine_name": "huorong",
+						"engine_update": "20261217",
+						"engine_version": "a1e60fb:a1e60fb:e50c7b7:e50c7b7",
+						"method": "blacklist",
+						"result": null
+					}
+				},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 1,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 6,
+					"undetected": 66
+				},
+				"last_modification_date": 1797532220,
+				"last_submission_date": 1797532189,
+				"magic": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+				"magika": "ZIP",
+				"md5": "c66f2eb9c70a35bd0c3de3e07098c63b",
+				"meaningful_name": "addon.nvda-addon",
+				"names": [
+					"addon.nvda-addon"
+				],
+				"reputation": 0,
+				"sha1": "22d911fa62ccb87ba6973515c86c24d6c0381c28",
+				"sha256": "16e49ad2586a931a9a0433ed99b774d6f0c3cd548e5e482a45d923d76b298b78",
+				"size": 1720315,
+				"ssdeep": "49152:C+ZKjupjd6F9ZWWxlSbDO+2rO+JnYR92dUxkl:CSi26F90WibDjT+JnYD2Oql",
+				"tags": [
+					"contains-pe",
+					"zip"
+				],
+				"times_submitted": 1,
+				"tlsh": "T1C78533028CC106F3CBE68F7D99E0C5FAC668524583B5A4B82DD41B53403F99ABFBD528",
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"trid": [
+					{
+						"file_type": "ZIP compressed archive",
+						"probability": 100
+					}
+				],
+				"type_description": "ZIP",
+				"type_extension": "zip",
+				"type_tag": "zip",
+				"type_tags": [
+					"compressed",
+					"zip"
+				],
+				"unique_sources": 1,
+				"vhash": "cadd6bd8b407c18f3c7aac9ba8a3721b"
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/13495"
+}
