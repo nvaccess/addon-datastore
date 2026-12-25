@@ -1,0 +1,39 @@
+{
+	"addonId": "espeakAdvanced",
+	"displayName": "eSpeak NG Advanced",
+	"URL": "https://github.com/animeshahilya/espeak-ng/releases/download/v2.20/espeakAdvanced-1.4.0.nvda-addon",
+	"description": "The eSpeak NG Advanced fork as an NVDA voice: the engine and voice data of the eSpeak NG Advanced Android app, with its pronunciation fixes for Indian languages and its newer upstream eSpeak NG fixes.\nOn 64-bit NVDA it can also read chosen languages with its own natural voices, downloaded from its settings.\nIt works like NVDA's built-in eSpeak NG, which stays available beside it, unchanged.",
+	"sha256": "60771d9a5459ad27abe760586c53e99488e0281b1afe3e82c78c3ae9c8f8a6f2",
+	"addonVersionName": "1.4.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 4,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "animeshahilya",
+	"sourceURL": "https://github.com/animeshahilya/espeak-ng",
+	"license": "GPL v3",
+	"homepage": "https://github.com/animeshahilya/espeak-ng/tree/android/nvda-addon",
+	"changelog": "Natural voices now also work on computers where a Windows file they need was missing. Before, eSpeak kept reading and nothing said why.\nWhen a natural voice does not work, NVDA now says so, with the reason.\nThe Natural voices page is always in NVDA's settings. While another synthesizer is in use, it says how to switch.\nSix new Kokoro voices for long reading, such as books, in American and British English.\nNew language: Tajik.\nNumbers in every script's digits are read, and many languages say numbers better.\nNew settings, off by default: Read Japanese kanji, and in Mixed-language options, Spanish, French, German, Italian and Portuguese phrases inside other text.\nWith text that mixes languages, the voice no longer jumps to another language and back.\nPocket TTS, Paradee and Japanese voices can be imported, and imported British English voices that stayed silent now speak.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-3.0.html",
+	"submissionTime": 1798183104000,
+	"translations": [
+		{
+			"language": "hi",
+			"displayName": "eSpeak NG Advanced",
+			"description": "eSpeak NG Advanced, NVDA की एक आवाज़ के रूप में: eSpeak NG Advanced Android ऐप का इंजन और डेटा, भारतीय भाषाओं के उच्चारण में सुधार और नए eSpeak NG के सुधारों के साथ।\n64-बिट NVDA पर यह चुनी हुई भाषाएँ अपनी नेचुरल आवाज़ों में भी पढ़ सकता है, जो इसकी सेटिंग से डाउनलोड होती हैं।\nयह NVDA के अपने eSpeak NG की तरह काम करता है, जो बिना बदले इसके साथ उपलब्ध रहता है।",
+			"changelog": "Natural voices now also work on computers where a Windows file they need was missing. Before, eSpeak kept reading and nothing said why.\nWhen a natural voice does not work, NVDA now says so, with the reason.\nThe Natural voices page is always in NVDA's settings. While another synthesizer is in use, it says how to switch.\nSix new Kokoro voices for long reading, such as books, in American and British English.\nNew language: Tajik.\nNumbers in every script's digits are read, and many languages say numbers better.\nNew settings, off by default: Read Japanese kanji, and in Mixed-language options, Spanish, French, German, Italian and Portuguese phrases inside other text.\nWith text that mixes languages, the voice no longer jumps to another language and back.\nPocket TTS, Paradee and Japanese voices can be imported, and imported British English voices that stayed silent now speak."
+		}
+	]
+}
