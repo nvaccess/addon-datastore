@@ -1,0 +1,82 @@
+{
+	"addonId": "netSesTTS",
+	"displayName": "Net Ses TTS",
+	"URL": "https://github.com/omer95goktas/netSesTTS/releases/download/v1.0.4/netSesTTS-1.0.4.nvda-addon",
+	"description": "Turkish speech synthesizer add-on for NVDA powered by the native x86/x64 NetOkur synthesis engine for 9 classic Sestek Turkish voices (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan, and Ersin).\nVoices are not bundled inside the add-on package; download and manage them on demand via NVDA Menu -> Tools -> Net Ses TTS -> Voice Manager.\nIncludes a built-in Document Reader & WAV/MP3 Audio Converter and an independent live/personal Turkish pronunciation dictionary.\nDistributed free of charge for non-commercial accessibility use with Sestek voice permission (see SESTEK_LICENSE_NOTICE.md).",
+	"sha256": "106289178ea54325581c01b17ad75643121e33be76ef8e6999fb143399f9d7c5",
+	"addonVersionName": "1.0.4",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 4
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/netSesTTS",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/netSesTTS",
+	"changelog": "Changes in 1.0.4:\n- Replaced the Gül (16 kHz) \"kipini\" -> \"ki pini\" acoustic fix with a cleaner doubled-initial-\"k\" rule (\"kip\" -> \"kkip\") covering \"kip\" and its Turkish inflections (e.g. kip, kipe, kipi, kipin, kipine, kipini, kipinde, kipinden, kipimiz, kipiniz, kipidir, kipler, kipleri, kipte, kipten, kiple, kipli, kipsiz, kipmiş) across all modes including \"Read strictly literally\" (visible and disableable as \"kip\" in Pronunciation Dictionary Manager). This eliminates both the \"g\" sound and the stretched \"i\" without inserting a pause, while leaving other voices and unrelated words (ekip, takip, rakip, kıpır, Kipa, kiprik) untouched.",
+	"licenseURL": "https://github.com/omer95goktas/netSesTTS/blob/main/SESTEK_LICENSE_NOTICE.md",
+	"submissionTime": 1797769874000,
+	"translations": [
+		{
+			"language": "tr",
+			"displayName": "Net Ses TTS",
+			"description": "9 klasik Sestek Türkçe sesini (Gül, Klasik Gül, Gül Plus, Gül HD Premium, Levent, Levent Plus, Levent Klasik, Sinan ve Ersin) yerel 32-bit ve 64-bit NetOkur sentez motoruyla doğrudan NVDA'da çalıştıran Türkçe konuşma sentezleyici eklentisi. Ses dosyaları eklenti paketine gömülü değildir; NVDA Menüsü > Araçlar > Net Ses TTS > Ses Yöneticisi üzerinden indirilebilir ve yönetilebilir. Yerleşik Belge Okuyucu ve WAV/MP3 ses dönüştürücü ile bağımsız canlı/kişisel Türkçe telaffuz sözlüğü içerir. Görme engelli kullanıcılar için ücretsiz ve ticari olmayan erişilebilirlik kullanımı amacıyla sunulmaktadır (bkz. SESTEK_LICENSE_NOTICE.md).",
+			"changelog": "Sürüm 1.0.4 ile yaptığım yenilik ve düzeltmeler:\n- Yalnızca Gül (16 kHz) sesindeki eski \"kipini\" -> \"ki pini\" akustik düzeltmesini kaldırıp yerine \"kip\" ve tüm Türkçe ekli biçimlerinde (kip, kipe, kipi, kipin, kipine, kipini, kipinde, kipinden, kipimiz, kipiniz, kipidir, kipler, kipleri, kipte, kipten, kiple, kipli, kipsiz, kipmiş) baştaki \"k\" harfini çiftleyen (\"kip\" -> \"kkip\") daha temiz kuralı ekledim. Bu düzeltme Tam ham okuma dahil tüm modlarda çalışır ve Telaffuz Sözlüğü'nde \"kip\" adıyla istenirse devre dışı bırakılabilir; duraklama veya \"i\" uzaması yapmadan baştaki \"k\" sesini netleştirir. Diğer sesler ile ekip, takip, rakip, kıpır, Kipa, kiprik gibi ilgisiz kelimeler etkilenmez."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/106289178ea54325581c01b17ad75643121e33be76ef8e6999fb143399f9d7c5",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "106289178ea54325581c01b17ad75643121e33be76ef8e6999fb143399f9d7c5",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000070600",
+					"raw_md5": "07fb4fc1041877b050a62171ddf73e9c"
+				},
+				"first_submission_date": 1797769878,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797769880,
+				"last_submission_date": 1797769878,
+				"md5": "f003cf54f9945469067cb07db0713764",
+				"names": [],
+				"reputation": 0,
+				"sha1": "0ea87f05abd99d156ff01f8c28060680a0b47761",
+				"sha256": "106289178ea54325581c01b17ad75643121e33be76ef8e6999fb143399f9d7c5",
+				"size": 1723245,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/13495"
+}
