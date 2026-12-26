@@ -1,0 +1,42 @@
+{
+	"addonId": "soundWave",
+	"displayName": "soundWave: Faster-than-realtime text-to-audio renderer",
+	"URL": "https://github.com/OnjLouis/soundWave/releases/download/v1.2.21/soundWave-1.2.21.nvda-addon",
+	"description": "Render text to an audio file using supported NVDA synthesizers.",
+	"sha256": "5ab4367799d297c7fb11db9352a3e838aa8498fb2b9b9d673a01eadfae937987",
+	"addonVersionName": "1.2.21",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 2,
+		"patch": 21
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Andre Louis",
+	"sourceURL": "https://github.com/OnjLouis/soundWave",
+	"license": "GPL v2",
+	"homepage": "https://github.com/OnjLouis/soundWave",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798298156000,
+	"translations": [
+		{
+			"language": "pl",
+			"displayName": "soundWave: konwersja tekstu na dźwięk szybciej niż w czasie rzeczywistym",
+			"description": "Zapisuje tekst w pliku audio za pomocą obsługiwanych syntezatorów NVDA."
+		},
+		{
+			"language": "uk",
+			"displayName": "soundWave",
+			"description": "Перетворює текст на аудіофайли за допомогою встановлених синтезаторів мовлення NVDA. Підтримує текст із буфера обміну, текстові файли, папки з текстовими файлами та введений або вставлений текст. Зберігає аудіо у форматі WAV, а за наявності ffmpeg — також у форматах MP3, FLAC і M4A. Щоб відкрити додаток, натисніть NVDA+Ctrl+=."
+		}
+	]
+}
