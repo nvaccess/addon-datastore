@@ -1,0 +1,85 @@
+{
+	"addonId": "wifiInfo",
+	"displayName": "Informações da rede",
+	"URL": "https://github.com/franciscoarsfigueiredo/wifiInfo/releases/download/v2.1.3/wifiInfo.nvda-addon",
+	"description": "Mostra janela com SSID Wi-Fi, password, IP local, gateway, IP externo e teste de velocidade (nvda+alt+n)",
+	"sha256": "e450e3de5245eef4ba9480c33d8bfaf65461698646670ec6891266cd3e72b8b2",
+	"addonVersionName": "2.1.3",
+	"addonVersionNumber": {
+		"major": 2,
+		"minor": 1,
+		"patch": 3
+	},
+	"minNVDAVersion": {
+		"major": 2019,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "francisco figueiredo e nuno costa",
+	"sourceURL": "https://github.com/franciscoarsfigueiredo/wifiInfo",
+	"license": "GPL v2",
+	"homepage": "https://github.com/franciscoarsfigueiredo/wifiInfo/releases/latest/download/wifiInfo.nvda-addon",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1797428100000,
+	"translations": [
+		{
+			"language": "pt_PT",
+			"displayName": "obter dados da rede",
+			"description": "obter dados da rede pressionando nvda + alt + n"
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "obter dados da rede",
+			"description": "obter dados da rede pressionando nvda + alt + n"
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/e450e3de5245eef4ba9480c33d8bfaf65461698646670ec6891266cd3e72b8b2",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "e450e3de5245eef4ba9480c33d8bfaf65461698646670ec6891266cd3e72b8b2",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000020300",
+					"raw_md5": "5487959e12704cb907dc91f1b490ba1d"
+				},
+				"first_submission_date": 1797428113,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1797428115,
+				"last_submission_date": 1797428113,
+				"md5": "4775a22029ee1c19034a6d3013747e8f",
+				"names": [],
+				"reputation": 0,
+				"sha1": "8634777c3c2ad277c1748eeeae9d62de6f020268",
+				"sha256": "e450e3de5245eef4ba9480c33d8bfaf65461698646670ec6891266cd3e72b8b2",
+				"size": 990604,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/8270"
+}
