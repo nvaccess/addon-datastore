@@ -12,7 +12,7 @@ class MajorMinorPatch:
 	patch: int = 0
 
 	@classmethod
-	def getFromStr(cls, version: str) -> "MajorMinorPatch":
+	def getFromStr(cls, version: str) -> MajorMinorPatch:
 		versionParts = version.split(".")
 		versionLen = len(versionParts)
 		if versionLen < 2 or versionLen > 3:
