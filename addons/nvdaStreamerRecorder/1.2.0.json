@@ -1,0 +1,39 @@
+{
+	"addonId": "nvdaStreamerRecorder",
+	"displayName": "NVDA Streamer Video Recorder",
+	"URL": "https://github.com/klmlt2008khang-hash/nvdaStreamerRecorder/releases/download/v1.2.0/nvdaStreamerRecorder-1.2.0.nvda-addon",
+	"description": "Accessible desktop and Streamer Webcam Picture-in-Picture (PiP) video recording studio for NVDA (NVDA+V) with kernel-level NVDA speech exclusion via Windows WASAPI Process Loopback.\nKey capabilities:\n- Zero virtual audio cables: isolates nvda.exe directly at the Windows audio mixer so you hear NVDA in your headphones while the recorded MP4 contains 0% NVDA speech.\n- Speakers Max mode: real-time WASAPI per-PID audio session metering and speech hooks automatically mute the microphone while NVDA speaks when using external speakers.\n- Streamer Webcam PiP overlay: anti-aliased Bubble Circle, Rounded 16:9, and Flat 16:9 frames with 4-corner placement, border colors, physical PnP camera priority, and spoken framing/lighting checks (NVDA+V then K).\n- Capture-excluded Control Hub (NVDA+V twice or U) and Settings (S) hidden from the recorded screen via WDA_EXCLUDEFROMCAPTURE, plus 1-click FFmpeg setup (F), GPU H.264 acceleration, crash-safe segments, and full English & Vietnamese localization.\nFounded by Nguyen Van Khang — Support: k90421173@gmail.com.",
+	"sha256": "101bce20bcc527b578aa8453d45d2aff4f56bab282992f7493d5c2e334b62a40",
+	"addonVersionName": "1.2.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2023,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Nguyễn Văn Khang",
+	"sourceURL": "https://github.com/klmlt2008khang-hash/nvdaStreamerRecorder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/klmlt2008khang-hash/nvdaStreamerRecorder",
+	"changelog": "- Version 1.2.0:\n  - Full international English and Vietnamese localization across every feature name, Input Gestures category/descriptions, NVDA Tools menu, NVDA Settings panel, Studio Control Hub, spoken feedback, and shortcut help (complete 220-string gettext catalog compiled in `locale/vi`).\n  - Upgraded English technical documentation (`doc/en/readme.html`) with system architecture diagram, complete shortcut reference, setup & troubleshooting guide, and NVDA 2026.3.3 compatibility validation.\n  - Improved Python 3.7+ type compatibility for NVDA 2023.1+, non-localized framing classifier logic, preserved device selection on rescan, and safe widget lifecycle guards.\n- Version 1.1.0: Full FFmpeg 9.1+ DirectShow physical webcam detection (`[in#0]` parser + physical PnP camera priority + warmup framing analyzer), fixed Windows WASAPI Process Loopback `AUDCLNT_E_INVALID_STREAM_FLAG` (`0x88890021`) so 100% of PC/video stereo audio records cleanly with 0% NVDA speech, and added real-time WASAPI per-PID session peak + `speech.pre_speech` tracking for all synths (including Google TTS).\n- Version 1.0.5: Added official support email (k90421173@gmail.com) and certified Red Founder Seal in Help & Documentation.\n- Version 1.0.4: Official Edition founded by Nguyen Van Khang.\n- Version 1.0.3: Full FFmpeg 8/9+ compatibility and instant audio pipe priming.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798348931000,
+	"translations": [
+		{
+			"language": "vi",
+			"displayName": "Quay Video Streamer NVDA (NVDA Streamer Video Recorder)",
+			"description": "Giải pháp quay video màn hình và góc Webcam Streamer chuyên nghiệp dành cho người dùng NVDA (NVDA+V), tích hợp công nghệ tách sạch 100% tiếng đọc màn hình khỏi bản ghi ngay tại nhân Windows WASAPI Process Loopback mà không cần cài cáp âm thanh ảo.\nTính năng nổi bật:\n- Tách sạch tiếng NVDA cấp nhân Windows: Nghe đầy đủ giọng đọc NVDA qua tai nghe khi thao tác, trong khi video MP4 xuất ra sạch hoàn toàn tiếng đọc màn hình.\n- Chế độ tối đa Loa ngoài: Cảm biến âm lượng phiên WASAPI theo PID kết hợp hook giọng nói tự động ngắt Micro khi NVDA phát tiếng ra loa ngoài.\n- Góc Webcam Streamer chống răng cưa: Khung tròn Bubble, Bo góc 16:9, Chữ nhật phẳng, đặt 4 góc màn hình, ưu tiên Webcam vật lý và trợ lý giọng nói kiểm tra góc mặt & độ sáng (NVDA+V rồi K).\n- Bảng điều khiển tàng hình khỏi video quay (WDA_EXCLUDEFROMCAPTURE), tự tải FFmpeg 1 chạm (F), tăng tốc GPU H.264, ghi phân đoạn chống lỗi và hỗ trợ song ngữ chuẩn Tiếng Anh & Tiếng Việt.\nSáng lập bởi Nguyễn Văn Khang — Hỗ trợ: k90421173@gmail.com.",
+			"changelog": "- Phiên bản 1.2.0:\n  - Chuẩn hóa và đồng bộ 100% tên chức năng, bảng thao tác Input Gestures, menu Công cụ, Cài đặt NVDA, Bảng điều khiển Studio, phản hồi giọng nói và bảng trợ giúp sang chuẩn song ngữ Tiếng Anh & Tiếng Việt (biên dịch đầy đủ bộ 220 chuỗi dịch gettext trong locale/vi).\n  - Nâng cấp toàn diện tài liệu kỹ thuật Tiếng Anh (doc/en/readme.html) và Tiếng Việt (doc/vi/readme.html), bổ sung sơ đồ kiến trúc, hướng dẫn xử lý sự cố và kiểm định tương thích NVDA 2026.3.3.\n  - Cải thiện tương thích Python 3.7+ cho NVDA 2023.1+, giữ nguyên thiết bị đã chọn khi quét lại Cam/Mic và tăng cường an toàn vòng đời giao diện.\n- Phiên bản 1.1.0: Nhận diện chuẩn xác Webcam vật lý trên FFmpeg 9.1+, sửa triệt để lỗi cờ WASAPI Process Loopback (0x88890021) giúp thu 100% âm thanh máy tính sạch 0% tiếng NVDA, và cảm biến mức đỉnh phiên WASAPI theo PID cho mọi bộ đọc (kể cả Google TTS).\n- Phiên bản 1.0.5: Bổ sung email hỗ trợ chính thức (k90421173@gmail.com) và dấu xác nhận sáng lập trong Tài liệu & Trợ giúp.\n- Phiên bản 1.0.4: Phiên bản chính thức do Nguyễn Văn Khang sáng lập.\n- Phiên bản 1.0.3: Tương thích đầy đủ FFmpeg 8/9+ và khởi tạo đường ống âm thanh tức thì."
+		}
+	]
+}
