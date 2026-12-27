@@ -1,0 +1,32 @@
+{
+	"addonId": "win11_access",
+	"displayName": "Accessibility enhancement for windows 11",
+	"URL": "https://github.com/Bibeksharma5/win11_access/releases/download/V1.3/win11_access.nvda-addon",
+	"description": "This add-on provides lightweight but important accessibility enhancements for Windows 11, inspired by Windows App Essentials.",
+	"sha256": "45a766365be356889d2ea8f2666d77e69d19d33866448baa5a86b3c36b0f2ee3",
+	"addonVersionName": "1.3",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 3,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Bibek Sharma Dhakal",
+	"sourceURL": "https://github.com/Bibeksharma5/win11_access",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Bibeksharma5/win11_access",
+	"changelog": "## Version 1.3:\n- New WinUI 3 Windows 11 Search: Replaces the raw \"RunUX.Palettes.ViewModels.PaletteItemViewModel\" placeholder announcement when typing in the search box with the actual result item name and position, and suppresses the repetitive \"Expanded\" announcement on document results (leaving classic Windows Search unaffected).\n- Windows Clock: Announces the warning text above the \"Change power settings\" link in the Alarms section when the link receives focus.\n- Bug fixed: Fixed the slowness issue while navigating list in some WinUI interface such as windows share dialog etc.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798377995000,
+	"translations": []
+}
