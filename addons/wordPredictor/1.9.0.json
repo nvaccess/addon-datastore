@@ -47,5 +47,47 @@
 			"description": "Bi karanîna analîza n-gramê bi nermkirina Kneser-Ney, temaşe dike ka hûn çi dinivîsin û peyva din pêşbînî dike. Pêşbînî bi rêya motora axaftinê ya NVDA-yê têne ragihandin û dikarin bi bişkokên NVDA+Control+hejmaran (1 heta 0) werin pejirandin. Bi demê re ji nivîsandina we fêr dibe. Pêşbînîkirina qismî ya peyvan û tespîtkirina otomatîk a termînalê û navnîşek derxistina sepanên xwerû û panelek mîhengan vedihewîne.",
 			"changelog": "Safer typing: accepting a prediction no longer scrambles or deletes text if you keep typing, and punctuation cleanup cannot erase newer characters. New forget-a-word and clear-all-learning options, cleaner learning that skips email/URL/digit fragments, and small atomic learning saves that do not stall typing. The bundled neural predictor now actually loads and predicts, but only as an experimental opt-in that defaults off, loads after startup in the background, and falls back to n-gram predictions on any failure."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/a2b9abf547c89c9240846635eb0ee1faf2dfef441cfbb4e8ed5c774dbe27db01",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "a2b9abf547c89c9240846635eb0ee1faf2dfef441cfbb4e8ed5c774dbe27db01",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000000302",
+					"raw_md5": "a2fe27e40fdf32ca6b8296cc503576ed"
+				},
+				"first_submission_date": 1798487179,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798487185,
+				"last_submission_date": 1798487179,
+				"md5": "036712a2c6739693c2d104e55436f85f",
+				"names": [],
+				"reputation": 0,
+				"sha1": "08523cd5388d604d71bbff868fb89542311cd381",
+				"sha256": "a2b9abf547c89c9240846635eb0ee1faf2dfef441cfbb4e8ed5c774dbe27db01",
+				"size": 32358873,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
