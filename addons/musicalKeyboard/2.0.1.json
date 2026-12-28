@@ -1,0 +1,32 @@
+{
+	"addonId": "musicalKeyboard",
+	"displayName": "Musical Keyboard",
+	"URL": "https://github.com/Blindtechagent/musicalKeyboard/releases/download/v2.0.1/musicalKeyboard-2.0.1.nvda-addon",
+	"description": "Plays 35 instruments from the keys of your computer keyboard, through NVDA's own sound output.\n                        Notes ring while their key is held, the octave and the volume move with a key press, and a second instrument can be played underneath the first.\n                        What you play can be recorded, saved under a name, and played again later.\n                        Every instrument is played from recordings of the real instrument.",
+	"sha256": "e5cd8e7159cd3567af406ae6da19c3d823fdb77a8e2e2ef83dfb167611f04005",
+	"addonVersionName": "2.0.1",
+	"addonVersionNumber": {
+		"major": 2,
+		"minor": 0,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2023,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Pawan Kumar",
+	"sourceURL": "https://github.com/Blindtechagent/musicalKeyboard",
+	"license": "GPL v2",
+	"homepage": "https://github.com/Blindtechagent/musicalKeyboard",
+	"changelog": "2.0.1\nThe switch is now NVDA+Shift+U. NVDA+Shift+L is one of NVDA's own commands, and the add-on was taking it away from the magnifier.\nThe cello is now played from the Karoryfer and bigcat cello library, which is released under CC0, in place of the Sonatina Symphonic Orchestra cello, whose licence does not allow it to be passed on inside this add-on.\nThe acoustic guitar entry in license.txt now names the licence the library is actually released under, CC0 1.0.\n\n2.0\nThe metronome has been removed.\nThe instrument list, the next instrument and the previous instrument are now on NVDA+Shift+Control+I, NVDA+Shift+Control+Right arrow and NVDA+Shift+Control+Left arrow.\nThe santoor, the steel pan, the choir and the pad are now in tune with the piano.\nThe beep sounds for about a third of a second instead of holding until the key is released.\nRecordings can be saved under a name and played again later with NVDA+Shift+Alt+R.\nThe readme and the help read aloud by NVDA+Shift+H have been shortened.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798431504000,
+	"translations": []
+}
