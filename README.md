@@ -55,5 +55,5 @@ The data hosted here is distributed under the [ODC-PDDL](https://opendatacommons
 
 ## Dependencies
 
-* [Python](https://www.python.org/) 3.13, 64 bit
+* [Python](https://www.python.org/) 3.15, 64 bit
 * [uv](https://docs.astral.sh/uv/getting-started/installation/)
