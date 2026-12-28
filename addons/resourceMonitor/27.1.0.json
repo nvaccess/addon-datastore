@@ -1,0 +1,243 @@
+{
+	"addonId": "resourceMonitor",
+	"displayName": "Resource Monitor",
+	"URL": "https://github.com/kefaslungu/resourceMonitor/releases/download/27.01/resourceMonitor-27.01.nvda-addon",
+	"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+	"sha256": "e2e138400e0cbcb7bfb6862b7f3c79e279e0d29c6de99864b1acec20dc840304",
+	"addonVersionName": "27.01",
+	"addonVersionNumber": {
+		"major": 27,
+		"minor": 1,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "josephsl",
+	"sourceURL": "https://github.com/kefaslungu/resourceMonitor",
+	"license": "GPL v2",
+	"homepage": "https://github.com/kefaslungu/resourceMonitor",
+	"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte).",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798480048000,
+	"translations": [
+		{
+			"language": "sl",
+			"displayName": "Nadzornik Virov",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "da",
+			"displayName": "Ressourcemonitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "fi",
+			"displayName": "Resurssienvalvonta",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "de_CH",
+			"displayName": "Ressourcen-Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "ru",
+			"displayName": "Монитор ресурсов",
+			"description": "Удобный монитор ресурсов, который позволяет получать информацию о загрузке процессора, использовании памяти, состоянии использования диска и многом другом.",
+			"changelog": "* Требуется NVDA 2026.3.3 или выше.\n* Полностью переведён на использование набора команд уровня монитора ресурсов. В результате команды NVDA+Shift+цифра основного ряда удалены (отдельные команды для получения информации о ресурсах можно назначать из диалога жестов ввода).\n* Добавлен режим команд для работы с уровнями, позволяющий NVDA объявлять информацию о ресурсах и немедленно деактивировать уровень. Многократное нажатие команды ввода уровня заблокирует режим работы с уровнями, как и в предыдущих версиях дополнения.\n* Добавлен параметр входа в уровень для настройки поведения блокировки режима уровня (по умолчанию режим уровня блокируется при однократном нажатии команды входа в уровень).\n* Добавлена новая команда (команда уровня, N и неназначенная команда) для объявления сетевого трафика (передано/получено байтов) для подключённых сетевых интерфейсов (предложена пользователем cary-rowen).\n* Расширена поддержка отображения данных об использовании графического процессора и памяти, теперь она включает графические процессоры Intel, AMD и Qualcomm. Для отображения температуры по-прежнему требуются графические процессоры Nvidia (предоставлено hexxbyte)."
+		},
+		{
+			"language": "sr",
+			"displayName": "Monitor resursa",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "de",
+			"displayName": "Ressourcen-Monitor",
+			"description": "Ein praktischer Ressourcenmonitor, der CPU-Auslastung, Arbeitsspeicherbelegung, Festplattennutzung und Weiteres anzeigt.\nÜbersetzt vom BFW Würzburg im Rahmen des Projekts \"NVDA Nachhaltig\"",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "ar",
+			"displayName": "وصف لمكونات الجهاز المادية ونظام التشغيل",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "ja",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "fa",
+			"displayName": "دیده‌بانِ منابع",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "gl",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "Monitor de Recursos",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "ta",
+			"displayName": "வள கண்காணிப்பு",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "es",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "sk",
+			"displayName": "Monitor prostriedkov",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "bg",
+			"displayName": "Наблюдение на ресурсите (Resource Monitor)",
+			"description": "Удобно средство за отчитане на натоварването на процесора, използването на паметта, състоянието на използване на диска и др.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "nl",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "pl",
+			"displayName": "Monitor zasobów",
+			"description": "Przydatny monitor zasobów do raportowania obciążenia CPU, zużycia pamięci, stanu użycia dysku i innych aspektów.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "es_CO",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "資源監視器",
+			"description": "一款實用的資源監視器，可讀出 CPU 負載、記憶體使用量、磁碟使用狀態等資訊。",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "tr",
+			"displayName": "Kaynak İzleme",
+			"description": "CPU yükünü, bellek kullanımını, disk kullanım durumunu ve daha fazlasını bildirmek için kullanışlı bir kaynak monitörü.",
+			"changelog": "* NVDA 2026.3.3 veya daha yeni bir sürüm gerekli.\n* Kaynak İzleme katman komut setine tamamen geçiş yapıldı. Sonuç olarak, NVDA+Shift+sayı satırı komutları kaldırıldı (bireysel kaynak bilgisi komutları, girdi hareketleri iletişim kutusundan atanabilir).\n* NVDA'nın kaynak bilgilerini duyurmasına ve ardından katmanı hemen devre dışı bırakmasına olanak tanıyan bir katman komutları kipi eklendi. Önceki eklenti sürümlerinde olduğu gibi, katman giriş komutuna art arda basılması katman modunu kilitleyecektir.\n* Katman modu kilitleme davranışını yapılandırmak için katman giriş ayarı eklendi (varsayılan davranış, katman giriş komutu bir kez basıldığında katman modunu kilitlemektir).\n* Bağlı ağ arayüzleri için ağ trafiğini (gönderilen/alınan baytlar) duyurmak üzere yeni bir komut (katman komutu, N ve atanmamış bir komut) eklendi (cary-rowen tarafından katkıda bulunuldu).\n* \"Bellek ve disk boyutu gösterimi\" ayarı, ağ trafiği birimi raporlarını da kapsayacak şekilde \"veri birimi gösterimi\" olarak yeniden adlandırıldı (katkıda bulunan: cary-rowen).\n* Intel, AMD ve Qualcomm GPU'larını da kapsayacak şekilde genişletilmiş GPU kullanım ve bellek bildirim desteği eklendi. Sıcaklık bildirimi için hala Nvidia GPU'ları gerekiyor (hexxbyte tarafından katkıda bulunuldu)."
+		},
+		{
+			"language": "ko",
+			"displayName": "리소스 모니터",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "fr",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "pt_PT",
+			"displayName": "Monitor de recursos",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "an",
+			"displayName": "Monitor de recursos",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "资源监控器",
+			"description": "一个易于使用的资源监控器，可以读出 CPU 负载、内存和磁盘使用情况等。",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "ro",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "he",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "ne",
+			"displayName": "श्रोत अनुगामी",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "kmr",
+			"displayName": "Çavdêrê Çavkaniyan",
+			"description": "Monitorek çavkaniyên kêrhatî ji bo ragihandina barê CPU, karanîna bîrê, rewşa karanîna dîskê û hêj bêtir.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "uk",
+			"displayName": "Монітор ресурсів",
+			"description": "Зручний монітор ресурсів, який повідомляє про завантаження процесора, використання пам'яті, стан використання диска та багато іншого.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "it",
+			"displayName": "Resource Monitor",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "hr",
+			"displayName": "Prati stanje resursa",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "hu",
+			"displayName": "Erőforrás-kilistázó",
+			"description": "A handy resource monitor to report CPU load, memory usage, disk usage status and more.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		},
+		{
+			"language": "vi",
+			"displayName": "Theo Dõi Tài Nguyên",
+			"description": "Một tiện ích theo dõi tài nguyên để báo cáo tải CPU, mức sử dụng bộ nhớ, trạng thái sử dụng ổ đĩa và hơn thế nữa.",
+			"changelog": "* NVDA 2026.3.3 or later is required.\n* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n* Renamed \"memory and disk size notation\" setting to \"data unit notation\" to cover network traffic unit reports (contributed by cary-rowen).\n* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
+		}
+	]
+}
