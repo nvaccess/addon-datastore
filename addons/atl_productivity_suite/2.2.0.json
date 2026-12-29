@@ -1,0 +1,32 @@
+{
+	"addonId": "atl_productivity_suite",
+	"displayName": "ATL Productivity Suite",
+	"URL": "https://github.com/accessibletechlabsindia/atl-productivity-suite/releases/download/v2.2.0/atl_productivity_suite-2.2.0.nvda-addon",
+	"description": "A privacy-first, screen-reader-optimized NVDA global plugin engineered by Accessible Tech Labs India. Version 2.2.0 integrates 7 streamlined productivity utilities: Alarm Manager, ATL Precision Stopwatch (with Pomodoro Focus Mode), ATL Smart Search Hub, ATL Smart Weather Assistant, ATL System Health Dashboard, Power Manager, and Smart Workspace Launcher, plus a built-in View Shortcuts hub in the ATL Master Menu (NVDA+Shift+M). All contact, support, and community links live inside NVDA Preferences -> Settings -> ATL Productivity Suite.",
+	"sha256": "33ca8b105cb678655e11324016bed7f6e0e0d166fb8b4fc238bf1834bdcd27ee",
+	"addonVersionName": "2.2.0",
+	"addonVersionNumber": {
+		"major": 2,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2021,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Accessible Tech Labs India",
+	"sourceURL": "https://github.com/accessibletechlabsindia/atl-productivity-suite",
+	"license": "GPL v2",
+	"homepage": "https://accessibletechlabsindia.org/",
+	"changelog": "### Version 2.2.0\n* Removed the Sentinel Security Scanner and About Manager modules, and removed the duplicate Stopwatch entry from Alarm Manager (Stopwatch stays in Master Menu item 2).\n* Added a direct View Shortcuts option in the ATL Master Menu (NVDA+Shift+M) and NVDA+Shift+O.\n* Added an Open ATL Master Menu button and moved all official website, support (/support), helpdesk (/contact), community, and email links (including Gmail and Outlook) into NVDA Preferences -> Settings -> ATL Productivity Suite.\n* Updated official links to https://accessibletechlabsindia.org/ (fixed /support URL so it opens the Support page instead of Home).\n* Fixed plugin packaging structure (globalPlugins/atl_productivity_suite), eliminating the NVDA startup import error for atl_logic.\n* Migrated settings to NVDA's user configuration directory with thread-safe, atomic UTF-8 JSON persistence and corrupt-file backup so user data survives add-on updates.\n* Fixed critical and edge-case bugs across Smart Workspace Launcher (missing tones import, URL/path handling, item management), Power Manager (future Once tasks, midnight warnings, Cancel/Abort safety, live countdown label, non-forced default shutdown, error logging, conflict accuracy, false aborted speech fix), Alarm Manager (custom MP3 validation, ringtone edit preservation, missed Once cleanup, audio stop on edit, weekday/monthday selection, TTS grace delay and auto-stop, midnight alerts), System Health Dashboard (standard-user ACL fix for elevated reports, UAC foreground popup with hwnd=None, LoadingDialog after UAC, real S.M.A.R.T. checks, accurate RAM/VRAM/battery/IPv4/BSOD reporting, nvda.log error logging), Stopwatch (shared instance, monotonic clock for both Standard and Pomodoro, Pomodoro race fix, elapsed/remaining time check), Smart Search Hub (accurate URL detection, persistent history clear, explicit Paste Clipboard button), and Weather Assistant (missing WMO codes, None safety, city disambiguation, network vs missing city errors, bilingual menus and messages, clean line formatting for cities like St. Louis, English/locale default).\n* Removed unused addonIcon.png and moved readme.html to doc/en/readme.html with accessible link titles for proper NVDA Add-on Store help integration.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798523249000,
+	"translations": []
+}
