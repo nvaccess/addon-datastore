@@ -1,0 +1,38 @@
+{
+	"addonId": "xTrack",
+	"displayName": "xTrack",
+	"URL": "https://github.com/chaichaimee/xTrack/releases/download/2027.1.0/xTrack-v2027.1.0.nvda-addon",
+	"description": "xTrack adds a File Explorer menu Alt+Windows+X to convert, trim, merge, split, normalize, enhance and resize audio, video and images. Its recorder captures system audio and microphone with optional noise reduction.\n\n\nHot Keys:\nALT+Windows+X : Open xTrack Menu\nCTRL+Shift+SpaceBar : Start and pause Recording\nCTRL+Windows+SpaceBar : Stop Record",
+	"sha256": "b099f948a2785de8d630d5c23fca4c6ef51e971c2113d10bbbd5c5864b18165c",
+	"addonVersionName": "2027.1.0",
+	"addonVersionNumber": {
+		"major": 2027,
+		"minor": 1,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2025,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Chai Chaimee",
+	"sourceURL": "https://github.com/chaichaimee/xTrack",
+	"license": "GPL v2",
+	"homepage": "https://github.com/chaichaimee/xTrack",
+	"changelog": "Added new MP3 Quality Modifier feature.\n* Improved the progress bar display system.\n* Added \"Extract Audio\" to the xTrack menu for video files. It copies the original audio track without re-encoding, so sound quality is unchanged.\n* Added audio track selection for each file, including an \"All tracks\" option and a \"Use for all files\" button.\n* Added batch extraction. Each audio file is saved in the same folder as its video, and existing files are not overwritten.\n* The output format now follows the source audio codec, with added support for MP2, older and Pro WMA, AMR and more PCM types.\n* PCM audio from DVD and Blu-ray sources is saved as WAV without quality loss.\n* Extraction now picks the track marked as default instead of always the first one. This also applies to \"Original audio\" in Convert Audio.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798518537000,
+	"translations": [
+		{
+			"language": "en",
+			"displayName": "xTrack",
+			"description": "xTrack adds a File Explorer menu Alt+Windows+X to convert, trim, merge, split, normalize, enhance and resize audio, video and images. Its recorder captures system audio and microphone with optional noise reduction.\n\n\nHot Keys:\nALT+Windows+X : Open xTrack Menu\nCTRL+Shift+SpaceBar : Start and pause Recording\nCTRL+Windows+SpaceBar : Stop Record"
+		}
+	]
+}
