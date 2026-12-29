@@ -1,0 +1,39 @@
+{
+	"addonId": "paddleOcr",
+	"displayName": "Paddle OCR",
+	"URL": "https://github.com/fdrv161/nvda-paddle-ocr/releases/download/v1.1.4/paddleOcr-1.1.4.nvda-addon",
+	"description": "Recognizes text on the screen with PaddleOCR models, like Windows OCR (NVDA+R) but with a different engine.",
+	"sha256": "dab11398d1110c4e27c0ef9d631b57603cba65e1877bde69020095fa82c4836f",
+	"addonVersionName": "1.1.4",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 1,
+		"patch": 4
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "fdrv161",
+	"sourceURL": "https://github.com/fdrv161/nvda-paddle-ocr",
+	"license": "GPL v2 or later",
+	"homepage": "https://github.com/fdrv161/nvda-paddle-ocr",
+	"changelog": "* Clipboard images: the clipboard is no longer held open while reading an image file, transparent pictures use less peak memory, and images larger than 40 megapixels are refused with a spoken message instead of risking NVDA running out of memory.\n* Auto refresh and large screens: lower peak memory on 4K and dense screens, with no extra memory spent when the screen has not changed.\n* Reliability: if you move the mouse yourself right after clicking a word, it is no longer pulled back; reloading plugins cancels pending recognition cleanly; stray words past the right edge of a line are dropped.",
+	"licenseURL": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+	"submissionTime": 1798551836000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Paddle OCR",
+			"description": "Распознаёт текст на экране моделями PaddleOCR — так же, как Windows OCR (NVDA+R), но другим движком.",
+			"changelog": "* Картинки из буфера обмена: буфер больше не удерживается открытым, пока читается файл с диска; прозрачные изображения расходуют меньше памяти на пике; картинки крупнее 40 мегапикселей отклоняются с голосовым сообщением, чтобы не перегрузить память NVDA.\n* Автообновление и крупные экраны: снижен пиковый расход памяти на 4K и плотных экранах, а при неизменном экране лишняя память на сравнение больше не тратится.\n* Стабильность: если после клика по слову вы сами сдвинули мышь, курсор больше не возвращается обратно; перезагрузка плагинов аккуратно отменяет незавершённое распознавание; случайные слова за правой границей строки отбрасываются."
+		}
+	]
+}
