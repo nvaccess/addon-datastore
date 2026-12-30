@@ -35,5 +35,47 @@
 			"description": "eSpeak NG Advanced, NVDA की एक आवाज़ के रूप में: eSpeak NG Advanced Android ऐप का इंजन और डेटा, भारतीय भाषाओं के उच्चारण में सुधार और नए eSpeak NG के सुधारों के साथ।\n64-बिट NVDA पर यह चुनी हुई भाषाएँ अपनी नेचुरल आवाज़ों में भी पढ़ सकता है, जो इसकी सेटिंग से डाउनलोड होती हैं।\nयह NVDA के अपने eSpeak NG की तरह काम करता है, जो बिना बदले इसके साथ उपलब्ध रहता है।",
 			"changelog": "On some computers, NVDA and other programs stayed silent when you plugged your headphones in again. This add-on now closes the old connection first, so the sound comes back. We have not tried it with real headphones yet, so more testers are needed: please unplug yours and plug them in again while NVDA speaks, and tell us on GitHub whether the sound comes back.\nNatural voices could start to spell everything letter by letter, which sounded like gibberish, often right after you typed something. They now always read words as words.\nNatural voices read on from line to line without a gap. Before, the bigger ones, such as Kokoro, were silent for about half a second after every line.\nWith \"Keep single letters on eSpeak\" off, the natural voice now reads the letters you type and move over.\nNatural voices sometimes left out text between < and >, such as an email address. They now always read it.\nNatural voices use about a quarter less processor time on computers whose processor has 12 or more threads, and speak almost as fast as before.\nThree new voices for German, a woman and two men. They are the clearest German voices we have tested, and a very small download: about 2 MB for all three.\nNew voices for six Indian languages: two women and a man for Odia, a woman each for Manipuri, Sindhi and Sanskrit, and a man each for Punjabi and Gujarati.\neSpeak now reads Manipuri, in Meetei Mayek and in Bengali letters, and reads Sindhi much better.\nVoices that share one model file, imported together, are now all kept. Before, only the last one stayed.\n\"Better pronunciation\" now covers 21 languages in place of 13. New are Amharic, Arabic, English, German, Greek, Hebrew, Kazakh and Spanish.\nDutch: long words made of several words now have the stress in the right place.\nA Punjabi word inside Cantonese or Hakka text could make NVDA crash. It no longer does.\nAfter a capitalized word in another alphabet, such as a Russian name in English text, everything that followed was spoken too high. The pitch now goes back to normal.\nTexts that mix languages start sooner, above all with Russian."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/c0e8595bcfbd8c63093e5d1aaa28e6ede6cf6361ad33fa21d81c3b8c27e731e1",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "c0e8595bcfbd8c63093e5d1aaa28e6ede6cf6361ad33fa21d81c3b8c27e731e1",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "000000000f0e0800",
+					"raw_md5": "6b0eaf02ee565292963cbeb7bcb2b55c"
+				},
+				"first_submission_date": 1798628060,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798628062,
+				"last_submission_date": 1798628060,
+				"md5": "c3f6fe8f6967a1b5b5443b7dbf5f57c6",
+				"names": [],
+				"reputation": 0,
+				"sha1": "13fda49ef8fcd1eda327554da4d5065cd0f45496",
+				"sha256": "c0e8595bcfbd8c63093e5d1aaa28e6ede6cf6361ad33fa21d81c3b8c27e731e1",
+				"size": 20743013,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
