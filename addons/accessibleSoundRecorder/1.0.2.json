@@ -1,0 +1,45 @@
+{
+	"addonId": "accessibleSoundRecorder",
+	"displayName": "Accessible Sound Recorder",
+	"URL": "https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.2/accessibleSoundRecorder-1.0.2.nvda-addon",
+	"description": "Zero-dependency system audio and microphone recorder for NVDA (32-bit and 64-bit).\nRecord system audio, microphone, or both simultaneously directly to MP3 (96-320 kbps) or WAV using built-in Windows WASAPI and Media Foundation—no external ffmpeg or lame required.\nIncludes 4-level offline AI microphone noise suppression (RNNoise) with real-time live microphone preview, stereo/mono/split left-right channel recording modes, multiple microphone & external sound card selection, leak-free start/stop voice prompts and sound cues, pause/resume (NVDA+E), and instant stop/save (NVDA+W).",
+	"sha256": "dccc88f17a940afccf8a3474ddc7d0a028161eae58c79803bdca1a53f23d85fb",
+	"addonVersionName": "1.0.2",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 2
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/accessibleSoundRecorder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/accessibleSoundRecorder",
+	"changelog": "Version 1.0.2:\n- Eliminated NVDA speech announcement bleed at the start of recordings when using NVDA speech notification modes by synchronizing speech completion and flushing pre-gate WASAPI buffers.\n- Improved system audio clarity when recording System audio + Microphone simultaneously by removing packet-jitter dropouts and reducing idle microphone speaker echo.\n- Made the read-only Recordings location path field directly focusable with Tab in NVDA Settings so you can read and arrow through the folder path with the keyboard.\n- Updated the built-in Turkish pause voice prompt to clearly announce paused state (\"Kayıt duraklatıldı\").",
+	"licenseURL": "https://github.com/omer95goktas/accessibleSoundRecorder/blob/main/LICENSE",
+	"submissionTime": 1798729153000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Accessible Sound Recorder",
+			"description": "Диктофон системного звука и микрофона для NVDA (32-бит и 64-бит), не требующий внешних программ (ffmpeg, lame и др.). Записывает только системный звук, только микрофон или оба источника одновременно напрямую в MP3 (96–320 кбит/с) или WAV через встроенные компоненты Windows WASAPI и Media Foundation. Включает 4-уровневое офлайн-шумоподавление микрофона (RNNoise) с живым прослушиванием в реальном времени, режимы записи стерео/моно/раздельные левый и правый каналы, выбор микрофонов и звуковых карт, чистые уведомления без попадания в запись, паузу/продолжение (NVDA+E) и сохранение (NVDA+W).",
+			"changelog": "Версия 1.0.2:\n- Полностью устранено попадание речи NVDA в начало записи при выборе речевых режимов уведомлений благодаря точной синхронизации синтезатора и очистке буферов WASAPI перед стартом захвата.\n- Повышена чистота системного звука при одновременной записи системного звука и микрофона (устранены микропропуски пакетов и ослаблено эхо динамиков через открытый микрофон во время пауз в речи).\n- Поле пути к папке записей (только для чтения) в настройках NVDA теперь фокусируется клавишей Tab для удобного чтения стрелками.\n- Обновлено встроенное голосовое оповещение паузы для турецкой локали."
+		},
+		{
+			"language": "tr",
+			"displayName": "Accessible Sound Recorder",
+			"description": "NVDA için harici program (ffmpeg, lame vb.) gerektirmeyen sistem sesi ve mikrofon kaydedici (32-bit ve 64-bit uyumlu). Yerleşik Windows WASAPI ve Media Foundation altyapısıyla sadece sistem sesini, sadece mikrofonu veya ikisini aynı anda doğrudan MP3 (96-320 kbps) ya da WAV olarak kaydeder. 4 kademeli çevrimdışı mikrofon gürültü bastırma filtresi (RNNoise) ve canlı mikrofon önizleme, stereo/mono/sağ-sol ayrık kanal kayıt seçenekleri, çoklu mikrofon ve harici ses kartı seçimi, kayda sızmayan özel sesli anonslar, NVDA+E ile başlat/duraklat/devam et ve NVDA+W ile kaydı sonlandırma özelliklerini içerir.",
+			"changelog": "Sürüm 1.0.2:\n- NVDA konuşması ve sinyal bildirim modlarında başlangıç konuşmasının kaydın ilk saliselerine sızmasını önleyen WASAPI tampon temizleme ve konuşma bitiş senkronizasyonunu iyileştirdim.\n- Sistem sesi ve mikrofon birlikte kaydedilirken sistem sesinin berraklığını artırdım; paket titremesi kaynaklı mikro boşlukları giderdim ve konuşulmayan anlarda hoparlörden mikrofona sızan oda yankısını azalttım.\n- Ayarlar panelindeki salt okunur Kayıt klasörü yazı alanını Tab tuşuyla doğrudan odaklanabilir ve sağ-sol ok tuşlarıyla incelenebilir hale getirdim.\n- Özel Türkçe duraklatma sesli anonsunu kaydın devam edebileceğini net belirten “Kayıt duraklatıldı” anonsuyla güncelledim."
+		}
+	]
+}
