@@ -1,0 +1,118 @@
+{
+	"addonId": "academicFormatter",
+	"displayName": "Academic Article Formatter with AI",
+	"URL": "https://github.com/mpquemel/academicFormatter/releases/download/v1.0.0/academicFormatter-1.0.0.nvda-addon",
+	"description": "Structures and formats scientific articles into accessible DOCX using local AI (Ollama/llama.cpp), cloud AI (Groq/Gemini/OpenAI/Mistral/OpenRouter), structured JSON, or local Markdown, applying ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA, and Vancouver standards.",
+	"sha256": "9fc869df110385b8fd6996ad4d56e6a4fc1e5631a4d7a66051fa0285a0a02697",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Melhym Quemel",
+	"sourceURL": "https://github.com/mpquemel/academicFormatter/",
+	"license": "GPL v2",
+	"homepage": "https://github.com/mpquemel/academicFormatter",
+	"changelog": "Initial 1.0.0 release for NVDA 2026.1+ (64-bit, Python 3.13+).\n- Three input modes: AI from raw text, structured JSON, and offline Markdown without AI.\n- 8 built-in academic standards (ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA, Vancouver),\n  each with 18 block styles, margins, page size and language.\n- Accessible structured preview and post-generation accessibility report in NVDA.\n- 7 AI providers: Ollama and llama.cpp locally; Gemini, Groq, Mistral, OpenAI, OpenRouter.\n- Accessible style sheet editor with validated import/export.\n- Zero third-party runtime dependencies (pure Python OOXML engine + stdlib HTTP).\n- Interface and documentation translated into 17 languages.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798711137000,
+	"translations": [
+		{
+			"language": "sv",
+			"displayName": "Akademisk formaterare med AI",
+			"description": "Strukturerar och formaterar vetenskapliga artiklar till tillgängliga DOCX-filer med lokal AI (Ollama/llama.cpp), moln-AI (Groq/Gemini/OpenAI/Mistral/OpenRouter), strukturerad JSON eller lokal Markdown, enligt standarderna ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA och Vancouver."
+		},
+		{
+			"language": "ru",
+			"displayName": "Академический форматтер с ИИ",
+			"description": "Структурирует и форматирует научные статьи в доступный DOCX с помощью локального ИИ (Ollama/llama.cpp), облачного ИИ (Groq/Gemini/OpenAI/Mistral/OpenRouter), структурированного JSON или локального Markdown, применяя стандарты ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA и Vancouver."
+		},
+		{
+			"language": "de",
+			"displayName": "Akademischer Formatter mit KI",
+			"description": "Strukturiert und formatiert wissenschaftliche Artikel in barrierefreie DOCX-Dateien mit lokaler KI (Ollama/llama.cpp), Cloud-KI (Groq/Gemini/OpenAI/Mistral/OpenRouter), strukturiertem JSON oder lokalem Markdown, nach den Normen ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA und Vancouver."
+		},
+		{
+			"language": "ar",
+			"displayName": "منسّق المقالات الأكاديمية بالذكاء الاصطناعي",
+			"description": "ينظم وينسّق المقالات العلمية في ملفات DOCX سهلة الوصول باستخدام الذكاء الاصطناعي المحلي (Ollama/llama.cpp) أو السحابي (Groq/Gemini/OpenAI/Mistral/OpenRouter) أو JSON المنظم أو Markdown المحلي، مع تطبيق معايير ABNT وAPA وChicago وHarvard وIEEE وISO 690 وMLA وVancouver."
+		},
+		{
+			"language": "ja",
+			"displayName": "AI 対応学術論文フォーマッター",
+			"description": "ローカル AI (Ollama/llama.cpp)、クラウド AI (Groq/Gemini/OpenAI/Mistral/OpenRouter)、構造化 JSON、またはローカル Markdown を使って、学術論文をアクセシブルな DOCX に構造化・整形します。ABNT、APA、Chicago、Harvard、IEEE、ISO 690、MLA、Vancouver の各規格に対応しています。"
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "Formatador Acadêmico com IA",
+			"description": "Estrutura e formata artigos científicos em DOCX acessível usando IA local (Ollama/llama.cpp), IA em nuvem (Groq/Gemini/OpenAI/Mistral/OpenRouter), JSON estruturado ou Markdown local, aplicando normas ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA e Vancouver."
+		},
+		{
+			"language": "es",
+			"displayName": "Formateador Académico con IA",
+			"description": "Estructura y formatea artículos científicos en DOCX accesible usando IA local (Ollama/llama.cpp), IA en la nube (Groq/Gemini/OpenAI/Mistral/OpenRouter), JSON estructurado o Markdown local, aplicando normas ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA y Vancouver."
+		},
+		{
+			"language": "nl",
+			"displayName": "Academische Formatter met AI",
+			"description": "Structureert en formatteert wetenschappelijke artikelen in toegankelijke DOCX met lokale AI (Ollama/llama.cpp), cloud-AI (Groq/Gemini/OpenAI/Mistral/OpenRouter), gestructureerde JSON of lokale Markdown, volgens de standaarden ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA en Vancouver."
+		},
+		{
+			"language": "pl",
+			"displayName": "Formater Akademicki z AI",
+			"description": "Strukturyzuje i formatuje artykuły naukowe do dostępnych plików DOCX, korzystając z lokalnej AI (Ollama/llama.cpp), AI w chmurze (Groq/Gemini/OpenAI/Mistral/OpenRouter), ustrukturyzowanego JSON lub lokalnego Markdown, według standardów ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA i Vancouver."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "AI 學術文章格式化工具",
+			"description": "使用本機 AI (Ollama/llama.cpp)、雲端 AI (Groq/Gemini/OpenAI/Mistral/OpenRouter)、結構化 JSON 或本機 Markdown，將學術文章結構化並格式化為無障礙的 DOCX，並套用 ABNT、APA、Chicago、Harvard、IEEE、ISO 690、MLA 與 Vancouver 標準。"
+		},
+		{
+			"language": "tr",
+			"displayName": "Yapay Zekâlı Akademik Biçimlendirici",
+			"description": "Bilimsel makaleleri yerel yapay zekâ (Ollama/llama.cpp), bulut yapay zekâsı (Groq/Gemini/OpenAI/Mistral/OpenRouter), yapılandırılmış JSON veya yerel Markdown kullanarak erişilebilir DOCX'e dönüştürür ve biçimlendirir; ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA ve Vancouver standartlarını uygular."
+		},
+		{
+			"language": "ko",
+			"displayName": "AI 기반 학술 논문 포매터",
+			"description": "로컬 AI(Ollama/llama.cpp), 클라우드 AI(Groq/Gemini/OpenAI/Mistral/OpenRouter), 구조화된 JSON 또는 로컬 Markdown을 사용하여 학술 논문을 접근 가능한 DOCX로 구조화하고 서식화합니다. ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA, Vancouver 표준을 적용합니다."
+		},
+		{
+			"language": "fr",
+			"displayName": "Formateur académique avec IA",
+			"description": "Structure et met en forme des articles scientifiques en DOCX accessible à l'aide d'une IA locale (Ollama/llama.cpp), d'une IA en ligne (Groq/Gemini/OpenAI/Mistral/OpenRouter), d'un JSON structuré ou de Markdown local, en appliquant les normes ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA et Vancouver."
+		},
+		{
+			"language": "pt_PT",
+			"displayName": "Formatador Académico com IA",
+			"description": "Estrutura e formata artigos científicos em DOCX acessível usando IA local (Ollama/llama.cpp), IA na nuvem (Groq/Gemini/OpenAI/Mistral/OpenRouter), JSON estruturado ou Markdown local, aplicando normas ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA e Vancouver."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "AI 学术文章格式化工具",
+			"description": "使用本地 AI (Ollama/llama.cpp)、云端 AI (Groq/Gemini/OpenAI/Mistral/OpenRouter)、结构化 JSON 或本地 Markdown，将学术文章结构化为无障碍的 DOCX，并应用 ABNT、APA、Chicago、Harvard、IEEE、ISO 690、MLA 和 Vancouver 标准。"
+		},
+		{
+			"language": "en",
+			"displayName": "Academic Article Formatter with AI",
+			"description": "Structures and formats scientific articles into accessible DOCX using local AI (Ollama/llama.cpp), cloud AI (Groq/Gemini/OpenAI/Mistral/OpenRouter), structured JSON, or local Markdown, applying ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA, and Vancouver standards."
+		},
+		{
+			"language": "it",
+			"displayName": "Formattatore Accademico con IA",
+			"description": "Struttura e formatta articoli scientifici in DOCX accessibile usando IA locale (Ollama/llama.cpp), IA nel cloud (Groq/Gemini/OpenAI/Mistral/OpenRouter), JSON strutturato o Markdown locale, applicando gli standard ABNT, APA, Chicago, Harvard, IEEE, ISO 690, MLA e Vancouver."
+		}
+	]
+}
