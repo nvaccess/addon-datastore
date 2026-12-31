@@ -1,0 +1,45 @@
+{
+	"addonId": "accessibleSoundRecorder",
+	"displayName": "Accessible Sound Recorder",
+	"URL": "https://github.com/omer95goktas/accessibleSoundRecorder/releases/download/v1.0.1/accessibleSoundRecorder-1.0.1.nvda-addon",
+	"description": "Zero-dependency system audio and microphone recorder for NVDA (32-bit and 64-bit).\nRecord system audio, microphone, or both simultaneously directly to MP3 (96-320 kbps) or WAV using built-in Windows WASAPI and Media Foundation—no external ffmpeg or lame required.\nIncludes 4-level offline AI microphone noise suppression (RNNoise) with real-time live microphone preview, stereo/mono/split left-right channel recording modes, multiple microphone & external sound card selection, leak-free start/stop voice prompts and sound cues, pause/resume (NVDA+E), and instant stop/save (NVDA+W).",
+	"sha256": "7eef3cb56a8343dbc8a8b0f2ed7716e8d3e1297c0e11d2df1450e6267ed64518",
+	"addonVersionName": "1.0.1",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 1
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ömer Göktaş",
+	"sourceURL": "https://github.com/omer95goktas/accessibleSoundRecorder",
+	"license": "GPL v2",
+	"homepage": "https://github.com/omer95goktas/accessibleSoundRecorder",
+	"changelog": "Version 1.0.1:\n- Added 4-level offline AI microphone noise suppression (Off, Light, Balanced, Strong) powered by built-in 32/64-bit RNNoise and Butterworth high-pass rumble filtering.\n- Added real-time Live Microphone Preview in NVDA Settings so you can listen to your microphone live and compare noise suppression levels on the fly.\n- Added flexible audio channel modes: Stereo, Mono (single channel), Split (Left: Microphone, Right: System audio), and Split (Left: System audio, Right: Microphone).",
+	"licenseURL": "https://github.com/omer95goktas/accessibleSoundRecorder/blob/main/LICENSE",
+	"submissionTime": 1798717520000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Accessible Sound Recorder",
+			"description": "Диктофон системного звука и микрофона для NVDA (32-бит и 64-бит), не требующий внешних программ (ffmpeg, lame и др.). Записывает только системный звук, только микрофон или оба источника одновременно напрямую в MP3 (96–320 кбит/с) или WAV через встроенные компоненты Windows WASAPI и Media Foundation. Включает 4-уровневое офлайн-шумоподавление микрофона (RNNoise) с живым прослушиванием в реальном времени, режимы записи стерео/моно/раздельные левый и правый каналы, выбор микрофонов и звуковых карт, чистые уведомления без попадания в запись, паузу/продолжение (NVDA+E) и сохранение (NVDA+W).",
+			"changelog": "Версия 1.0.1:\n- Добавлено 4-уровневое офлайн-шумоподавление микрофона (Выключено, Лёгкое, Сбалансированное, Сильное) на базе встроенного 32/64-битного движка RNNoise и фильтра низкочастотного гула.\n- Добавлена кнопка живого прослушивания микрофона в настройках NVDA для проверки уровней шумоподавления в реальном времени.\n- Добавлены гибкие режимы аудиоканалов: Стерео, Моно (один канал) и Раздельные каналы (микрофон и системный звук в отдельных ушах)."
+		},
+		{
+			"language": "tr",
+			"displayName": "Accessible Sound Recorder",
+			"description": "NVDA için harici program (ffmpeg, lame vb.) gerektirmeyen sistem sesi ve mikrofon kaydedici (32-bit ve 64-bit uyumlu). Yerleşik Windows WASAPI ve Media Foundation altyapısıyla sadece sistem sesini, sadece mikrofonu veya ikisini aynı anda doğrudan MP3 (96-320 kbps) ya da WAV olarak kaydeder. 4 kademeli çevrimdışı mikrofon gürültü bastırma filtresi (RNNoise) ve canlı mikrofon önizleme, stereo/mono/sağ-sol ayrık kanal kayıt seçenekleri, çoklu mikrofon ve harici ses kartı seçimi, kayda sızmayan özel sesli anonslar, NVDA+E ile başlat/duraklat/devam et ve NVDA+W ile kaydı sonlandırma özelliklerini içerir.",
+			"changelog": "Sürüm 1.0.1:\n- Yerleşik 32/64-bit RNNoise yapay zekâ motoru ve dip uğultu kesici filtreyle 4 kademeli çevrimdışı mikrofon gürültü bastırma özelliğini (Kapalı, Hafif, Dengeli, Güçlü) ekledim.\n- NVDA Ayarları içinden gürültü bastırma kademelerini konuşurken anlık test edebilmeniz için gerçek zamanlı Mikrofonu Canlı Dinle önizleme düğmesini ekledim.\n- Stereo, Mono (tek kanal), Ayrık kanal (Sol: Mikrofon, Sağ: Sistem sesi) ve Ayrık kanal (Sol: Sistem sesi, Sağ: Mikrofon) kayıt seçeneklerini ekledim."
+		}
+	]
+}
