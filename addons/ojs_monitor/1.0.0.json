@@ -1,0 +1,118 @@
+{
+	"addonId": "ojs_monitor",
+	"displayName": "OJS Monitor Reader",
+	"URL": "https://github.com/mpquemel/ojs-monitor/releases/download/v1.0.0/ojs_monitor-1.0.0.nvda-addon",
+	"description": "Allows accessible reading and monitoring of publications in scientific journals based on the OJS (Open Journal Systems) platform. Includes a private submissions dashboard, global search with filters, and connection validation.",
+	"sha256": "5c8b10dfd6f80da0be8003d43a53a25d9248f66f84cacd9e58cb71017be75e06",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Melhym Quemel",
+	"sourceURL": "https://github.com/mpquemel/ojs-monitor/",
+	"license": "GPL v2",
+	"homepage": "https://github.com/mpquemel/ojs-monitor",
+	"changelog": "Initial public release.\nAccessible OJS dashboard with private submissions grouped by workflow stage (status, dates, DOI, pages, keywords, subjects, license, galley/PDF links, expandable abstracts) and the journal's latest articles.\nGlobal search across registered journals with year and field filters and explicit per-journal status.\nOptional OJS 3.x API key for the private submissions dashboard (sent only to the journal's own server).\nSettings panel: register journals, validate URLs, test connection and API key, import/export the journal list as JSON (API keys excluded by default).\n17 languages for interface and documentation.\nBugfix: when a public OJS 3.x journal rejects /api/v1/issues (401/403/404 — typical without an API key), the \"Read issues\" flow now falls back to the public RSS feed instead of surfacing an error. Journal URLs are normalized (whitespace, trailing slash, fragment stripped; www. redirects resolved).",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798710985000,
+	"translations": [
+		{
+			"language": "sv",
+			"displayName": "OJS-monitorläsare",
+			"description": "Möjliggör tillgänglig läsning och övervakning av publikationer i vetenskapliga tidskrifter baserade på plattformen OJS (Open Journal Systems). Innehåller en privat bidragsöversikt, global sökning med filter och anslutningsvalidering."
+		},
+		{
+			"language": "ru",
+			"displayName": "Читалка-монитор OJS",
+			"description": "Обеспечивает доступное чтение и отслеживание публикаций в научных журналах на платформе OJS (Open Journal Systems). Включает личную панель рукописей, глобальный поиск с фильтрами и проверку подключения."
+		},
+		{
+			"language": "de",
+			"displayName": "OJS-Monitor-Leser",
+			"description": "Ermöglicht das barrierefreie Lesen und Überwachen von Publikationen in wissenschaftlichen Zeitschriften auf Basis der Plattform OJS (Open Journal Systems). Enthält ein privates Einreichungs-Dashboard, eine globale Suche mit Filtern und eine Verbindungsprüfung."
+		},
+		{
+			"language": "ar",
+			"displayName": "قارئ مراقب OJS",
+			"description": "يتيح قراءة ومتابعة المنشورات في المجلات العلمية القائمة على منصة OJS (Open Journal Systems) بطريقة ميسّرة. يتضمن لوحة خاصة بالمخطوطات المقدمة، وبحثاً شاملاً مع مرشحات، والتحقق من الاتصال."
+		},
+		{
+			"language": "ja",
+			"displayName": "OJS モニターリーダー",
+			"description": "OJS（Open Journal Systems）プラットフォームに基づく学術誌の出版物をアクセシブルに閲覧・監視できるようにします。個人の投稿ダッシュボード、フィルター付き一括検索、接続検証機能を備えています。"
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "Leitor de Monitoramento OJS",
+			"description": "Permite a leitura acessível e o monitoramento de publicações em periódicos científicos baseados na plataforma OJS (Open Journal Systems). Inclui painel privado de submissões, pesquisa global com filtros e validação de conexão."
+		},
+		{
+			"language": "es",
+			"displayName": "Lector de Monitor OJS",
+			"description": "Permite la lectura accesible y la supervisión de publicaciones en revistas científicas basadas en la plataforma OJS (Open Journal Systems). Incluye panel privado de envíos, búsqueda global con filtros y validación de conexión."
+		},
+		{
+			"language": "nl",
+			"displayName": "OJS-monitorlezer",
+			"description": "Maakt toegankelijk lezen en volgen van publicaties in wetenschappelijke tijdschriften op basis van het OJS-platform (Open Journal Systems) mogelijk. Bevat een privédashboard voor inzendingen, globaal zoeken met filters en verbindingsvalidatie."
+		},
+		{
+			"language": "pl",
+			"displayName": "Czytnik monitora OJS",
+			"description": "Umożliwia dostępne czytanie i monitorowanie publikacji w czasopismach naukowych opartych na platformie OJS (Open Journal Systems). Zawiera prywatny panel zgłoszeń, wyszukiwanie globalne z filtrami oraz weryfikację połączenia."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "OJS 監控閱讀器",
+			"description": "支援以無障礙方式閱讀與監控基於 OJS（Open Journal Systems）平台的學術期刊出版物。包含個人投稿儀表板、附篩選器的全域搜尋以及連線驗證功能。"
+		},
+		{
+			"language": "tr",
+			"displayName": "OJS İzleme Okuyucusu",
+			"description": "OJS (Open Journal Systems) platformu tabanlı bilimsel dergilerdeki yayınların erişilebilir biçimde okunmasını ve izlenmesini sağlar. Özel gönderi panosu, filtreli genel arama ve bağlantı doğrulama özellikleri içerir."
+		},
+		{
+			"language": "ko",
+			"displayName": "OJS 모니터 리더",
+			"description": "OJS(Open Journal Systems) 플랫폼 기반 학술지의 출판물을 접근성 있게 읽고 모니터링할 수 있습니다. 개인 투고 대시보드, 필터가 포함된 전체 검색 및 연결 확인 기능을 제공합니다."
+		},
+		{
+			"language": "fr",
+			"displayName": "Lecteur de veille OJS",
+			"description": "Permet la lecture accessible et la surveillance des publications dans des revues scientifiques basées sur la plateforme OJS (Open Journal Systems). Inclut un tableau de bord privé des soumissions, une recherche globale avec filtres et la validation de connexion."
+		},
+		{
+			"language": "pt_PT",
+			"displayName": "Leitor de Monitorização OJS",
+			"description": "Permite a leitura acessível e a monitorização de publicações em revistas científicas baseadas na plataforma OJS (Open Journal Systems). Inclui painel privado de submissões, pesquisa global com filtros e validação de ligação."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "OJS 监控阅读器",
+			"description": "支持以无障碍方式阅读和监控基于 OJS（Open Journal Systems）平台的学术期刊出版物。包含个人投稿仪表板、带筛选器的全局搜索以及连接验证功能。"
+		},
+		{
+			"language": "en",
+			"displayName": "OJS Monitor Reader",
+			"description": "Allows accessible reading and monitoring of publications in scientific journals based on the OJS (Open Journal Systems) platform. Includes a private submissions dashboard, global search with filters, and connection validation."
+		},
+		{
+			"language": "it",
+			"displayName": "Lettore di monitoraggio OJS",
+			"description": "Consente la lettura accessibile e il monitoraggio delle pubblicazioni nelle riviste scientifiche basate sulla piattaforma OJS (Open Journal Systems). Include un pannello privato per le proposte, ricerca globale con filtri e convalida della connessione."
+		}
+	]
+}
