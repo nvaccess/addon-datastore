@@ -137,5 +137,47 @@
 			"description": "Um assistente de IA avançado para o NVDA utilizando modelos Gemini.\nComandos: Prima NVDA+Shift+V e, em seguida:\\n- Tradutor inteligente (T) / Área de transferência (Shift+T)\\n- Refinador de texto (R)\\n- Descrever objeto (V) / Ecrã completo (O)\\n- Análise de vídeo (Shift+V)\\n- Gravação de vídeo local (Control+V)\\n- Leitor de documentos (D)\\n- OCR de ficheiros (F)\\n- Resolvedor de CAPTCHA (C)\\n- Conversa direta (Shift+C)\\n- Transcrição e dobragem de multimédia (M)\\n- Ditado inteligente (S)\\n        - Tradução por voz (Control+T)\\n- Comunicar estado (I)\\n- Etiquetar objeto (L)\\n- Gerir/analisar etiquetas (Shift+L)\\n- Explorador da interface (E)\\n- Operador de IA (Shift+A)\\n- Assistente em direto (Control+L) / Operador em direto (Control+A)\\n- Gestor de chaves da API do Gemini (G)\\n- Verificar atualização (U)\\n- Recuperar último resultado (Espaço)\\n- Ajuda dos comandos (H)\\n- Abrir definições (Alt+S)\\n- Comunicar chaves sem quota (Alt+Q)\\n- Comunicar encaminhamento avançado (Alt+M)\\n- Definições rápidas (Cima/Baixo/Esquerda/Direita)",
 			"changelog": "## Changes for 2027.01.01\n\n*   **Extended Gemini Voice Library**: Added support for fetching and caching Gemini's prebuilt voice library (over 2,150 voices across 53 languages) with language and keyword filtering in Document settings, and integrated it across Live Assistant, Live Document Reader, Document Reader, Media Narration, and Quick Settings.\n*   **Send Screenshot to Chat (`Shift+O`)**: Added `Shift+O` in the Command Layer (`NVDA+Shift+V`) to capture the current screen and attach it to the active or recalled chat (including Custom Prompts)—automatically sending the editable **Chat Screenshot Follow-up** prompt and respecting **Direct Output (No Chat Window)**—or start a new chat with the screenshot attached if none exists. (Moved **Ambient Observer** from `Shift+O` to `Control+O`.)\n*   **Clipboard Image Paste in Chat (`Ctrl+V`)**: Pressing `Ctrl+V` in the chat input box now attaches clipboard bitmaps or copied image files directly to your message.\n*   **Image Downscaling for Local Custom AI**: Added a setting under Custom provider options (enabled by default for `localhost` / `127.0.0.1` endpoints) to downscale images to a selectable maximum resolution (`1024px` to `432px`) across vision, custom prompts, CAPTCHA, and chat requests.\n*   **Updated Live & Dictation Default Models (`gemini-live-1`, `gemini-live-duplex-1`, `gemini-transcribe-live-1`)**: Updated the default Live model to `gemini-live-1` and default Live Dictation model to `gemini-transcribe-live-1`, and added Live Interactions API support (with key rotation) for `gemini-live-duplex-1` full-duplex audio and video sessions.\n*   **Live Translation Model Routing**: Added a **Live Translation Model** selector to **Advanced Model Routing** and **Quick Settings** for configuring the model used in live voice translation and Ambient Observer audio translation.\n*   **Searchable PDF Export in Document Reader**: Added **PDF File (`*.pdf`)** as an export format in the Document Reader and Live Document Reader save dialogs, generating clean, searchable text-based PDFs from the recognized Markdown content.\n*   **Expanded AI Providers (OpenRouter, Claude, DeepSeek, Ollama Cloud, Qwen, Zhipu AI, Kimi, SiliconFlow, Baichuan, Hunyuan)**: Added 10 new OpenAI-compatible AI providers—including OpenRouter with native PDF (`type: \"file\"`) and audio (`input_audio`) support—along with smart Quick Settings filtering for non-Gemini providers and non-blocking model list loading."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/52c99727df9f707e5b3665f42ea5daeeb4add7ac944c7c47b0550ff91efa1241",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "52c99727df9f707e5b3665f42ea5daeeb4add7ac944c7c47b0550ff91efa1241",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "000000000e0f0600",
+					"raw_md5": "7472ae1dbcdcd4c59dde5ec4dddc0ea9"
+				},
+				"first_submission_date": 1798747165,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798747171,
+				"last_submission_date": 1798747165,
+				"md5": "e47d4c879f8b198ecf393f218cd01ed2",
+				"names": [],
+				"reputation": 0,
+				"sha1": "35edef8319765a719a8150d889e7af4366bfcadc",
+				"sha256": "52c99727df9f707e5b3665f42ea5daeeb4add7ac944c7c47b0550ff91efa1241",
+				"size": 41398209,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
