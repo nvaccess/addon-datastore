@@ -1,0 +1,146 @@
+{
+	"addonId": "telegramDesktop",
+	"displayName": "Telegram Desktop Accessibility",
+	"URL": "https://github.com/keyang556/tdesktopnvda/releases/download/0.1.6/telegramDesktop-0.1.6.nvda-addon",
+	"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+	"sha256": "e62996e2dc7e2aaa7536cefd3f06ee20e697df0eb66ddb571b1390a6f8f4a7e5",
+	"addonVersionName": "0.1.6",
+	"addonVersionNumber": {
+		"major": 0,
+		"minor": 1,
+		"patch": 6
+	},
+	"minNVDAVersion": {
+		"major": 2024,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Ken Chang",
+	"sourceURL": "https://github.com/keyang556/tdesktopnvda",
+	"license": "GPL v2",
+	"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798679843000,
+	"translations": [
+		{
+			"language": "ru",
+			"displayName": "Доступность Telegram Desktop",
+			"description": "Улучшает доступность Telegram Desktop для пользователей NVDA.\n\nДобавляет Alt+1 для перехода к списку чатов, Alt+M для открытия главного меню Telegram, Alt+N для отклонения и завершения звонка и NVDA+Alt+C для управления уведомлениями, прокси, темами и папками с чатами через официальный интерфейс командной строки Telegram. Дополнение использует стабильные сведения о классах UIA и не изменяет доступные названия самого Telegram. Нужен Telegram Desktop 7.6 или более поздней версии.",
+			"changelog": "Теперь нужен Telegram Desktop 7.6 или более поздней версии. Добавлено NVDA+Alt+C для управления Telegram через его новый официальный интерфейс командной строки: уведомления, соединение, прокси, темы, папки с чатами и обновления, с объяснением разрешения, которое Telegram запрашивает в первый раз. Удалены Alt+Y, Alt+A и Alt+V, потому что в окне звонка появились собственные сочетания Telegram: Enter отвечает на звонок, Ctrl+Shift+I включает и выключает микрофон, Ctrl+Shift+O — камеру. Alt+N по-прежнему завершает звонок. Добавлены Ctrl+S для сохранения файлов и фото из сообщения и Пробел для загрузки файла или показа его в папке. Новые сообщения в открытом чате читаются по мере поступления, а после отправки вашего воспроизводится звук; и то и другое можно отключить в настройках. Сведения о медиафайле теперь по умолчанию читаются перед текстом сообщения. Добавлена поддержка Linux с Linda, портом NVDA; там Пробел может только показать файл, но не загрузить его."
+		},
+		{
+			"language": "sr",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "ar",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "cs",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "fa",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "es",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "pl",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "Telegram 電腦版無障礙支援",
+			"description": "改善 NVDA 使用者操作 Telegram Desktop 的無障礙體驗。\n\n新增 Alt+1 將焦點移至聊天室清單、Alt+M 開啟 Telegram 主選單、Alt+N 拒接或掛斷通話，以及 NVDA+Alt+C 透過 Telegram 官方命令列介面控制通知、代理伺服器、主題與聊天室分類。附加元件使用 Telegram 穩定的 UIA 類別資訊，並保留 Telegram 原有的無障礙名稱。需要 Telegram Desktop 7.6 或更新版本。",
+			"changelog": "最低需要 Telegram Desktop 7.6。新增 NVDA+Alt+C，透過 Telegram 新的官方命令列介面控制通知、連線、代理伺服器、主題、聊天室分類與更新，並引導您完成 Telegram 第一次要求的授權。移除 Alt+Y、Alt+A 與 Alt+V，因為 Telegram 已在通話視窗提供官方快速鍵：Enter 接聽、Ctrl+Shift+I 開啟或關閉麥克風、Ctrl+Shift+O 開啟或關閉攝影機。Alt+N 仍可掛斷通話。新增 Ctrl+S 儲存訊息中的檔案和照片，以及空白鍵下載檔案或在資料夾中顯示。目前聊天室收到新訊息時會自動朗讀，自己的訊息送出後會播放音效，兩者都可在設定中關閉。現在預設先讀媒體資訊，再讀訊息文字。新增支援 Linux 上的 Linda（NVDA 的移植版本），在該平台空白鍵只能顯示檔案，不能下載。"
+		},
+		{
+			"language": "tr",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "bs",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "fr",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "pt_PT",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "Telegram 电脑版无障碍支持",
+			"description": "改善 NVDA 用户操作 Telegram Desktop 的无障碍体验。\n\n新增 Alt+1 将焦点移到聊天列表、Alt+M 打开 Telegram 主菜单、Alt+N 拒接或挂断通话，以及 NVDA+Alt+C 通过 Telegram 官方命令行界面控制通知、代理、主题和聊天文件夹。附加组件使用 Telegram 稳定的 UIA 类信息，并保留 Telegram 原有的无障碍名称。需要 Telegram Desktop 7.6 或更高版本。",
+			"changelog": "最低需要 Telegram Desktop 7.6。新增 NVDA+Alt+C，通过 Telegram 新的官方命令行界面控制通知、连接、代理、主题、聊天文件夹和更新，并引导您完成 Telegram 第一次要求的授权。移除 Alt+Y、Alt+A 和 Alt+V，因为 Telegram 已在通话窗口提供官方快捷键：Enter 接听、Ctrl+Shift+I 开启或关闭麦克风、Ctrl+Shift+O 开启或关闭摄像头。Alt+N 仍可挂断通话。新增 Ctrl+S 保存消息中的文件和照片，以及空格键下载文件或在文件夹中显示。当前聊天收到新消息时会自动朗读，自己的消息送出后会播放声音，两者都可在设置中关闭。现在默认先读媒体信息，再读消息文字。新增支持 Linux 上的 Linda（NVDA 的移植版本），在该平台空格键只能显示文件，不能下载。"
+		},
+		{
+			"language": "ro",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "ne",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "uk",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "it",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		},
+		{
+			"language": "hr",
+			"displayName": "Telegram Desktop Accessibility",
+			"description": "Improves Telegram Desktop accessibility for NVDA users.\n\nAdds Alt+1 to move focus to the chat list, Alt+M to open Telegram's main menu, Alt+N to decline a call or hang up, and NVDA+Alt+C to control notifications, proxies, themes and chat folders through Telegram's official command line interface. The add-on uses Telegram's stable UIA class information and leaves Telegram's native accessible names unchanged. Needs Telegram Desktop 7.6 or later.",
+			"changelog": "Telegram Desktop 7.6 or later is now needed. Added NVDA+Alt+C to control Telegram through its new official command line interface: notifications, connection, proxies, themes, chat folders and updates, with a guide to the permission that Telegram asks for the first time. Removed Alt+Y, Alt+A and Alt+V, because Telegram now has its own shortcuts in the call window: Enter answers, Ctrl+Shift+I mutes or unmutes the microphone, and Ctrl+Shift+O turns the camera on or off. Alt+N still hangs up. Added Ctrl+S to save the files and photos in a message, and Space to download a file or show it in its folder. New messages in the open chat are read as they arrive, and a sound tells when your own has been sent; both can be turned off in the settings. The media details of a message are now read before its text by default. Added support for Linux with Linda, a port of NVDA, where files can be shown but not downloaded with Space."
+		}
+	]
+}
