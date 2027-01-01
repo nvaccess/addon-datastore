@@ -131,5 +131,56 @@
 			"description": "Gerador, personalizador, leitor e verificador de Código QR acessível e 100% offline para o NVDA. Gere códigos QR em PNG, SVG, texto e Braille Unicode a partir de texto introduzido, seleção, área de transferência, objeto de navegação ou assistentes estruturados (URL, Wi-Fi, Pix estático BR Code, vCard, Geo, e-mail, telefone, SMS, evento de calendário) com verificação de contraste WCAG, predefinições visuais, limites de segurança para logótipo central e verificação local de ida e volta. Descodifique um ou vários códigos QR a partir de ficheiros, imagens ou ficheiros copiados na área de transferência, arrastar e largar, janela ativa, ecrã, objeto de navegação ou pastas em lote com verificação offline EMV/CRC16 de Pix, filtragem rigorosa de segurança de URLs, ocultação de segredos sensíveis, comparação de QRs, favoritos e histórico opcional.",
 			"changelog": "Versão inicial 1.0.0 para NVDA 2026.1+ (64 bits, Python 3.13+).\n- Atalho predefinido único (NVDA+Control+Shift+Q) que abre o Hub do NVDA QR Kit com comandos diretos de uma letra e modo em camadas opcional com a tecla Q.\n- Geração de QR 100% offline (PNG, SVG, texto Unicode, Braille Unicode) com assistentes estruturados (Wi-Fi, Pix estático BR Code, vCard 3.0, Geo, e-mail, telefone, SMS, evento de calendário).\n- Personalização visual (formatos de módulo, estilos de cantos, logótipo central com promoção automática para ECC H, limite de segurança de 22%, auditoria de contraste WCAG, predefinições e autoverificação local com zxing-cpp).\n- Descodificação offline robusta a partir de ficheiros, imagens/ficheiros na área de transferência, arrastar e largar, janela ativa (compatível com a Cortina de ecrã), ecrã, objeto de navegação e pastas em lote (exportação TXT/CSV/JSON).\n- Segurança rigorosa: lista de permissão de URLs com bloqueio por predefinição (fail-closed), avisos de punycode/homógrafos/encurtadores, validação offline de Pix EMV+CRC16, ocultação de segredos Wi-Fi/2FA, limpeza temporizada da área de transferência, registo de log higienizado e histórico opcional.\n- Ferramenta de comparação de QRs, favoritos com cópia de segurança portátil em JSON e localização completa em 17 idiomas."
 		}
-	]
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/b21f6bcc9d44207a94efe7dd607954acec807a53bd053cff8b7a761fac9fe6da",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "b21f6bcc9d44207a94efe7dd607954acec807a53bd053cff8b7a761fac9fe6da",
+				"_type": "file",
+				"crowdsourced_ai_results": [
+					{
+						"analysis": "Package: pillow (whl)\nVersion: 13.0.0\nDescription: Python Imaging Library (fork)\n\nThe analyzed codebase contains authentic Pillow library modules vendored within an NVDA screen reader add-on (NVDA QR Kit), along with other legitimate libraries (Segno and ZXing-C++). The add-on implements accessible QR code generation, customization, and decoding with strict offline security practices (WCAG contrast checks, safe URL parsing, and no network exfiltration).",
+						"category": "code_insight",
+						"id": "b21f6bcc9d44207a94efe7dd607954acec807a53bd053cff8b7a761fac9fe6da-file-palm",
+						"source": "palm",
+						"verdict": "benign"
+					}
+				],
+				"filecondis": {
+					"dhash": "0000000004070600",
+					"raw_md5": "c23af89c4c569461a7500c154299f242"
+				},
+				"first_submission_date": 1798796173,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798796202,
+				"last_submission_date": 1798796173,
+				"md5": "7a3eda15458d288d0787a98eacaf5963",
+				"names": [],
+				"reputation": 0,
+				"sha1": "6641c5ea9af5a4a825d90d02729d8b5f00197b86",
+				"sha256": "b21f6bcc9d44207a94efe7dd607954acec807a53bd053cff8b7a761fac9fe6da",
+				"size": 4774958,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
 }
