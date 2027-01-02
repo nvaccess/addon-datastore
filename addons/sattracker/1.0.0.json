@@ -1,0 +1,160 @@
+{
+	"addonId": "sattracker",
+	"displayName": "SatTracker - Accessible Satellite & Astronomy Tracker for Amateur Radio",
+	"URL": "https://github.com/mpquemel/sattracker/releases/download/v1.0.0/sattracker-1.0.0.nvda-addon",
+	"description": "Accessible satellite, celestial body, and amateur radio station tracker for NVDA. Provides WGS-84 orbital tracking via pure-Python SGP4, high-precision multi-pass prediction with bisection and optical visibility/eclipse detection, audio radar sonar, solar system tracking (Sun, Moon with Meeus phase/parallax, and planets), real-time Doppler calculation, CAT transceiver control (Hamlib rigctld TCP and Kenwood serial), Maidenhead QTH profiles, and ADIF 3.1.4 QSO logging.",
+	"sha256": "3a8ae1fd9abcc647f5ba965c1cef5bce8fffc3a93284ac12a362305597958285",
+	"addonVersionName": "1.0.0",
+	"addonVersionNumber": {
+		"major": 1,
+		"minor": 0,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Melhym Quemel",
+	"sourceURL": "https://github.com/mpquemel/sattracker/",
+	"license": "GPL v2",
+	"homepage": "https://github.com/mpquemel/sattracker",
+	"changelog": "Initial 1.0.0 release for NVDA 2026.1+ (64-bit, Python 3.13+).\n- Pure-Python SGP4 engine with WGS-84 topocentric coordinates and Earth-rotation Doppler.\n- Multi-pass predictor with bisection AOS/LOS, golden-section TCA, and eclipse visibility.\n- Solar system tracker (Sun, Moon with Meeus Ch. 47 & parallax, Mercury through Neptune).\n- Hamlib rigctld TCP and Kenwood FA/FB CAT control with continuous Doppler tracking.\n- ADIF 3.1.4 compliant QSO logbook, Maidenhead QTH profiles, and accessible Settings panel.\n- Interface and documentation translated into 17 languages.",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798609752000,
+	"translations": [
+		{
+			"language": "sv",
+			"displayName": "SatTracker - Tillgänglig satellit- och astronomispårare för amatörradio",
+			"description": "Tillgänglig spårare för satelliter, himlakroppar och amatörradiostationer i NVDA. Erbjuder WGS-84-banspårning via SGP4 i ren Python, högprecisionsförutsägelse av flera passager med intervallhalvering samt detektering av visuell synlighet och jordskugga, ljudradarsonar, spårning av solsystemet (solen, månen med Meeus fas/parallax samt planeter), dopplerberäkning i realtid, CAT-transceiverstyrning (Hamlib rigctld TCP och Kenwood seriell), Maidenhead-QTH-profiler samt QSO-loggning i ADIF 3.1.4."
+		},
+		{
+			"language": "ru",
+			"displayName": "SatTracker — Доступный трекер спутников и астрономии для радиолюбителей",
+			"description": "Доступный трекер спутников, небесных тел и радиолюбительской станции для NVDA. Обеспечивает орбитальное слежение WGS-84 на чистом Python (SGP4), высокоточный расчёт множественных пролётов методом бисекции с определением оптической видимости и затмений, звуковой радар-сонар, слежение за объектами Солнечной системы (Солнце, Луна с фазами и параллаксом по Меёсу и планеты), расчёт эффекта Доплера в реальном времени, управление CAT-трансивером (Hamlib rigctld TCP и последовательный интерфейс Kenwood), профили QTH Maidenhead и журнал QSO формата ADIF 3.1.4."
+		},
+		{
+			"language": "de",
+			"displayName": "SatTracker — Barrierefreier Satelliten- und Astronomie-Tracker für Amateurfunk",
+			"description": "Barrierefreier Satelliten-, Himmelskörper- und Amateurfunkstations-Tracker für NVDA. Bietet WGS-84-Bahnberechnung über reines Python-SGP4, hochpräzise Mehrfach-Überflugvorhersage mit Bisektion und optischer Sichtbarkeits-/Erdschattenerkennung, Audio-Radar-Sonar, Sonnensystem-Tracking (Sonne, Mond mit Meeus-Phase/Parallaxe sowie Planeten), Echtzeit-Doppler-Berechnung, CAT-Transceiver-Steuerung (Hamlib rigctld TCP und serielles Kenwood), Maidenhead-QTH-Profile und ADIF-3.1.4-QSO-Protokollierung."
+		},
+		{
+			"language": "ar",
+			"displayName": "SatTracker - أداة سهلة الوصول لتتبع الأقمار الصناعية وعلم الفلك لراديو الهواة",
+			"description": "أداة سهلة الوصول لقارئ الشاشة NVDA لتتبع الأقمار الصناعية والأجرام السماوية ومحطات راديو الهواة. توفر تتبعاً مدارياً وفق WGS-84 عبر محرك SGP4 مكتوب بلغة Python الخالصة، وتنبؤاً عالي الدقة بعبورات متعددة بطريقة التنصيف مع كشف الرؤية البصرية والكسوف، وسوناراً رادارياً صوتياً، وتتبعاً للمجموعة الشمسية (الشمس، والقمر مع الطور واختلاف المنظر وفق Meeus، والكواكب)، وحساب دوبلر الفوري، والتحكم في جهاز الإرسال والاستقبال عبر CAT (Hamlib rigctld TCP وKenwood التسلسلي)، وملفات تعريف QTH وفق شبكة Maidenhead، وتسجيل اتصالات QSO بتنسيق ADIF 3.1.4."
+		},
+		{
+			"language": "ja",
+			"displayName": "SatTracker - アマチュア無線向けアクセシブル人工衛星・天体追尾アドオン",
+			"description": "NVDA向けのアクセシブルな人工衛星・天体・アマチュア無線局追尾アドオンです。純粋PythonによるSGP4 WGS-84軌道追尾、二分法と光学視認性/食検出を備えた高精度な複数通過予測、オーディオレーダーソナー、太陽系天体追尾（太陽、Meeusの月相・視差を含む月、および惑星）、リアルタイム・ドップラー計算、CATトランシーバー制御（Hamlib rigctld TCPおよびKenwoodシリアル）、メイデンヘッドQTHプロファイル、ADIF 3.1.4 QSOログ記録を提供します。"
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "SatTracker - Rastreador Acessível de Satélites e Astronomia para Radioamadorismo",
+			"description": "Complemento acessível de rastreamento de satélites, corpos celestes e estações de radioamadorismo para o NVDA. Oferece rastreamento orbital WGS-84 via SGP4 em Python puro, previsão de múltiplas passagens de alta precisão com bisseção e detecção de visibilidade óptica/eclipses, sonar de radar em áudio, rastreamento do Sistema Solar (Sol, Lua com fase/paralaxe de Meeus e planetas), cálculo de Doppler em tempo real, controle CAT de transceptores (Hamlib rigctld TCP e serial Kenwood), perfis QTH Maidenhead e registro de QSOs em ADIF 3.1.4."
+		},
+		{
+			"language": "es",
+			"displayName": "SatTracker - Rastreador accesible de satélites y astronomía para radioafición",
+			"description": "Rastreador accesible de satélites, cuerpos celestes y estaciones de radioafición para NVDA. Ofrece seguimiento orbital WGS-84 mediante SGP4 en Python puro, predicción multipase de alta precisión con bisección y detección de visibilidad óptica y eclipses, sonar de radar por audio, seguimiento del sistema solar (Sol, Luna con fase y paralaje de Meeus, y planetas), cálculo Doppler en tiempo real, control CAT de transceptores (Hamlib rigctld TCP y serie Kenwood), perfiles QTH Maidenhead y registro QSO ADIF 3.1.4."
+		},
+		{
+			"language": "nl",
+			"displayName": "SatTracker — Toegankelijke satelliet- en astronomietracker voor amateurradio",
+			"description": "Toegankelijke satelliet-, hemellichaam- en amateurradiostationtracker voor NVDA. Biedt WGS-84-baanberekening via pure-Python SGP4, uiterst nauwkeurige meervoudige overkomstvoorspelling met bisectie en detectie van optische zichtbaarheid/eclips, audio-radarsonar, volgen van het zonnestelsel (Zon, Maan met Meeus-fase/parallax en planeten), realtime Dopplerberekening, CAT-transceiverbesturing (Hamlib rigctld TCP en Kenwood serieel), Maidenhead QTH-profielen en ADIF 3.1.4 QSO-logboek."
+		},
+		{
+			"language": "pl",
+			"displayName": "SatTracker — Dostępny tracker satelitów i astronomii dla krótkofalowców",
+			"description": "Dostępny tracker satelitów, ciał niebieskich i stacji krótkofalarskich dla NVDA. Zapewnia śledzenie orbitalne WGS-84 oparte na silniku SGP4 w czystym Pythonie, precyzyjne prognozowanie wielu przelotów z bisekcją oraz wykrywaniem widoczności optycznej i zaćmień, dźwiękowy sonar radarowy, śledzenie Układu Słonecznego (Słońce, Księżyc z fazą i paralaksą Meeusa oraz planety), obliczanie Dopplera w czasie rzeczywistym, sterowanie transceiverem CAT (Hamlib rigctld TCP i szeregowe Kenwood), profile QTH Maidenhead oraz dziennik QSO ADIF 3.1.4."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "SatTracker — 專為業餘無線電打造的無障礙衛星與天文追蹤附加元件",
+			"description": "專為 NVDA 設計的無障礙衛星、天體與業餘無線電電台追蹤附加元件。透過純 Python 實作的 SGP4 引擎提供 WGS-84 軌道追蹤、結合二分法與光學可見性／地影偵測的高精度多次過境預測、音訊雷達聲納、太陽系追蹤（太陽、採用 Meeus 月相與視差修正的月球以及各行星）、即時都卜勒計算、CAT 收發機控制（Hamlib rigctld TCP 與 Kenwood 序列埠）、梅登黑德 QTH 設定檔以及 ADIF 3.1.4 通聯（QSO）日誌記錄。"
+		},
+		{
+			"language": "tr",
+			"displayName": "SatTracker - Amatör Telsiz için Erişilebilir Uydu ve Astronomi Takip Eklentisi",
+			"description": "NVDA için erişilebilir uydu, gök cismi ve amatör telsiz istasyonu takip eklentisi. Saf Python SGP4 ile WGS-84 yörünge takibi, ikiye bölme yöntemi ve optik görünürlük/tutulma algılamalı yüksek hassasiyetli çoklu geçiş tahmini, sesli radar sonarı, güneş sistemi takibi (Güneş, Meeus evre/paralaks hesaplı Ay ve gezegenler), gerçek zamanlı Doppler hesaplaması, CAT telsiz kontrolü (Hamlib rigctld TCP ve Kenwood seri), Maidenhead QTH profilleri ve ADIF 3.1.4 QSO kayıt tutma özellikleri sunar."
+		},
+		{
+			"language": "ko",
+			"displayName": "SatTracker - 아마추어 무선용 접근성 위성 및 천문 추적기",
+			"description": "NVDA용 접근성 위성, 천체 및 아마추어 무선국 추적기입니다. 순수 Python SGP4 기반 WGS-84 궤도 추적, 이분법과 광학 가시성/식 감지를 적용한 고정밀 다중 패스 예측, 오디오 레이더 소나, 태양계 천체 추적(태양, Meeus 위상 및 시차를 적용한 달, 행성), 실시간 도플러 계산, CAT 무전기 제어(Hamlib rigctld TCP 및 Kenwood 직렬), 메이든헤드 QTH 프로필, ADIF 3.1.4 QSO 교신 기록 기능을 제공합니다."
+		},
+		{
+			"language": "fr",
+			"displayName": "SatTracker - Suivi accessible de satellites et d'astronomie pour le radioamateurisme",
+			"description": "Extension accessible de suivi de satellites, de corps célestes et de station radioamateur pour NVDA. Offre le suivi orbital WGS-84 via SGP4 en pur Python, la prévision multi-passages haute précision par dichotomie avec détection de visibilité optique et d'éclipse, un sonar radar audio, le suivi du système solaire (Soleil, Lune avec phase/parallaxe selon Meeus et planètes), le calcul Doppler en temps réel, le contrôle CAT d'émetteur-récepteur (Hamlib rigctld TCP et série Kenwood), les profils QTH Maidenhead et la journalisation de QSO au format ADIF 3.1.4."
+		},
+		{
+			"language": "pt_PT",
+			"displayName": "SatTracker - Seguimento Acessível de Satélites e Astronomia para Radioamadorismo",
+			"description": "Extra acessível para o NVDA de seguimento de satélites, corpos celestes e estações de radioamadorismo. Disponibiliza seguimento orbital WGS-84 via SGP4 em Python puro, previsão de múltiplas passagens de alta precisão com bisseção e deteção de visibilidade óptica/eclipses, sonar de radar áudio, seguimento do Sistema Solar (Sol, Lua com fase/paralaxe de Meeus e planetas), cálculo Doppler em tempo real, controlo CAT de transceptores (Hamlib rigctld TCP e porta série Kenwood), perfis QTH Maidenhead e registo de QSOs em ADIF 3.1.4."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "SatTracker — 面向业余无线电的无障碍卫星与天文跟踪插件",
+			"description": "面向 NVDA 的无障碍卫星、天体及业余无线电台站跟踪插件。通过纯 Python 实现的 SGP4 引擎提供 WGS-84 轨道跟踪、结合二分法与光学可见性/地影检测的高精度多次过境预测、音频雷达声呐、太阳系跟踪（太阳、含 Meeus 月相与视差的月球及各大行星）、实时多普勒计算、CAT 收发信机控制（Hamlib rigctld TCP 与 Kenwood 串口）、梅登黑德 QTH 站点配置以及 ADIF 3.1.4 通联（QSO）日志记录。"
+		},
+		{
+			"language": "en",
+			"displayName": "SatTracker - Accessible Satellite & Astronomy Tracker for Amateur Radio",
+			"description": "Accessible satellite, celestial body, and amateur radio station tracker for NVDA. Provides WGS-84 orbital tracking via pure-Python SGP4, high-precision multi-pass prediction with bisection and optical visibility/eclipse detection, audio radar sonar, solar system tracking (Sun, Moon with Meeus phase/parallax, and planets), real-time Doppler calculation, CAT transceiver control (Hamlib rigctld TCP and Kenwood serial), Maidenhead QTH profiles, and ADIF 3.1.4 QSO logging."
+		},
+		{
+			"language": "it",
+			"displayName": "SatTracker - Tracker accessibile per satelliti e astronomia per radioamatori",
+			"description": "Tracker accessibile di satelliti, corpi celesti e stazioni radioamatoriali per NVDA. Offre tracciamento orbitale WGS-84 tramite SGP4 in puro Python, previsione multi-passaggio ad alta precisione con bisezione e rilevamento di visibilità ottica ed eclissi, sonar radar audio, tracciamento del sistema solare (Sole, Luna con fase e parallasse di Meeus e pianeti), calcolo Doppler in tempo reale, controllo CAT del ricetrasmettitore (Hamlib rigctld TCP e seriale Kenwood), profili QTH Maidenhead e registrazione QSO ADIF 3.1.4."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/3a8ae1fd9abcc647f5ba965c1cef5bce8fffc3a93284ac12a362305597958285",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "3a8ae1fd9abcc647f5ba965c1cef5bce8fffc3a93284ac12a362305597958285",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000000000070600",
+					"raw_md5": "c8e70a5c36d095d8f905a6afacf6987c"
+				},
+				"first_submission_date": 1798609757,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798609758,
+				"last_submission_date": 1798609757,
+				"md5": "5759efb58b57492d3618290750c887a3",
+				"names": [],
+				"reputation": 0,
+				"sha1": "a9303f580da3d9d458c51c4aa56f70ed320322cd",
+				"sha256": "3a8ae1fd9abcc647f5ba965c1cef5bce8fffc3a93284ac12a362305597958285",
+				"size": 2004445,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
