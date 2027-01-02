@@ -1,0 +1,42 @@
+{
+	"addonId": "cloudUploader",
+	"displayName": "Cloud Uploader",
+	"URL": "https://github.com/Nadayy/CloudUploader/releases/download/v5.2.0/cloudUploader.nvda-addon",
+	"description": "Upload a file, or record and upload microphone/computer audio, to a host of your choice, anonymously with no account, or to your own Dropbox account if you link it (optional). When uploading a file you can also paste a YouTube link to download its audio and upload that (as an MP3 by default, or exactly as downloaded if you turn the conversion off in Settings). If ffmpeg is missing, Cloud Uploader can download it for you. On Windows 7, YouTube downloads use a Windows 7 build of yt-dlp, plus QuickJS, a small extra tool the add-on can download for you. NVDA+alt+o opens a menu: U to upload a file, R to record and upload, B to start background recording, H for upload history. Once background recording is running, press NVDA+alt+o again to stop it. Optional screen video recording is off by default; check \\\"Record screen video (MP4 replaces audio)\\\" in Settings or the record dialog to record your primary screen with the chosen audio as one MP4 instead of an audio file (needs ffmpeg; your screen can show private information). If screen curtain is on, you are warned and asked before it is temporarily disabled while recording and enabled again when recording finishes.",
+	"sha256": "e9e1dbb4718a4b0dab66e1611041f1b33e2d987c2b9981524d72bce96ee1f381",
+	"addonVersionName": "5.2.0",
+	"addonVersionNumber": {
+		"major": 5,
+		"minor": 2,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2020,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 2,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "Naday",
+	"sourceURL": "https://github.com/Nadayy/CloudUploader",
+	"license": "GPL v2",
+	"homepage": "https://github.com/nadayy/cloudUploader",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798904946000,
+	"translations": [
+		{
+			"language": "fr",
+			"displayName": "Cloud Uploader",
+			"description": "Téléversez un fichier, ou enregistrez et téléversez l'audio du microphone ou de l'ordinateur, vers le serveur de votre choix, anonymement et sans compte, ou vers votre propre compte Dropbox si vous le liez (facultatif). Lors du téléversement d'un fichier, vous pouvez aussi coller un lien YouTube pour télécharger son audio et le téléverser (en MP3 par défaut, ou tel que téléchargé si vous désactivez la conversion dans les réglages). Si ffmpeg est manquant, Cloud Uploader peut le télécharger pour vous. Sur Windows 7, les téléchargements YouTube utilisent une version de yt-dlp pour Windows 7, ainsi que QuickJS, un petit outil supplémentaire que le module peut télécharger pour vous. NVDA+alt+o ouvre un menu : T pour téléverser un fichier, E pour enregistrer et téléverser, A pour démarrer l'enregistrement en arrière-plan, H pour l'historique des téléversements. Une fois l'enregistrement en arrière-plan en cours, appuyez de nouveau sur NVDA+alt+o pour l'arrêter. L'enregistrement vidéo d'écran facultatif est désactivé par défaut ; cochez « Enregistrer la vidéo d'écran (le MP4 remplace l'audio) » dans les réglages ou la boîte de dialogue d'enregistrement pour enregistrer votre écran principal avec l'audio choisi sous forme d'un seul MP4 au lieu d'un fichier audio (nécessite ffmpeg ; votre écran peut afficher des informations privées). Si le rideau d'écran est activé, un avertissement s'affichera et on vous demandera avant de le désactiver temporairement pendant l'enregistrement et de le réactiver quand l'enregistrement se termine."
+		},
+		{
+			"language": "es",
+			"displayName": "Cloud Uploader",
+			"description": "Sube un archivo, o graba y sube audio del micrófono o de la computadora, al servidor que elijas, de forma anónima y sin cuenta, o a tu propia cuenta de Dropbox si la vinculas (opcional). Al subir un archivo también puedes pegar un enlace de YouTube para descargar su audio y subirlo (como MP3 de forma predeterminada, o exactamente como se descargó si desactivas la conversión en Configuración). Si falta ffmpeg, Cloud Uploader puede descargarlo por ti. En Windows 7, las descargas de YouTube usan una versión de yt-dlp para Windows 7, más QuickJS, una herramienta pequeña adicional que el complemento puede descargar por ti. NVDA+alt+o abre un menú: S para subir un archivo, G para grabar y subir, P para iniciar la grabación en segundo plano, H para el historial de subidas. Una vez iniciada la grabación en segundo plano, presiona NVDA+alt+o de nuevo para detenerla. La grabación opcional de video de la pantalla está desactivada de forma predeterminada; marca «Grabar video de la pantalla (el MP4 reemplaza el audio)» en Configuración o en el cuadro de grabación para grabar tu pantalla principal con el audio elegido como un solo MP4 en lugar de un archivo de audio (necesita ffmpeg; tu pantalla puede mostrar información privada). Si la cortina de pantalla está activada, se te avisa y se te pregunta antes de desactivarla temporalmente mientras grabas y volver a activarla cuando termine la grabación."
+		}
+	]
+}
