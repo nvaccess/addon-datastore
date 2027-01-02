@@ -1,0 +1,73 @@
+{
+	"addonId": "kzalo",
+	"displayName": "kZalo v5.1.0 - Trợ lý Zalo Toàn Diện, Chống Thu Hồi Chuẩn Xác, Nhạc Chuông, Multi-Device 2 Chiều & Gửi Tệp 2GB (NVDA 2026.3.2)",
+	"URL": "https://github.com/klmlt2008khang-hash/kzalo/releases/download/v5.1.0/kzalo-5.1.0.nvda-addon",
+	"description": "Add-on chuyên sâu giúp người khiếm thị làm chủ Zalo PC và Zalo Web trên NVDA (tương thích tới NVDA 2026.3.2+):\n- Sáng lập & Chủ sở hữu Bản quyền: Nguyễn Văn Khang (KIT Technology).\n- Nâng cấp Lõi Chống Thu Hồi v5.1.0: Quét kép thời gian thực (VirtualBuffer <1ms + UIAutomation chạy nền độc lập kể cả khi không mở cửa sổ Zalo), tự động lọc sạch thẻ cuộc gọi nhỡ/rác hệ thống, khóa chặt ngày tháng và mốc giờ ±2 phút để đọc đúng 100% tin nhắn thu hồi của đối phương và bản thân.\n- Bộ phím đơn kZalo quen thuộc: Nhấn NVDA+J (hoặc NVDA+Alt+J) rồi nhấn phím đơn:\n  + R (hoặc NVDA+Alt+R): Đọc ngay nội dung gốc của tin nhắn bị thu hồi tại vị trí đang đứng, nhấn đúp để sao chép.\n  + L (hoặc NVDA+Alt+L): Mở danh sách tin nhắn chống thu hồi | F (hoặc NVDA+Alt+F): Gửi tệp lớn lên tới 2GB (Auto-Split 95MB + .bat).\n  + B (hoặc NVDA+Alt+B): Cầu nối Multi-Device 2 chiều | O (hoặc NVDA+Alt+O): Cài đặt kZalo | I / U / S / A / E / C / V / M / W.",
+	"sha256": "db9c0df2178d6f93d390e6926aeacf6894f5f5992cf4bef533aeca266fde2a79",
+	"addonVersionName": "5.1.0",
+	"addonVersionNumber": {
+		"major": 5,
+		"minor": 1,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2019,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 2
+	},
+	"channel": "stable",
+	"publisher": "Nguyễn Văn Khang KIT",
+	"sourceURL": "https://github.com/klmlt2008khang-hash/kzalo",
+	"license": "GPL v2",
+	"homepage": "https://github.com/klmlt2008khang-hash/kzalo",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-2.0.html",
+	"submissionTime": 1798101446000,
+	"translations": [],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/db9c0df2178d6f93d390e6926aeacf6894f5f5992cf4bef533aeca266fde2a79",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "db9c0df2178d6f93d390e6926aeacf6894f5f5992cf4bef533aeca266fde2a79",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000080c0d0c0000",
+					"raw_md5": "c91cc2db2d09d6bb94aae207284fdb6e"
+				},
+				"first_submission_date": 1798101450,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798101452,
+				"last_submission_date": 1798101450,
+				"md5": "4dd2ee95bae48f147b5e4032d78f4962",
+				"names": [],
+				"reputation": 0,
+				"sha1": "df4657773b17eb33ade78f60a0560f7bb7d0f501",
+				"sha256": "db9c0df2178d6f93d390e6926aeacf6894f5f5992cf4bef533aeca266fde2a79",
+				"size": 85379,
+				"tags": [],
+				"times_submitted": 1,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 1
+			}
+		]
+	}
+}
