@@ -1,0 +1,441 @@
+{
+	"addonId": "sonataSherpaVoices",
+	"displayName": "Sonata Sherpa Voices",
+	"URL": "https://github.com/jbgrimsby/sonata-sherpa-voices/releases/download/v2026.5/sonata_sherpa_voices-2026.5.nvda-addon",
+	"description": "Sonata-based NVDA synthesizer using sherpa-onnx models with an accessible voice manager.",
+	"sha256": "e28e49fa73fc84760f429fd48acad618e9c532cb9f75afa1ee2d5e84002a5f1a",
+	"addonVersionName": "2026.5",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 5,
+		"patch": 0
+	},
+	"minNVDAVersion": {
+		"major": 2026,
+		"minor": 1,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 3
+	},
+	"channel": "stable",
+	"publisher": "Jim Grimsby Jr. (jbgrimsby)",
+	"sourceURL": "https://github.com/jbgrimsby/sonata-sherpa-voices/tree/v2026.5",
+	"license": "GPL-3.0-or-later",
+	"homepage": "https://github.com/jbgrimsby/sonata-sherpa-voices",
+	"changelog": "2026.5:\n* Restored Voice Manager downloads for migrated GlowTTS, FastPitch, Matcha, OptiSpeech and Vosk voices.\n* Restored the vocabulary and license downloads for EMA Lightning Turkish.\n* Fixed Turkish Common Voice GlowTTS switching to eSpeak for ordinary Turkish labels.\n* Fixed Kitsune going silent on long passages by splitting them into smaller requests.\n* Fixed near-silent English A and B during character spelling with Melo Chinese-English.\n* Restored the original phonemizer for Colombian Dii and Miro and corrected their license notices.\n* Fixed Asturian Dii switching to the fallback voice for supported Asturian text.\n* Corrected the English V sound mapping for TinyTTS.\n* Corrected Kokoro 1.1 Full Chinese speaker selection and removed a voice unavailable in the model.\n* Added English Unicode names for two previously silent Nzema and Yoruba characters in explicit review.\n* Voice Manager no longer offers six retired single-speaker MLS Low voices from outdated catalogs. Existing installs and multispeaker MLS Medium remain available.\n* Withheld seven downloads with unverified terms and both Persian Pocket v1 variants. Existing installations and saved voices are preserved. Huayan Medium and Persian v2 remain available.\n* Fixed Pocket Voice Manager sometimes missing from NVDA Settings when NVDA starts with another synthesizer selected.\n* Fixed a startup error in RC3 that could prevent NVDA from loading Sonata.\n* Fixed individual kanji going silent during character review with Kokoro 1.0 Full Japanese. Sonata uses NVDA's Japanese character descriptions when available.\n* Fixed kanji text going silent in Kokoro 1.0 Full Japanese. Update that voice in Voice Manager to install its shared Japanese reading data.\n* Install, update and remove voice models without restarting NVDA. Updating an active model temporarily uses another available voice and restores your selection afterward.\n* After installing your first model, choose whether to start Sonata immediately. Removing the last model switches speech to Windows OneCore or eSpeak; installing a model later does not take over speech without your agreement.\n* Voice selects the model line, Variant selects its size or language, and Speaker selects the voice. A shared speaker follows you when switching sizes, and saved choices are preserved.\n* Updated Pocket English Big and Big Fast. Compatible older banks are migrated with recovery on failure. If you still have the original recordings, making fresh banks can benefit from the updated voice cloning.\n* Pocket temperature and end-of-speech settings are saved separately for each model variant. Restore defaults resets only the selected variant.\n* Improved Pocket short-word completion, short recording banks, speech starts and recording preparation. Folder cloning and personal voice libraries are preserved. New Pocket English installations include Jim and Raquel; more voices are available in the online voice catalog.\n* Added optional English voices including Phonon 6.8M and 13.3M with 30 public US/UK speakers, Kale Tiny and Nano, Mesm/Heart including Heart Lite, Linnet and Coqui VCTK. The new Phonon options do not include cloning and are for noncommercial use.\n* Added further language choices, including PAWP Nepali, Ovoz Uzbek, TinySwara Bengali, Sorani Vekol, Faroese, German and Austrian German, and additional Coqui voices. Available models, speakers, usage terms and relevant coverage limitations are listed in Voice Manager Details.\n* Added and updated Piper choices, including Spanish CarlFM Medium, Icelandic Talromur, Greek Rapunzelina, Portuguese Edresson, Russian Natasha and a separate 28-speaker Southern English Female Medium. Added Google Malayalam and Telugu speaker choices and a separate Piper Japanese Kokoro voice.\n* Improved character review, spelling and number delivery in supported languages while preserving dictionary replacements, intentional silence and Braille.\n* Fixed unfamiliar words and whole lines becoming silent in Kale, ordinary hyphenated words being rejected by affected voices, and installed Silero voices missing from the selector.\n* Improved Stop, Say All recovery and audio-device fallback. Unsupported text tries an available suitable neural voice before eSpeak where possible.\n* Phonon 4.5M is no longer offered for new downloads because of short-utterance problems. Existing installations and saved selections are not removed.\n* Updated translated controls, usage guides, credits and model Details. The guides focus on using Sonata; each model's Details explains its own terms and relevant limitations.\n* Latest tested NVDA version: 2026.3.3.\n",
+	"licenseURL": "https://www.gnu.org/licenses/gpl-3.0.html",
+	"submissionTime": 1798746298000,
+	"translations": [
+		{
+			"language": "sk",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Syntezátor NVDA na báze Sonata využívajúci modely sherpa-onnx s prístupným hlasovým manažérom."
+		},
+		{
+			"language": "kok",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "सोनाटा आदारीत NVDA सिंथेसायझर sherpa-onnx मॉडेल वापरून सुलभ आवाज वेवस्थापक."
+		},
+		{
+			"language": "as",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "এটা অভিগম্য ভয়েচ মেনেজাৰৰ সৈতে sherpa-onnx মডেল ব্যৱহাৰ কৰি ছ'নাটা-ভিত্তিক NVDA চিন্থেচাইজাৰ।"
+		},
+		{
+			"language": "fr",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Synthétiseur NVDA basé sur Sonate utilisant des modèles sherpa-onnx avec un gestionnaire de voix accessible."
+		},
+		{
+			"language": "ja",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "アクセス可能な音声マネージャーを備えた sherpa-onnx モデルを使用したソナタベースの NVDA シンセサイザー。"
+		},
+		{
+			"language": "pl",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Syntezator NVDA oparty na sonatach, wykorzystujący modele sherpa-onnx z dostępnym menedżerem głosu."
+		},
+		{
+			"language": "fa",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "سینت سایزر NVDA مبتنی بر سوناتا با استفاده از مدل‌های sherpa-onnx با یک مدیر صدای قابل دسترسی."
+		},
+		{
+			"language": "ru",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Синтезатор NVDA на базе Sonata, использующий модели sherpa-onnx с доступным голосовым менеджером."
+		},
+		{
+			"language": "th",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "ซินธิไซเซอร์ NVDA ที่ใช้ Sonata โดยใช้รุ่น sherpa-onnx พร้อมด้วยโปรแกรมจัดการเสียงที่สามารถเข้าถึงได้"
+		},
+		{
+			"language": "tr",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Erişilebilir bir ses yöneticisine sahip sherpa-onnx modellerini kullanan Sonata tabanlı NVDA sentezleyici."
+		},
+		{
+			"language": "hu",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Szonáta alapú NVDA szintetizátor sherpa-onnx modellekkel, elérhető hangkezelővel."
+		},
+		{
+			"language": "te",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "సోనాటా-ఆధారిత NVDA సింథసైజర్ sherpa-onnx మోడల్‌లను యాక్సెస్ చేయగల వాయిస్ మేనేజర్‌తో ఉపయోగిస్తుంది."
+		},
+		{
+			"language": "it",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "sintetizzatore NVDA basato su Sonata che utilizza modelli sherpa-onnx con un gestore vocale accessibile."
+		},
+		{
+			"language": "ga",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintéiseoir NVDA Sonáid-bhunaithe ag baint úsáide as samhlacha sherpa-onnx le bainisteoir guth inrochtana."
+		},
+		{
+			"language": "gu",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "સુલભ વૉઇસ મેનેજર સાથે sherpa-onnx મોડલનો ઉપયોગ કરીને સોનાટા-આધારિત NVDA સિન્થેસાઇઝર."
+		},
+		{
+			"language": "af_ZA",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonate-gebaseerde NVDA-sintetiseerder wat sherpa-onnx-modelle gebruik met 'n toeganklike stembestuurder."
+		},
+		{
+			"language": "es",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "sintetizador NVDA basado en Sonata que utiliza modelos sherpa-onnx con un administrador de voz accesible."
+		},
+		{
+			"language": "af",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonate-gebaseerde NVDA-sintetiseerder wat sherpa-onnx-modelle gebruik met 'n toeganklike stembestuurder."
+		},
+		{
+			"language": "ka",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "სონატაზე დაფუძნებული NVDA სინთეზატორი sherpa-onnx მოდელების გამოყენებით ხელმისაწვდომი ხმის მენეჯერით."
+		},
+		{
+			"language": "sq",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintetizuesi NVDA i bazuar në Sonata duke përdorur modelet sherpa-onnx me një menaxher zëri të aksesueshëm."
+		},
+		{
+			"language": "bs",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "NVDA sintisajzer baziran na sonati koji koristi modele sherpa-onnx sa dostupnim glasovnim menadžerom."
+		},
+		{
+			"language": "pa",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "ਇੱਕ ਪਹੁੰਚਯੋਗ ਵੌਇਸ ਮੈਨੇਜਰ ਦੇ ਨਾਲ sherpa-onnx ਮਾਡਲਾਂ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਸੋਨਾਟਾ-ਅਧਾਰਿਤ NVDA ਸਿੰਥੇਸਾਈਜ਼ਰ।"
+		},
+		{
+			"language": "de_CH",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonata-basierter NVDA-Synthesizer unter Verwendung von sherpa-onnx-Modellen mit einem zugänglichen Sprachmanager."
+		},
+		{
+			"language": "hi",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "सोनाटा-आधारित NVDA सिंथेसाइज़र एक सुलभ वॉयस मैनेजर के साथ sherpa-onnx मॉडल का उपयोग करता है।"
+		},
+		{
+			"language": "sr",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "NVDA синтисајзер заснован на сонати који користи моделе sherpa-onnx са приступачним гласовним менаџером."
+		},
+		{
+			"language": "mk",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "NVDA синтисајзер базиран на Соната и користи модели sherpa-onnx со пристапен менаџер за глас."
+		},
+		{
+			"language": "zh_CN",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "基于 Sonata 的 NVDA 合成器，使用带有可访问语音管理器的 sherpa-onnx 模型。"
+		},
+		{
+			"language": "nn_NO",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonatabasert NVDA-synthesizer som bruker sherpa-onnx-modeller med en tilgjengelig stemmebehandling."
+		},
+		{
+			"language": "nb",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonatabasert NVDA-synthesizer som bruker sherpa-onnx-modeller med en tilgjengelig stemmebehandling."
+		},
+		{
+			"language": "my",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "အသုံးပြုနိုင်သော အသံမန်နေဂျာနှင့်အတူ sherpa-onnx မော်ဒယ်များကို အသုံးပြု၍ Sonata-based NVDA ပေါင်းစပ်မှု။"
+		},
+		{
+			"language": "fi",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonaattipohjainen NVDA-syntetisaattori, joka käyttää sherpa-onnx-malleja ja käytettävissä olevaa äänenhallintaa."
+		},
+		{
+			"language": "nb_NO",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonatabasert NVDA-synthesizer som bruker sherpa-onnx-modeller med en tilgjengelig stemmebehandling."
+		},
+		{
+			"language": "kn",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "ಸೋನಾಟಾ-ಆಧಾರಿತ NVDA ಸಿಂಥಸೈಜರ್ sherpa-onnx ಮಾದರಿಗಳನ್ನು ಬಳಸಿಕೊಂಡು ಪ್ರವೇಶಿಸಬಹುದಾದ ಧ್ವನಿ ನಿರ್ವಾಹಕ."
+		},
+		{
+			"language": "ar",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "مركب NVDA قائم على Sonata يستخدم نماذج sherpa-onnx مع مدير صوت يمكن الوصول إليه."
+		},
+		{
+			"language": "bg",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "базиран на соната NVDA синтезатор, използващ sherpa-onnx модели с достъпен гласов мениджър."
+		},
+		{
+			"language": "gl",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "sintetizador NVDA baseado en Sonata que utiliza modelos sherpa-onnx cun xestor de voz accesible."
+		},
+		{
+			"language": "es_CO",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "sintetizador NVDA basado en Sonata que utiliza modelos sherpa-onnx con un administrador de voz accesible."
+		},
+		{
+			"language": "el",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Συνθεσάιζερ NVDA με βάση τη Sonata που χρησιμοποιεί μοντέλα sherpa-onnx με προσβάσιμο διαχειριστή φωνής."
+		},
+		{
+			"language": "zh_HK",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "基於 Sonata 的 NVDA 合成器，使用具有可存取語音管理器的 sherpa-onnx 模型。"
+		},
+		{
+			"language": "hr",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "NVDA sintesajzer zasnovan na sonati koji koristi sherpa-onnx modele s pristupačnim glasovnim upraviteljem."
+		},
+		{
+			"language": "pt_BR",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintetizador NVDA baseado em Sonata usando modelos sherpa-onnx com um gerenciador de voz acessível."
+		},
+		{
+			"language": "lt",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonatos pagrindu sukurtas NVDA sintezatorius, naudojant sherpa-onnx modelius su pasiekiama balso tvarkykle."
+		},
+		{
+			"language": "ml",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "ആക്‌സസ് ചെയ്യാവുന്ന വോയ്‌സ് മാനേജറുള്ള sherpa-onnx മോഡലുകൾ ഉപയോഗിക്കുന്ന സോണാറ്റ അടിസ്ഥാനമാക്കിയുള്ള NVDA സിന്തസൈസർ."
+		},
+		{
+			"language": "pt",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintetizador NVDA baseado em Sonata utilizando modelos sherpa-onnx com um gestor de voz acessível."
+		},
+		{
+			"language": "ckb",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "سەنتەسایزەری NVDA لەسەر بنەمای سۆناتا کە مۆدێلەکانی sherpa-onnx بەکاردەهێنێت لەگەڵ بەڕێوەبەرێکی دەنگی دەستڕاگەیشتن."
+		},
+		{
+			"language": "he",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "סינתיסייזר NVDA מבוסס סונטה המשתמש בדגמי sherpa-onnx עם מנהל קול נגיש."
+		},
+		{
+			"language": "am",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "ሶናታ ላይ የተመሰረተ NVDA አቀናባሪ sherpa-onnx ሞዴሎችን ከተደራሽ የድምጽ አስተዳዳሪ ጋር።"
+		},
+		{
+			"language": "is",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sónötu-undirstaða NVDA hljóðgervl sem notar sherpa-onnx gerðir með aðgengilegum raddstjóra."
+		},
+		{
+			"language": "de",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonata-basierter NVDA-Synthesizer unter Verwendung von sherpa-onnx-Modellen mit einem zugänglichen Sprachmanager."
+		},
+		{
+			"language": "sv",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonatabaserad NVDA-synthesizer som använder sherpa-onnx-modeller med en tillgänglig rösthanterare."
+		},
+		{
+			"language": "zh_TW",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "基於 Sonata 的 NVDA 合成器，使用具有可存取語音管理器的 sherpa-onnx 模型。"
+		},
+		{
+			"language": "ky",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Жеткиликтүү үн башкаруучусу бар sherpa-onnx моделдерин колдонгон Sonata негизиндеги NVDA синтезатору."
+		},
+		{
+			"language": "ur",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "سونٹا پر مبنی NVDA سنتھیسائزر ایک قابل رسائی وائس مینیجر کے ساتھ sherpa-onnx ماڈل استعمال کرتا ہے۔"
+		},
+		{
+			"language": "lb",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonata-baséiert NVDA Synthesizer benotzt sherpa-onnx Modeller mat engem zougänglech Stëmm Manager."
+		},
+		{
+			"language": "ro",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintetizator NVDA bazat pe Sonata folosind modele sherpa-onnx cu un manager de voce accesibil."
+		},
+		{
+			"language": "mn",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Сонатад суурилсан NVDA синтезатор нь sherpa-onnx загваруудыг ашиглах боломжтой дуу хоолойн менежертэй."
+		},
+		{
+			"language": "uk",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "синтезатор NVDA на основі сонати, що використовує моделі sherpa-onnx із доступним голосовим менеджером."
+		},
+		{
+			"language": "kmr",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sentezkerê NVDA-ya Sonata-yê ku modelên sherpa-onnx bi rêveberek dengek gihîştî re bikar tîne bikar tîne."
+		},
+		{
+			"language": "bn",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "সোনাটা-ভিত্তিক NVDA সিনথেসাইজার একটি অ্যাক্সেসযোগ্য ভয়েস ম্যানেজার সহ sherpa-onnx মডেল ব্যবহার করে।"
+		},
+		{
+			"language": "sl",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintetizator NVDA na osnovi sonate, ki uporablja modele sherpa-onnx z dostopnim glasovnim upraviteljem."
+		},
+		{
+			"language": "id",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Synthesizer NVDA berbasis Sonata menggunakan model sherpa-onnx dengan pengelola suara yang dapat diakses."
+		},
+		{
+			"language": "ko",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "액세스 가능한 음성 관리자가 있는 sherpa-onnx 모델을 사용하는 Sonata 기반 NVDA 신디사이저."
+		},
+		{
+			"language": "be",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "сінтэзатар NVDA на аснове санаты з выкарыстаннем мадэляў sherpa-onnx з даступным галасавым менеджэрам."
+		},
+		{
+			"language": "so",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Soosaariyaha NVDA ee Sonata ku salaysan iyadoo la adeegsanayo moodooyinka sherpa-onnx oo leh maareeyaha codka la heli karo."
+		},
+		{
+			"language": "nl",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Op Sonata gebaseerde NVDA-synthesizer die gebruik maakt van sherpa-onnx-modellen met een toegankelijke stemmanager."
+		},
+		{
+			"language": "ne",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "सोनाटा-आधारित NVDA सिन्थेसाइजर sherpa-onnx मोडेलहरू पहुँचयोग्य आवाज प्रबन्धकको साथ प्रयोग गर्दै।"
+		},
+		{
+			"language": "ca",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "sintetitzador NVDA basat en Sonata que utilitza models sherpa-onnx amb un gestor de veu accessible."
+		},
+		{
+			"language": "km",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "ឧបករណ៍សំយោគ NVDA ដែលមានមូលដ្ឋានលើ Sonata ដោយប្រើម៉ូដែល sherpa-onnx ជាមួយនឹងកម្មវិធីគ្រប់គ្រងសំឡេងដែលអាចចូលប្រើបាន។"
+		},
+		{
+			"language": "vi",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Bộ tổng hợp NVDA dựa trên Sonata sử dụng các mẫu sherpa-onnx có trình quản lý giọng nói có thể truy cập."
+		},
+		{
+			"language": "ta",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "அணுகக்கூடிய குரல் மேலாளருடன் sherpa-onnx மாதிரிகளைப் பயன்படுத்தும் சொனாட்டா அடிப்படையிலான NVDA சின்தசைசர்."
+		},
+		{
+			"language": "da",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sonata-baseret NVDA-synthesizer, der bruger sherpa-onnx-modeller med en tilgængelig stemmestyring."
+		},
+		{
+			"language": "cs",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Syntezátor NVDA na bázi Sonata využívající modely sherpa-onnx s přístupným hlasovým manažerem."
+		},
+		{
+			"language": "pt_PT",
+			"displayName": "Sonata Sherpa Voices",
+			"description": "Sintetizador NVDA baseado em Sonata utilizando modelos sherpa-onnx com um gestor de voz acessível."
+		}
+	],
+	"vtScanUrl": "https://www.virustotal.com/gui/file/e28e49fa73fc84760f429fd48acad618e9c532cb9f75afa1ee2d5e84002a5f1a",
+	"scanResults": {
+		"virusTotal": [
+			{
+				"_id": "e28e49fa73fc84760f429fd48acad618e9c532cb9f75afa1ee2d5e84002a5f1a",
+				"_type": "file",
+				"filecondis": {
+					"dhash": "0000001e1e161700",
+					"raw_md5": "07012b1ad4ba0c4c2b7cb07446178dcc"
+				},
+				"first_submission_date": 1798745856,
+				"last_analysis_results": {},
+				"last_analysis_stats": {
+					"confirmed-timeout": 0,
+					"failure": 0,
+					"harmless": 0,
+					"malicious": 0,
+					"suspicious": 0,
+					"timeout": 0,
+					"type-unsupported": 0,
+					"undetected": 0
+				},
+				"last_modification_date": 1798746407,
+				"last_submission_date": 1798746322,
+				"md5": "ac08530c4930606bc0b4c951a634b5ac",
+				"names": [],
+				"reputation": 0,
+				"sha1": "a90b1f30555db23ded9a55f0618107dcbae8638f",
+				"sha256": "e28e49fa73fc84760f429fd48acad618e9c532cb9f75afa1ee2d5e84002a5f1a",
+				"size": 601156667,
+				"tags": [],
+				"times_submitted": 2,
+				"total_votes": {
+					"harmless": 0,
+					"malicious": 0
+				},
+				"type_description": "unknown",
+				"type_tags": [],
+				"unique_sources": 2
+			}
+		]
+	},
+	"reviewUrl": "https://github.com/nvaccess/addon-datastore/discussions/10881"
+}
